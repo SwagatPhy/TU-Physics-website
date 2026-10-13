@@ -93,6 +93,65 @@ const VISITOR_COUNTER_URL = '';
 		</div>
 	</section>
 
+	<!-- News and events -->
+	<section class="section">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">What's happening</p>
+					<h2>News &amp; events</h2>
+				</div>
+				<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
+			</div>
+
+			<div class="news-layout">
+				<div>
+					<h3 class="column-title">Latest news</h3>
+					{news.length === 0 && <p class="text-muted">No news items at the moment.</p>}
+					<ul class="news-list">
+						{news.map((item) => (
+							<li>
+								<article class="news-item">
+									<time class="news-item__date" datetime={item.data.date.toISOString()}>
+										{formatDate(item.data.date)}
+									</time>
+									<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
+									<p>{item.data.summary}</p>
+								</article>
+							</li>
+						))}
+					</ul>
+				</div>
+
+				<div>
+					<h3 class="column-title">Events</h3>
+					{events.length === 0 && <p class="text-muted">No events at the moment.</p>}
+					<ul class="news-list">
+						{events.map((item) => (
+							<li>
+								<article class="event-item">
+									<div class="event-item__date" aria-hidden="true">
+										<span class="event-item__day">{item.data.date.getUTCDate()}</span>
+										<span class="event-item__month">
+											{item.data.date.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })}
+										</span>
+									</div>
+									<div>
+										<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
+										<p class="event-item__meta">
+											<span class="visually-hidden">{formatDate(item.data.date)} · </span>
+											{item.data.location}
+										</p>
+									</div>
+								</article>
+							</li>
+						))}
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<!-- Programs -->
 	<section class="section section--soft">
 		<div class="container">
@@ -175,65 +234,6 @@ const VISITOR_COUNTER_URL = '';
 				</p>
 				<div class="btn-row">
 					<a class="btn btn--primary" href={withBase('/facilities')}>See the facilities <Icon name="arrow-right" /></a>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- News and events -->
-	<section class="section">
-		<div class="container">
-			<div class="section-head">
-				<div>
-					<p class="eyebrow">What's happening</p>
-					<h2>News &amp; events</h2>
-				</div>
-				<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
-			</div>
-
-			<div class="news-layout">
-				<div>
-					<h3 class="column-title">Latest news</h3>
-					{news.length === 0 && <p class="text-muted">No news items at the moment.</p>}
-					<ul class="news-list">
-						{news.map((item) => (
-							<li>
-								<article class="news-item">
-									<time class="news-item__date" datetime={item.data.date.toISOString()}>
-										{formatDate(item.data.date)}
-									</time>
-									<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
-									<p>{item.data.summary}</p>
-								</article>
-							</li>
-						))}
-					</ul>
-				</div>
-
-				<div>
-					<h3 class="column-title">Events</h3>
-					{events.length === 0 && <p class="text-muted">No events at the moment.</p>}
-					<ul class="news-list">
-						{events.map((item) => (
-							<li>
-								<article class="event-item">
-									<div class="event-item__date" aria-hidden="true">
-										<span class="event-item__day">{item.data.date.getUTCDate()}</span>
-										<span class="event-item__month">
-											{item.data.date.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })}
-										</span>
-									</div>
-									<div>
-										<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
-										<p class="event-item__meta">
-											<span class="visually-hidden">{formatDate(item.data.date)} · </span>
-											{item.data.location}
-										</p>
-									</div>
-								</article>
-							</li>
-						))}
-					</ul>
 				</div>
 			</div>
 		</div>

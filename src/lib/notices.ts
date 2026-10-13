@@ -19,6 +19,3 @@ export async function getCurrentNotices() {
 		(a, b) => Number(b.data.pinned) - Number(a.data.pinned) || b.data.date.valueOf() - a.data.date.valueOf(),
 	);
 }
-
-// Where attachments live: public/Notices-files/<filename>.
-export const noticeAttachmentPath = (filename: string) => `/Notices-files/${filename}`;

@@ -277,7 +277,8 @@ category: string     # (optional) e.g. "Examinations", "Seminar", "Admissions"
 pinned: boolean      # (optional, default false) urgent: listed first, stays on the
                      #   wall display longer and is always shown along its bottom edge
 expires: date        # (optional) last day the notice is shown; it disappears the day after
-attachment: string   # (optional) PDF filename in public/Notices-files/
+attachment: string   # (optional) a file in public/, written from the first "/",
+                     #   e.g. "/Notices-files/timetable.pdf" or "/Resources-files/program_objectives.pdf"
 draft: boolean       # (optional, default false) true = hidden on the live site
 ```
 
@@ -288,9 +289,12 @@ draft: boolean       # (optional, default false) true = hidden on the live site
 2. Fill in `title` and `date`; add `category`, `pinned` or `expires` if needed.
 3. Write the notice itself below the second `---`. Two or three sentences is
    best: long notices are shrunk to fit the wall screen.
-4. For a PDF: put the file in `public/Notices-files/` and set
-   `attachment: "your-file.pdf"` (filename only). The notice gets a
-   "Download attachment" button; `npm run check-links` catches a misspelt name.
+4. For a PDF: put the file in `public/` (new notice PDFs go in
+   `public/Notices-files/`) and set its path from the first slash, e.g.
+   `attachment: "/Notices-files/your-file.pdf"`. A PDF already on the site can be
+   reused, e.g. `attachment: "/Resources-files/program_objectives.pdf"`. The notice
+   gets a "Download attachment" button. The build stops if the path does not
+   start with "/", and `npm run check-links` catches a misspelt name.
 5. Set `draft: false` (or delete the `draft` line), build and deploy as usual.
    The wall display picks the new notice up within about 10 minutes.
 
@@ -302,7 +306,7 @@ date: 2026-11-02
 category: "Examinations"
 pinned: true
 expires: 2026-12-05
-attachment: "end-sem-schedule-2026.pdf"
+attachment: "/Notices-files/end-sem-schedule-2026.pdf"
 ---
 
 The end-semester examination schedule is attached. Contact the department office with any clashes.

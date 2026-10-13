@@ -52,7 +52,12 @@ const notices = defineCollection({
 		category: z.string().optional(), // e.g. "Examinations", "Seminar"
 		pinned: z.boolean().default(false), // urgent: listed first, always visible on the wall display
 		expires: z.date().optional(), // last day the notice is shown; it disappears the day after
-		attachment: z.string().optional(), // PDF filename in public/Notices-files/
+		// A file in public/, written as its site path, e.g. "/Notices-files/timetable.pdf"
+		// or "/Resources-files/program_objectives.pdf".
+		attachment: z
+			.string()
+			.startsWith('/', 'attachment must start with "/", e.g. "/Notices-files/timetable.pdf"')
+			.optional(),
 		draft: z.boolean().default(false),
 	}),
 });

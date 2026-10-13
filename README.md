@@ -32,6 +32,9 @@ Notices are Markdown files in `src/content/notices/`, one per notice. To add one
 see "Notices" in [EDITING_GUIDE.md](EDITING_GUIDE.md). They show on
 **https://www.tezu.ernet.in/dphy/notices/** and on a full-screen display view
 for a department TV: **https://www.tezu.ernet.in/dphy/notices/display/**.
+A notice can link one PDF from anywhere in `public/`, written as its site path,
+e.g. `attachment: "/Resources-files/program_objectives.pdf"` (new notice PDFs go
+in `public/Notices-files/`).
 
 The display view is built for a landscape screen (1920x1080; other sizes scale).
 It shows a clock and fades through the current notices (12 s each, pinned ones

@@ -4,7 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Icon from '../../components/Icon.astro';
 import { formatDate, isoDay } from '../../lib/date';
-import { getCurrentNotices, noticeAttachmentPath } from '../../lib/notices';
+import { getCurrentNotices } from '../../lib/notices';
 import { withBase } from '../../lib/url';
 
 // Each notice's body is rendered here in full (there are no separate notice pages).
@@ -37,7 +37,7 @@ const notices = await Promise.all(
 									<Content />
 								</div>
 								{data.attachment && (
-									<a class="btn btn--outline notice__attachment" href={withBase(noticeAttachmentPath(data.attachment))}>
+									<a class="btn btn--outline notice__attachment" href={withBase(data.attachment)}>
 										<Icon name="download" /> Download attachment
 									</a>
 								)}

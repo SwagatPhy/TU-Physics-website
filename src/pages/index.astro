@@ -101,7 +101,10 @@ const VISITOR_COUNTER_URL = '';
 					<p class="eyebrow">What's happening</p>
 					<h2>News &amp; events</h2>
 				</div>
-				<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
+				<div class="section-head__links">
+					<a class="link-arrow" href={withBase('/notices')}>Notices <Icon name="arrow-right" /></a>
+					<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
+				</div>
 			</div>
 
 			<!-- Rolling notification list. The script below caps the height and
@@ -798,6 +801,12 @@ const VISITOR_COUNTER_URL = '';
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
 		color: var(--slate);
+	}
+
+	.section-head__links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-xs) var(--space-md);
 	}
 
 	/* Call to action --------------------------------------------------------- */

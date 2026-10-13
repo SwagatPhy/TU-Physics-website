@@ -41,6 +41,22 @@ const newsEvents = defineCollection({
 	}),
 });
 
+// Notices: one Markdown file per notice in src/content/notices/. The text of
+// the notice is the body of the file (below the frontmatter). Shown on
+// /notices/ and on the wall-monitor view /notices/display/.
+const notices = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/notices' }),
+	schema: z.object({
+		title: z.string(),
+		date: z.date(),
+		category: z.string().optional(), // e.g. "Examinations", "Seminar"
+		pinned: z.boolean().default(false), // urgent: listed first, always visible on the wall display
+		expires: z.date().optional(), // last day the notice is shown; it disappears the day after
+		attachment: z.string().optional(), // PDF filename in public/Notices-files/
+		draft: z.boolean().default(false),
+	}),
+});
+
 const research = defineCollection({
     loader: glob({ pattern: '**/*.md', base: './src/content/research'}),
     schema: z.object({
@@ -107,6 +123,6 @@ const researchAssistants = defineCollection({
 });
 
 export const collections = {
-    courses, admissions, newsEvents, research,
+    courses, admissions, newsEvents, notices, research,
     teaching, nonTeaching, researchScholars, researchAssistants,
 };

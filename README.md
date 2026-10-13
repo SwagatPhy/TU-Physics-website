@@ -26,6 +26,30 @@ file URL starts with `/dphy/` (set by `base` in `astro.config.mjs`). In code, wr
 internal links as site paths wrapped in `withBase()` from `src/lib/url.ts`, e.g.
 `href={withBase('/people')}`, never a bare `href="/people"`.
 
+## Notices on the wall monitor
+
+Notices are Markdown files in `src/content/notices/`, one per notice. To add one,
+see "Notices" in [EDITING_GUIDE.md](EDITING_GUIDE.md). They show on
+**https://www.tezu.ernet.in/dphy/notices/** and on a full-screen display view
+for a department TV: **https://www.tezu.ernet.in/dphy/notices/display/**.
+
+The display view is built for a landscape screen (1920x1080; other sizes scale).
+It shows a clock and fades through the current notices (12 s each, pinned ones
+18 s), hides the mouse pointer, and needs no keyboard or mouse. Every 10 minutes
+it reloads itself (only if the site answers), so newly deployed notices appear
+without anyone touching the monitor, and expired notices drop out by date.
+
+To set up the monitor (any small PC, mini PC or Raspberry Pi attached to the TV):
+
+1. Turn off screen sleep / screensaver and set the PC to log in automatically.
+2. Start a browser in kiosk (full-screen) mode at the display URL when the PC
+   starts, e.g. add this to the startup programs:
+   - Chrome / Chromium (Windows, Linux, Raspberry Pi):
+     `chromium --kiosk --noerrdialogs --disable-session-crashed-bubble --incognito https://www.tezu.ernet.in/dphy/notices/display/`
+     (on Windows: `"C:\Program Files\Google\Chrome\Application\chrome.exe" --kiosk ...` with the same flags)
+   - Firefox: `firefox --kiosk https://www.tezu.ernet.in/dphy/notices/display/`
+3. To leave kiosk mode for maintenance, press Alt+F4 (Windows/Linux).
+
 ## Where to look
 
 | I want to… | Read |

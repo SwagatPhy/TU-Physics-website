@@ -7,7 +7,7 @@ Rules used in this draft:
 - `date` and `expires` must be real dates for the build to pass. Where the real date is unknown, the value is provisional and carries a `# PLACEHOLDER` comment.
 - Any notice containing a placeholder is `draft: true`.
 - Body text is 1 to 3 short sentences, since it is read off a screen from several metres away.
-- Only notices 7 and 7b are `draft: false`, and both are verifiable from the repo.
+- Only notice 7 is `draft: false`. Notice 7b is held as a draft until Planning-manager TU approves it.
 
 ## 1. Pinned, expires: exam timetable
 
@@ -136,13 +136,13 @@ date: 2026-10-13
 category: "General"
 pinned: false
 attachment: "/Resources-files/NEP2020_guidelines.pdf"
-draft: false
+draft: true
 ---
 
 The NEP 2020 guidelines are available to download as a PDF.
 ```
 
-Why this one is draft: false: `public/Resources-files/NEP2020_guidelines.pdf` is in the repo. The `date` is today's date, so change it if the department posts it on another day.
+Held as draft: true. Planning-manager TU approved only notice 7 as live, so this one waits for their confirmation before it is set to `draft: false`. The file exists in the repo, so the only open question is whether it should go live.
 
 ## 8. Notice board launch (draft: true)
 

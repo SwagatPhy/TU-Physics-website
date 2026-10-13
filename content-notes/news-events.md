@@ -98,7 +98,7 @@ summary: "The detailed Integrated BSc-MSc Physics syllabus and the PhD prospectu
 draft: true
 ---
 
-[PLACEHOLDER: link or attachment for each PDF.] The PDFs are not in the repository yet, so this item stays a draft until they are.
+[PLACEHOLDER: link or attachment for each PDF.] Both PDFs are in the repository (`public/Resources-files/Int-MSc-Detail-Syllabus.pdf` and `Syllabus_phd_prospectus.pdf`, added in 720297b), so only the wording and the link remain to confirm.
 ```
 
 ### 6. News: student and faculty portal trial (draft: true)

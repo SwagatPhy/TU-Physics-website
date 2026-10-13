@@ -7,7 +7,7 @@ Rules used in this draft:
 - `date` and `expires` must be real dates for the build to pass. Where the real date is unknown, the value is provisional and carries a `# PLACEHOLDER` comment.
 - Any notice containing a placeholder is `draft: true`.
 - Body text is 1 to 3 short sentences, since it is read off a screen from several metres away.
-- Only one notice is `draft: false`, and it is verifiable from the repo.
+- Only notice 7 is `draft: false`. Notice 7b is held as a draft until Planning-manager TU approves it.
 
 ## 1. Pinned, expires: exam timetable
 
@@ -116,14 +116,33 @@ title: "Programme objectives and NEP 2020 guidelines now available"
 date: 2026-10-13
 category: "General"
 pinned: false
-attachment: "Resources-files/program_objectives.pdf"
+attachment: "/Resources-files/program_objectives.pdf"
 draft: false
 ---
 
-The department's programme objectives and the NEP 2020 guidelines are available to download. Each is a PDF.
+The department's programme objectives are available to download as a PDF.
 ```
 
-Why this one is draft: false: both PDFs are in the repo (`public/Resources-files/program_objectives.pdf` and `NEP2020_guidelines.pdf`), and the body says only that they are available. The `date` is today's date, so change it if the department posts them on another day. The attachment path format needs checking against Script-manager TU's schema. The NEP guidelines file is not attached here, since one attachment field can take only one PDF. Add a second notice for it if wanted.
+Why this one is draft: false: `public/Resources-files/program_objectives.pdf` is in the repo, and the body says only that it is available. The `date` is today's date, so change it if the department posts it on another day. The attachment is a site path starting with `/`, as the notices schema now requires.
+
+## 7b. Normal, with attachment: NEP 2020 guidelines (draft: false)
+
+File: `nep-2020-guidelines-available.md`
+
+```markdown
+---
+title: "NEP 2020 guidelines now available"
+date: 2026-10-13
+category: "General"
+pinned: false
+attachment: "/Resources-files/NEP2020_guidelines.pdf"
+draft: true
+---
+
+The NEP 2020 guidelines are available to download as a PDF.
+```
+
+Held as draft: true. Planning-manager TU approved only notice 7 as live, so this one waits for their confirmation before it is set to `draft: false`. The file exists in the repo, so the only open question is whether it should go live.
 
 ## 8. Notice board launch (draft: true)
 

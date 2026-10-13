@@ -11,7 +11,7 @@ optional roster approves matching students at once); forgot password; student co
 and notes (with file downloads); the faculty dashboard. The website pages (`/login`,
 `/register`, `/forgot-password`, `/change-password`, `/portal`, `/faculty`, `/admin/approvals`)
 are in `src/pages/`. Developing and clicking through it locally:
-[docs/portal-trial/DEVELOPING.md](../docs/portal-trial/DEVELOPING.md).
+[DEVELOPING.md](../DEVELOPING.md).
 
 ## Run it locally (development)
 

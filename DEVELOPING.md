@@ -110,4 +110,4 @@ FROM audit_log a LEFT JOIN users u ON u.id = a.actor_id ORDER BY a.id DESC LIMIT
 
 `cd server && npm test`; then, from the repository folder,
 `npm run build && npm run check-links && node scripts/contrast-check.js && npx astro check`.
-More on the API, sign-up rules and security: [server/README.md](../../server/README.md).
+More on the API, sign-up rules and security: [server/README.md](server/README.md).

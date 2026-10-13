@@ -1,0 +1,664 @@
+{
+	"generated": "2026-10-13T12:10:57.643Z",
+	"faculty": [
+		{
+			"name": "Dambarudhar Mohanta",
+			"openalexIds": [],
+			"skipped": "no confident ID (status: ambiguous)",
+			"scholars": [
+				"Anuj Kumar Maurya",
+				"Arushruti Phukon",
+				"Bikash Kumar Das",
+				"Risha Das"
+			]
+		},
+		{
+			"name": "Diana Thongjaomayum",
+			"openalexIds": [
+				"A5087869562"
+			],
+			"totalPapers": 13,
+			"papersWithScholarCount": 2,
+			"scholars": [
+				{
+					"name": "Anjan Daimari",
+					"papers": 2,
+					"writtenAs": [
+						"Anjan Daimari"
+					]
+				}
+			],
+			"unmatchedScholars": [],
+			"papersWithScholar": [
+				{
+					"title": "Understanding jump discontinuity in disordered system",
+					"year": 2026,
+					"venue": "Physical review. E",
+					"doi": "https://doi.org/10.1103/n6mr-k4vc",
+					"openalexId": "W7134268305",
+					"scholars": [
+						"Anjan Daimari"
+					]
+				},
+				{
+					"title": "Exploring the role of connectivity in disordered system",
+					"year": 2026,
+					"venue": "Physical review. E",
+					"doi": "https://doi.org/10.1103/6w6f-y2d9",
+					"openalexId": "W7211966461",
+					"scholars": [
+						"Anjan Daimari"
+					]
+				}
+			]
+		},
+		{
+			"name": "Gazi Ameen Ahmed",
+			"openalexIds": [
+				"A5035565850"
+			],
+			"totalPapers": 113,
+			"papersWithScholarCount": 0,
+			"scholars": [],
+			"unmatchedScholars": [],
+			"papersWithScholar": []
+		},
+		{
+			"name": "Jayanta Kumar Sarma",
+			"openalexIds": [
+				"A5103241230"
+			],
+			"totalPapers": 83,
+			"papersWithScholarCount": 0,
+			"scholars": [],
+			"unmatchedScholars": [],
+			"papersWithScholar": []
+		},
+		{
+			"name": "Jugal Lahkar",
+			"openalexIds": [],
+			"skipped": "no confident ID (status: ambiguous)",
+			"scholars": []
+		},
+		{
+			"name": "Moon Moon Devi",
+			"openalexIds": [
+				"A5047075412"
+			],
+			"totalPapers": 58,
+			"papersWithScholarCount": 3,
+			"scholars": [
+				{
+					"name": "Abinash Hazarika",
+					"papers": 0,
+					"writtenAs": []
+				},
+				{
+					"name": "Priyankush Deka",
+					"papers": 3,
+					"writtenAs": [
+						"Priyankush Deka"
+					]
+				}
+			],
+			"unmatchedScholars": [
+				"Abinash Hazarika"
+			],
+			"papersWithScholar": [
+				{
+					"title": "Distinguishing CPT-odd and CPT-even contributions of Lorentz invariance violation in neutrino oscillations",
+					"year": 2026,
+					"venue": "Interactions",
+					"doi": "https://doi.org/10.1007/s10751-026-02538-2",
+					"openalexId": "W7160659387",
+					"scholars": [
+						"Priyankush Deka"
+					]
+				},
+				{
+					"title": "Interplay of CPT-violating and CPT-conserving Lorentz invariance violation at DUNE",
+					"year": 2026,
+					"venue": "Journal of High Energy Physics",
+					"doi": "https://doi.org/10.1007/jhep10(2026)110",
+					"openalexId": "W7167704006",
+					"scholars": [
+						"Priyankush Deka"
+					]
+				},
+				{
+					"title": "Probing Lorentz Invariance Violation via Neutrino Oscillations at DUNE",
+					"year": 2025,
+					"venue": "Springer proceedings in physics",
+					"doi": "https://doi.org/10.1007/978-981-95-1513-4_300",
+					"openalexId": "W7127128346",
+					"scholars": [
+						"Priyankush Deka"
+					]
+				}
+			]
+		},
+		{
+			"name": "Mrinal Kumar Das",
+			"openalexIds": [
+				"A5042758142"
+			],
+			"totalPapers": 97,
+			"papersWithScholarCount": 0,
+			"scholars": [
+				{
+					"name": "Bhaswati Kalita",
+					"papers": 0,
+					"writtenAs": []
+				}
+			],
+			"unmatchedScholars": [
+				"Bhaswati Kalita"
+			],
+			"papersWithScholar": []
+		},
+		{
+			"name": "Nidhi Bhattacharya",
+			"openalexIds": [],
+			"skipped": "no confident ID (status: ambiguous)",
+			"scholars": [
+				"Achuyt Bharalee",
+				"Hemen Chamuah"
+			]
+		},
+		{
+			"name": "Nilakshi Das",
+			"openalexIds": [
+				"A5076450406"
+			],
+			"totalPapers": 58,
+			"papersWithScholarCount": 4,
+			"scholars": [
+				{
+					"name": "Bedanta Kumar Deka",
+					"papers": 0,
+					"writtenAs": []
+				},
+				{
+					"name": "Niranjan Gogoi",
+					"papers": 4,
+					"writtenAs": [
+						"Niranjan Gogoi"
+					]
+				},
+				{
+					"name": "Sagar Samir Kalita",
+					"papers": 0,
+					"writtenAs": []
+				}
+			],
+			"unmatchedScholars": [
+				"Bedanta Kumar Deka",
+				"Sagar Samir Kalita"
+			],
+			"papersWithScholar": [
+				{
+					"title": "Anisotropic dust-density wave instability in strongly coupled magnetized dusty plasmas",
+					"year": 2026,
+					"venue": "Plasma Physics and Controlled Fusion",
+					"doi": "https://doi.org/10.1088/1361-6587/ae6947",
+					"openalexId": "W7160409708",
+					"scholars": [
+						"Niranjan Gogoi"
+					]
+				},
+				{
+					"title": "Nonlinearity of dust density waves in the presence of streaming non-Maxwellian ions",
+					"year": 2025,
+					"venue": "Physics of Plasmas",
+					"doi": "https://doi.org/10.1063/5.0263966",
+					"openalexId": "W4410963737",
+					"scholars": [
+						"Niranjan Gogoi"
+					]
+				},
+				{
+					"title": "Influence of a transverse magnetic field on wakefield oscillations around a charged dust grain in complex plasma",
+					"year": 2024,
+					"venue": "Physics of Plasmas",
+					"doi": "https://doi.org/10.1063/5.0203979",
+					"openalexId": "W4399747558",
+					"scholars": [
+						"Niranjan Gogoi"
+					]
+				},
+				{
+					"title": "Propagation characteristics of dust density waves in an external magnetic field",
+					"year": 2023,
+					"venue": "Physica Scripta",
+					"doi": "https://doi.org/10.1088/1402-4896/acd6c6",
+					"openalexId": "W4377013151",
+					"scholars": [
+						"Niranjan Gogoi"
+					]
+				}
+			]
+		},
+		{
+			"name": "Pabitra Nath",
+			"openalexIds": [
+				"A5083566654"
+			],
+			"totalPapers": 84,
+			"papersWithScholarCount": 0,
+			"scholars": [],
+			"unmatchedScholars": [],
+			"papersWithScholar": []
+		},
+		{
+			"name": "Pralay Kumar Karmakar",
+			"openalexIds": [
+				"A5054137082",
+				"A5073957407",
+				"A5157879832"
+			],
+			"totalPapers": 169,
+			"papersWithScholarCount": 9,
+			"scholars": [
+				{
+					"name": "Dipankar Ray",
+					"papers": 5,
+					"writtenAs": [
+						"Dipankar Ray"
+					]
+				},
+				{
+					"name": "Jonmoni Dutta",
+					"papers": 4,
+					"writtenAs": [
+						"Jonmoni Dutta"
+					]
+				},
+				{
+					"name": "Khwairakpam Dhanish Singha",
+					"papers": 0,
+					"writtenAs": []
+				},
+				{
+					"name": "Ningthoujam Usharani Devi",
+					"papers": 0,
+					"writtenAs": []
+				}
+			],
+			"unmatchedScholars": [
+				"Khwairakpam Dhanish Singha",
+				"Ningthoujam Usharani Devi"
+			],
+			"papersWithScholar": [
+				{
+					"title": "Fluid simulation of Jeans instability in nonthermal dusty plasmas",
+					"year": 2026,
+					"venue": "Physical review. E",
+					"doi": "https://doi.org/10.1103/jfw8-rv8g",
+					"openalexId": "W7155783610",
+					"scholars": [
+						"Dipankar Ray"
+					]
+				},
+				{
+					"title": "Nonlinear pulsational modes in $$\\kappa$$-deformed spherical tripolar dust molecular clouds to structure formation",
+					"year": 2026,
+					"venue": "The European Physical Journal Plus",
+					"doi": "https://doi.org/10.1140/epjp/s13360-026-07557-0",
+					"openalexId": "W7154895457",
+					"scholars": [
+						"Jonmoni Dutta"
+					]
+				},
+				{
+					"title": "Numerical investigation of self-gravitational collapse in nonthermal astrophysical plasmas",
+					"year": 2026,
+					"venue": "Journal of subatomic particles and cosmology.",
+					"doi": "https://doi.org/10.1016/j.jspc.2026.100415",
+					"openalexId": "W7162469272",
+					"scholars": [
+						"Dipankar Ray"
+					]
+				},
+				{
+					"title": "Spherical nonthermal pulsational mode stability thermo-statistically moderated with extra-negative ions",
+					"year": 2025,
+					"venue": "Fundamental Plasma Physics",
+					"doi": "https://doi.org/10.1016/j.fpp.2025.100087",
+					"openalexId": "W4407959184",
+					"scholars": [
+						"Jonmoni Dutta"
+					]
+				},
+				{
+					"title": "Effect of kappa-modified polarization force on Jeans instability in non-thermal EiBI-gravitating dust clouds",
+					"year": 2025,
+					"venue": "Journal of Cosmology and Astroparticle Physics",
+					"doi": "https://doi.org/10.1088/1475-7516/2025/09/037",
+					"openalexId": "W4414123287",
+					"scholars": [
+						"Dipankar Ray"
+					]
+				},
+				{
+					"title": "Athermal pulsational mode dynamics with negative ions",
+					"year": 2024,
+					"venue": "Chinese Journal of Physics",
+					"doi": "https://doi.org/10.1016/j.cjph.2024.04.035",
+					"openalexId": "W4396559650",
+					"scholars": [
+						"Jonmoni Dutta"
+					]
+				},
+				{
+					"title": "Pulsational mode stability in complex EiBI-gravitating polarized astroclouds with (r,q)-distributed electrons",
+					"year": 2024,
+					"venue": "Journal of Cosmology and Astroparticle Physics",
+					"doi": "https://doi.org/10.1088/1475-7516/2024/12/014",
+					"openalexId": "W4405070744",
+					"scholars": [
+						"Dipankar Ray"
+					]
+				},
+				{
+					"title": "Pulsational mode dynamics in the presence of negions",
+					"year": 2024,
+					"venue": "Waves in Random and Complex Media",
+					"doi": "https://doi.org/10.1080/17455030.2024.2413614",
+					"openalexId": "W4403251412",
+					"scholars": [
+						"Jonmoni Dutta"
+					]
+				},
+				{
+					"title": "Polarized EiBI-gravitating dust molecular cloud stability with bispectral electron distribution",
+					"year": 2024,
+					"venue": null,
+					"doi": "https://doi.org/10.46620/ursi_rsrc24/1124yhc8473",
+					"openalexId": "W4405665515",
+					"scholars": [
+						"Dipankar Ray"
+					]
+				}
+			]
+		},
+		{
+			"name": "Pritam Deb",
+			"openalexIds": [
+				"A5017539368",
+				"A5150664579"
+			],
+			"totalPapers": 168,
+			"papersWithScholarCount": 0,
+			"scholars": [],
+			"unmatchedScholars": [],
+			"papersWithScholar": []
+		},
+		{
+			"name": "Rajib Biswas",
+			"openalexIds": [
+				"A5052976840",
+				"A5112453068"
+			],
+			"totalPapers": 172,
+			"papersWithScholarCount": 8,
+			"scholars": [
+				{
+					"name": "Nikhil Kumar Daimari",
+					"papers": 8,
+					"writtenAs": [
+						"Nikhil Kumar Daimari"
+					]
+				}
+			],
+			"unmatchedScholars": [],
+			"papersWithScholar": [
+				{
+					"title": "Role of Solvents in Iron Nanoparticle Synthesis: Analyzing Water and 1‑Methyl-2-Pyrrolidone with Green Tea Extract as a Reducing Agent",
+					"year": 2025,
+					"venue": "ACS Omega",
+					"doi": "https://doi.org/10.1021/acsomega.5c03914",
+					"openalexId": "W4412166347",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Starch-Based Analytical Schemes for Various Applications",
+					"year": 2025,
+					"venue": "CRC Press eBooks",
+					"doi": "https://doi.org/10.1201/9781003545712-14",
+					"openalexId": "W4408559074",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Elucidating impact of solvent and pH in synthesizing silver nanoparticles via green and chemical route",
+					"year": 2024,
+					"venue": "Discover Applied Sciences",
+					"doi": "https://doi.org/10.1007/s42452-024-06010-0",
+					"openalexId": "W4399542353",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Comparative Sizing of Silver and Gold Nanoparticles: Analysis with Microcontroller-Assisted Setup",
+					"year": 2024,
+					"venue": "Frontiers in Optics + Laser Science (FiO, LS)",
+					"doi": "https://doi.org/10.1364/fio.2024.jd4a.69",
+					"openalexId": "W4404922098",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Exploiting Gold Nanoparticle-Modified Copper Electrodes Towards Sensing of Prominent Heavy Metals in Aqueous Solution",
+					"year": 2023,
+					"venue": "Frontiers in Optics + Laser Science (FiO, LS)",
+					"doi": "https://doi.org/10.1364/fio.2023.fd1.3",
+					"openalexId": "W4389584374",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Synthesis, Conjugation, and Applications of Chiral Nanoparticles as Plasmonic Probes",
+					"year": 2022,
+					"venue": "Lecture notes in nanoscale science and technology",
+					"doi": "https://doi.org/10.1007/978-3-030-99491-4_14",
+					"openalexId": "W4285266919",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Functionalized silver nanoparticles as an effective medium towards trace determination of arsenic (III) in aqueous solution",
+					"year": 2019,
+					"venue": "Results in Physics",
+					"doi": "https://doi.org/10.1016/j.rinp.2019.02.044",
+					"openalexId": "W2918115904",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				},
+				{
+					"title": "Mangifera Indica Leaf Extract Mediated Gold Nanoparticles: A Novel Platform for Sensing of As(III)",
+					"year": 2019,
+					"venue": "IEEE Sensors Letters",
+					"doi": "https://doi.org/10.1109/lsens.2019.2894419",
+					"openalexId": "W2913659757",
+					"scholars": [
+						"Nikhil Kumar Daimari"
+					]
+				}
+			]
+		},
+		{
+			"name": "Ritupan Sarmah",
+			"openalexIds": [
+				"A5054795891"
+			],
+			"totalPapers": 17,
+			"papersWithScholarCount": 2,
+			"scholars": [
+				{
+					"name": "Prankrishna Borgohain",
+					"papers": 2,
+					"writtenAs": [
+						"Prankrishna Borgohain"
+					]
+				}
+			],
+			"unmatchedScholars": [],
+			"papersWithScholar": [
+				{
+					"title": "Effect of strain rate–machine coupling on Portevin–Le Chatelier bands",
+					"year": 2026,
+					"venue": "Mechanics of Materials",
+					"doi": "https://doi.org/10.1016/j.mechmat.2026.105806",
+					"openalexId": "W7169139864",
+					"scholars": [
+						"Prankrishna Borgohain"
+					]
+				},
+				{
+					"title": "Theory of Plasmonic Probes",
+					"year": 2022,
+					"venue": "Lecture notes in nanoscale science and technology",
+					"doi": "https://doi.org/10.1007/978-3-030-99491-4_2",
+					"openalexId": "W4285218824",
+					"scholars": [
+						"Prankrishna Borgohain"
+					]
+				}
+			]
+		},
+		{
+			"name": "Rupjyoti Gogoi",
+			"openalexIds": [
+				"A5101932752"
+			],
+			"totalPapers": 36,
+			"papersWithScholarCount": 8,
+			"scholars": [
+				{
+					"name": "Hritwik Bora",
+					"papers": 5,
+					"writtenAs": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"name": "Snigha Sharma",
+					"papers": 0,
+					"writtenAs": []
+				},
+				{
+					"name": "Swagat Bordoloi",
+					"papers": 3,
+					"writtenAs": [
+						"Swagat Bordoloi"
+					]
+				},
+				{
+					"name": "Tribeni Deuri",
+					"papers": 0,
+					"writtenAs": []
+				}
+			],
+			"unmatchedScholars": [
+				"Snigha Sharma",
+				"Tribeni Deuri"
+			],
+			"papersWithScholar": [
+				{
+					"title": "Jet Power Estimates of Flat-spectrum Radio Quasars PKS 1441+25 and Ton 599 from Broadband Spectral Energy Distribution Modeling",
+					"year": 2026,
+					"venue": "The Astrophysical Journal",
+					"doi": "https://doi.org/10.3847/1538-4357/ae5630",
+					"openalexId": "W7142518391",
+					"scholars": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"title": "Far-Ultraviolet diffuse emission as a tracer of Galactic extinction at the North Galactic Pole",
+					"year": 2026,
+					"venue": "arXiv (Cornell University)",
+					"doi": "https://doi.org/10.48550/arxiv.2609.34955",
+					"openalexId": "W7214737511",
+					"scholars": [
+						"Swagat Bordoloi"
+					]
+				},
+				{
+					"title": "Multi-wavelength polarization degree dependence of Mrk 421 for different particle energy distributions",
+					"year": 2026,
+					"venue": "arXiv (Cornell University)",
+					"doi": "https://doi.org/10.48550/arxiv.2609.37224",
+					"openalexId": "W7214950214",
+					"scholars": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"title": "The Dependence of Polarization Degree of Blazars on Particle Energy Distributions",
+					"year": 2025,
+					"venue": "The Astrophysical Journal",
+					"doi": "https://doi.org/10.3847/1538-4357/adbbb6",
+					"openalexId": "W4409554142",
+					"scholars": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"title": "Broadband spectral study of 1ES 1741+196 using Astrosat, Swift and Fermi-LAT for different particle energy distributions",
+					"year": 2025,
+					"venue": "Journal of subatomic particles and cosmology.",
+					"doi": "https://doi.org/10.1016/j.jspc.2025.100082",
+					"openalexId": "W4411189399",
+					"scholars": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"title": "Estimating the jet power from Broadband SED modelling of Mkn 501 for different particle distributions",
+					"year": 2024,
+					"venue": "Monthly Notices of the Royal Astronomical Society",
+					"doi": "https://doi.org/10.1093/mnras/stae706",
+					"openalexId": "W4392627741",
+					"scholars": [
+						"Hritwik Bora"
+					]
+				},
+				{
+					"title": "A sky survey of ultraviolet sources observed through AstroSat’s UVIT: A point source catalogue",
+					"year": 2024,
+					"venue": "Publications of the Astronomical Society of Australia",
+					"doi": "https://doi.org/10.1017/pasa.2024.80",
+					"openalexId": "W4404118288",
+					"scholars": [
+						"Swagat Bordoloi"
+					]
+				},
+				{
+					"title": "A sky survey of ultraviolet sources observed through AstroSat's UVIT: A point source catalog",
+					"year": 2024,
+					"venue": "arXiv (Cornell University)",
+					"doi": "https://doi.org/10.48550/arxiv.2411.01809",
+					"openalexId": "W4404352940",
+					"scholars": [
+						"Swagat Bordoloi"
+					]
+				}
+			]
+		},
+		{
+			"name": "Shyamal Kumar Das",
+			"openalexIds": [],
+			"skipped": "no confident ID (status: ambiguous)",
+			"scholars": []
+		}
+	]
+}

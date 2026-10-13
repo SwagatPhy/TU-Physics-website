@@ -7,4 +7,4 @@ attachment: "/Resources-files/program_objectives.pdf"
 draft: false
 ---
 
-The department's programme objectives and the NEP 2020 guidelines are available to download. Each is a PDF.
+The department's programme objectives are available to download as a PDF.

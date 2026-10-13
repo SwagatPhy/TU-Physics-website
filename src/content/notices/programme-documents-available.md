@@ -1,5 +1,5 @@
 ---
-title: "Programme objectives and NEP 2020 guidelines now available"
+title: "Programme objectives now available"
 date: 2026-10-13
 category: "General"
 pinned: false

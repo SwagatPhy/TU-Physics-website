@@ -1,5 +1,7 @@
 # Admin area: wording
 
+**ON HOLD (2026-11-03).** No admin login for now; only the main site pages are in scope. This file is kept, not deleted, so the wording can be picked up later. Do not wire any of it until Planning-manager TU reopens the admin area.
+
 Drafted 2026-11-03 by Notes-manager TU for the new `/admin` area. Plain, short and calm, for one department admin who may not be technical. Sections 1 to 3 come first because the build uses them in step 3. Anything not yet known is a `[PLACEHOLDER: ...]`.
 
 Read this first:

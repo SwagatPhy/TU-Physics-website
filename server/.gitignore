@@ -1,2 +1,0 @@
-# Local database, uploaded files and outbox emails (never commit: password hashes, sessions, personal data)
-data/

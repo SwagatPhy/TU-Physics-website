@@ -23,19 +23,18 @@ Faculty lists are commented out in the research files. Only 4 of the 8 areas hav
 
 Please confirm the faculty for each area, and the research-group wording for the four areas that have none.
 
-## 4. Photos (Script-manager TU counts 55 missing)
+## 4. Photos (50 people)
 
-The names below total 50 (5 alumni, 1 faculty/staff, 44 scholars). Script-manager TU's count of 55 is not yet reconciled with this list, so it needs checking before the department is asked.
+Reconciled with Script-manager TU: 50 people (5 alumni, 1 faculty/staff, 44 scholars). Its count of 55 missing file paths includes 5 paths that need no department input: the Nikhil Kumar Daimari photo already exists in the wrong folder (a file move), Archana P and Shahnaz Shabnam are referenced from the root folder (one photo each covers both), and `photoplaceholder.png` is a file-name fix. Ask the department only for the 50 people below.
 
 - **Alumni (5):** Dhanjit Talukdar, Dr. Jotin Gogoi, Dr. Olag Pratim Bordoloi, Dr. Ritupurna Baishya, Hirakjyoti Sarma.
 - **Faculty and staff (1):** Suman Sharma.
 - **Research scholars (44):** Abhilash Gayan, Abinash Hazarika, Achuyt Bharalee, Anjan Daimari, Anubhab Parashar Gogoi, Archana P, Arindam Saikia, Bali Kamum, Bedanta Kumar Deka, Bhaswati Kalita, Biprav Chetry, Deepshekhar Roy, Dharitree Bezboruah, Dipankar Kalita, Dipankar Ray, Gourab Pathak, Hemen Chamuah, Hritwik Bora, Istiak Khan, Jafard Ahmed, Jonmoni Dutta, Kaushik Rajbonshi, Khwairakpam Dhanish Singha, Mritunjoy Das, Neelam Agnibaishya, Niharika Bhuyan, Ningthoujam Usharani Devi, Padmini Priyanka, Panchi Bhuyan, Parashmani Thakuria, Prakash Nandi, Prankrishna Borgohain, Pritom Kumar Nath, Priyankush Deka, Pulakesh Borah, Ripunjay Pathak, Sagar Samir Kalita, Samir Sharma, Shahnaz Shabnam, Sita Chettri, Snehasish Deb, Soumadip Karmakar, Tonmoy Gogoi, Tribeni Deuri.
 
-Photos in the wrong folder:
-- Nikhil Kumar Daimari's photo is in the `People-photos/` root, not the scholars folder.
-- Archana P and Shahnaz Shabnam are also referenced from the root folder.
-
-Placeholder image: the site expects `photoplaceholder.png`. Only `photoplaceholder.jpg` and `photoplaceholder1.png` exist. Which should be used?
+Not a department request (code or file fixes):
+- Nikhil Kumar Daimari's photo is in the `People-photos/` root, not the scholars folder. Move it.
+- Archana P and Shahnaz Shabnam are also referenced from the root folder. One photo each covers both.
+- The site expects `photoplaceholder.png`, but only `photoplaceholder.jpg` and `photoplaceholder1.png` exist. Fix the file name.
 
 ## 5. Alumni consent
 

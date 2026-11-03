@@ -1,7 +1,7 @@
 ---
 specialization: "Soft Matter and Interfacial Physics"
 order: 1
-faculties: []
+# faculties: []
 description: "[PLACEHOLDER: Soft Matter and Interfacial Physics description]"
 image: "soft-matter-physics.jpg"
 ---

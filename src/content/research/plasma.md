@@ -1,7 +1,7 @@
 ---
 specialization: "Plasma Physics"
 order: 8
-faculties: []
+# faculties: []
 description: "[PLACEHOLDER: Plasma Physics description]"
 image: "plasma-physics.jpg"
 ---

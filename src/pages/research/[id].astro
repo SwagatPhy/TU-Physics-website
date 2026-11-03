@@ -15,15 +15,16 @@ export async function getStaticPaths() {
 }
 
 const { area } = Astro.props;
-const { specialization, description, faculties, image } = area.data;
+// faculties from below is removed will come from researchGroup.json file
+//const { specialization, description, faculties, image } = area.data; <= old one
+const { specialization, description, image } = area.data;
 const { Content } = await render(area);
 
-// Faculty are listed by file name ("RupjyotiGogoi"); entry ids are lower-case.
-const teaching = await getCollection('teaching');
-const teachingById = new Map(teaching.map((p) => [p.id, p.data]));
-const faculty = faculties
-	.map((f) => ({ id: f.id.toLowerCase(), group: f.group, person: teachingById.get(f.id.toLowerCase()) }))
-	.filter((f) => f.person);
+
+// faculties from researchGroups.json file now
+import groups from '../../data/researchGroups.json';
+const faculty = groups[specialization] ?? [];
+
 
 // Other areas, for the "More research" links at the bottom.
 const otherAreas = (await getCollection('research'))
@@ -52,8 +53,8 @@ const otherAreas = (await getCollection('research'))
 				<ul class="faculty-list">
 					{faculty.map((f) => (
 						<li>
-							<a href={withBase(`/people/${f.id}`)}>{f.person!.name}</a>
-							<span class="text-muted">{f.group ?? f.person!.designation}</span>
+							<a href={withBase(`/people/${f.id}`)}>{f.Title} {f.name}</a>
+							<span class="text-muted">{f.designation}</span>
 						</li>
 					))}
 				</ul>

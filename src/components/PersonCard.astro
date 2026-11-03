@@ -14,7 +14,18 @@ interface Props {
 
 const { name, role, topics = [], email, photo, href } = Astro.props;
 
-const initials = name
+//const initials = name
+//	.replace(/^(Dr|Prof)\.?\s+/i, '')
+//	.split(/\s+/)
+//	.filter(Boolean)
+//	.map((word) => word[0])
+//	.slice(0, 2)
+//	.join('')
+//	.toUpperCase();
+
+//console.log('PersonCard:', Astro.props);
+
+const initials = (name ?? '')
 	.replace(/^(Dr|Prof)\.?\s+/i, '')
 	.split(/\s+/)
 	.filter(Boolean)
@@ -30,7 +41,14 @@ const showEmail = email && email.includes('@') && !email.includes('PLACEHOLDER')
 <article class={`card person-card ${href ? 'card--link' : ''}`} data-person={`${name} ${role ?? ''} ${topics.join(' ')}`.toLowerCase()}>
 	<div class="person-card__top">
 		<div class="avatar">
-			{photo ? <img src={withBase(`/People-photos/${photo}`)} alt="" loading="lazy" decoding="async" /> : initials}
+			<!--{photo ? <img src={withBase(`/People-photos/${photo}`)} alt="" loading="lazy" decoding="async" /> : initials}-->
+			<img
+				src={withBase(`/People-photos/scholars-photos/${photo || 'photoplaceholder.png'}`)}
+				alt={initials}
+				loading="lazy"
+				decoding="async"
+				data-placeholder={withBase('/People-photos/photoplaceholder.png')}
+			/>
 		</div>
 		<div>
 			<h3 class="card__title person-card__name">

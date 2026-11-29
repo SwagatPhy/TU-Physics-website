@@ -1,7 +1,7 @@
 ---
 specialization: "Cosmology"
 order: 4
-faculties: []
+# faculties: []
 description: "[PLACEHOLDER: Cosmology description]"
 image: "cosmology.png"
 ---

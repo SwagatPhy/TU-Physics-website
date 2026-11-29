@@ -1,0 +1,126 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Icon from '../../components/Icon.astro';
+import { formatDate, isoDay } from '../../lib/date';
+import { getCurrentNotices } from '../../lib/notices';
+import { withBase } from '../../lib/url';
+
+// Each notice's body is rendered here in full (there are no separate notice pages).
+const notices = await Promise.all(
+	(await getCurrentNotices()).map(async (notice) => ({ ...notice, Content: (await render(notice)).Content })),
+);
+---
+
+<Layout title="Notices" description="Official notices from the Department of Physics, Tezpur University.">
+	<PageHeader
+		title="Notices"
+		eyebrow="Notice board"
+		lead="Official notices from the department. Pinned notices are listed first, then the newest."
+	/>
+
+	<section class="section">
+		<div class="container container--narrow">
+			<ol class="notice-list">
+				{notices.map(({ id, data, Content }) => (
+					<li class="notice" id={id} data-expires={data.expires ? isoDay(data.expires) : undefined}>
+						<article class={`card notice__card ${data.pinned ? 'notice__card--pinned' : ''}`}>
+							<div class="card__body">
+								<div class="notice__meta">
+									{data.pinned && <span class="badge badge--amber">Pinned</span>}
+									{data.category && <span class="badge">{data.category}</span>}
+									<time class="text-muted" datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+								</div>
+								<h2 class="notice__title">{data.title}</h2>
+								<div class="prose notice__body">
+									<Content />
+								</div>
+								{data.attachment && (
+									<a class="btn btn--outline notice__attachment" href={withBase(data.attachment)}>
+										<Icon name="download" /> Download attachment
+									</a>
+								)}
+								{data.expires && (
+									<p class="notice__expires text-muted">Shown until {formatDate(data.expires)}</p>
+								)}
+							</div>
+						</article>
+					</li>
+				))}
+			</ol>
+
+			<p class="empty-state" hidden={notices.length > 0}>There are no notices at the moment.</p>
+
+			<p class="notice-display-link text-muted">
+				<Icon name="eye" /> Wall-monitor view: <a href={withBase('/notices/display')}>full-screen notice display</a>
+			</p>
+		</div>
+	</section>
+</Layout>
+
+<script>
+	// Hide notices whose `expires` day has passed, even if the site was built
+	// before that day (the same check runs at build time in src/lib/notices.ts).
+	import { todayInIndia } from '../../lib/date';
+
+	const today = todayInIndia();
+	const notices = document.querySelectorAll<HTMLElement>('.notice');
+	let shown = 0;
+	for (const notice of notices) {
+		const expired = notice.dataset.expires !== undefined && notice.dataset.expires < today;
+		notice.hidden = expired;
+		if (!expired) shown++;
+	}
+	document.querySelector<HTMLElement>('.empty-state')!.hidden = shown > 0;
+</script>
+
+<style>
+	.notice-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: var(--space-md);
+	}
+
+	.notice__card--pinned {
+		border-color: var(--color-cta);
+		box-shadow: inset 4px 0 0 var(--color-cta);
+	}
+
+	.notice__meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: var(--space-xs);
+		font-size: var(--text-sm);
+	}
+
+	.notice__title {
+		font-size: 1.45rem;
+		margin: var(--space-sm) 0 var(--space-xs);
+	}
+
+	.notice__body :global(p:last-child) {
+		margin-bottom: 0;
+	}
+
+	.notice__attachment {
+		margin-top: var(--space-md);
+		align-self: flex-start;
+	}
+
+	.notice__expires {
+		margin: var(--space-sm) 0 0;
+		font-size: var(--text-sm);
+	}
+
+	.notice-display-link {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		margin-top: var(--space-lg);
+		font-size: var(--text-sm);
+	}
+</style>

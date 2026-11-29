@@ -5,18 +5,17 @@ import PageHeader from '../../components/PageHeader.astro';
 import { researchImage } from '../../lib/images';
 import { withBase } from '../../lib/url';
 
+//Importing all the *.md files under ../../content/research => The mardownfiles
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 
-// Research entries list faculty by file name ("RupjyotiGogoi"); teaching entry
-// ids are the lower-cased file name ("rupjyotigogoi").
-const teaching = await getCollection('teaching');
-const teachingById = new Map(teaching.map((p) => [p.id, p.data]));
+//importing researchGroups from '../../data/researchGroups.json' => The JSON file
+import groups from '../../data/researchGroups.json';
+
+console.log(Object.keys(groups))
 
 const areas = research.map((item) => ({
 	...item,
-	faculty: item.data.faculties
-		.map((f) => ({ id: f.id.toLowerCase(), person: teachingById.get(f.id.toLowerCase()) }))
-		.filter((f) => f.person),
+	faculty: groups[item.data.specialization] ?? [],
 }));
 ---
 
@@ -49,7 +48,7 @@ const areas = research.map((item) => ({
 										<span class="card__eyebrow">Faculty</span>
 										<ul class="faculty-names">
 											{item.faculty.map((f) => (
-												<li><a href={withBase(`/people/${f.id}`)}>{f.person!.name}</a></li>
+												<li><a href={withBase(`/people/${f.id}`)}>{f.name}</a></li>
 											))}
 										</ul>
 									</div>
@@ -78,5 +77,17 @@ const areas = research.map((item) => ({
 	.faculty-names a {
 		position: relative;
 		z-index: 1;
+	}
+	.card__media {
+		width: 100%;
+		height: 220px;
+		overflow: hidden;
+	}
+
+	.card__media img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
 	}
 </style>

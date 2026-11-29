@@ -1,0 +1,467 @@
+---
+// Wall-monitor view of the notices: open /dphy/notices/display/ full screen on
+// a landscape TV (built for 1920x1080, scales to other sizes). No site header
+// or footer, no interaction. Notices fade through one at a time; pinned
+// notices stay on screen longer and are always listed along the bottom.
+// The page reloads itself every few minutes to pick up newly deployed notices
+// (setup steps: "Notices on the wall monitor" in README.md).
+import '../../styles/global.css';
+import { render } from 'astro:content';
+import { formatDate, isoDay } from '../../lib/date';
+import { getCurrentNotices } from '../../lib/notices';
+import { withBase } from '../../lib/url';
+
+const notices = await Promise.all(
+	(await getCurrentNotices()).map(async (notice) => ({ ...notice, Content: (await render(notice)).Content })),
+);
+const pinned = notices.filter((notice) => notice.data.pinned);
+const expiresOf = (expires?: Date) => (expires ? isoDay(expires) : undefined);
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
+		/>
+		<title>Notices display | Department of Physics, Tezpur University</title>
+	</head>
+	<body>
+		<div class="display">
+			<header class="display__header">
+				<div class="display__brand">
+					<svg class="display__mark" viewBox="0 0 48 48" aria-hidden="true">
+						<circle cx="24" cy="24" r="23" fill="#ffffff" fill-opacity="0.08" />
+						<g fill="none" stroke="#c7dce5" stroke-width="1.6">
+							<ellipse cx="24" cy="24" rx="16" ry="6.5" />
+							<ellipse cx="24" cy="24" rx="16" ry="6.5" transform="rotate(60 24 24)" />
+							<ellipse cx="24" cy="24" rx="16" ry="6.5" transform="rotate(120 24 24)" />
+						</g>
+						<circle cx="24" cy="24" r="3.2" fill="#7bd9b0" />
+						<circle cx="40" cy="24" r="1.8" fill="#ffbf3e" />
+					</svg>
+					<div>
+						<p class="display__name">Department of Physics</p>
+						<p class="display__sub">Tezpur University · Notice board</p>
+					</div>
+				</div>
+				<div class="display__clock">
+					<time class="display__time" id="display-time">--:--</time>
+					<span class="display__date" id="display-date"></span>
+				</div>
+			</header>
+
+			<main class="display__stage">
+				{notices.map(({ id, data, Content }, i) => (
+					<article
+						class={`slide ${data.pinned ? 'slide--pinned' : ''} ${i === 0 ? 'is-active' : ''}`}
+						data-expires={expiresOf(data.expires)}
+						data-pinned={data.pinned ? 'true' : undefined}
+						id={`slide-${id}`}
+					>
+						<div class="slide__content">
+							<div class="slide__meta">
+								{data.pinned && <span class="slide__badge slide__badge--pinned">Pinned</span>}
+								{data.category && <span class="slide__badge">{data.category}</span>}
+								<span>{formatDate(data.date)}</span>
+							</div>
+							<h1 class="slide__title">{data.title}</h1>
+							<div class="slide__body">
+								<Content />
+							</div>
+							{data.attachment && (
+								<p class="slide__note">Attachment available at tezu.ernet.in/dphy/notices</p>
+							)}
+						</div>
+					</article>
+				))}
+				<p class="display__empty" hidden={notices.length > 0}>There are no notices at the moment.</p>
+			</main>
+
+			<footer class="display__footer">
+				<div class="display__pinned" hidden={pinned.length === 0}>
+					<span class="display__pinned-label">Pinned</span>
+					<ul>
+						{pinned.map(({ data }) => <li data-expires={expiresOf(data.expires)}>{data.title}</li>)}
+					</ul>
+				</div>
+				<div class="display__position">
+					<span id="display-counter"></span>
+					<span class="display__url">tezu.ernet.in/dphy/notices</span>
+				</div>
+				<div class="display__progress" id="display-progress"></div>
+			</footer>
+		</div>
+	</body>
+</html>
+
+<script>
+	import { todayInIndia } from '../../lib/date';
+
+	const SECONDS_PER_NOTICE = 12;
+	const SECONDS_PER_PINNED_NOTICE = 18;
+	const RELOAD_EVERY_MINUTES = 10;
+
+	// Clock ----------------------------------------------------------------
+	const timeEl = document.getElementById('display-time')!;
+	const dateEl = document.getElementById('display-date')!;
+	const timeFormat = new Intl.DateTimeFormat('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
+	const dateFormat = new Intl.DateTimeFormat('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
+
+	function updateClock() {
+		const now = new Date();
+		timeEl.textContent = timeFormat.format(now);
+		dateEl.textContent = dateFormat.format(now);
+	}
+	updateClock();
+	setInterval(updateClock, 1000);
+
+	// Fit long notices on screen: shrink the text until the notice fits. ---
+	const slides = [...document.querySelectorAll<HTMLElement>('.slide')];
+
+	function fitToScreen(slide: HTMLElement) {
+		const content = slide.querySelector<HTMLElement>('.slide__content')!;
+		let percent = 100;
+		slide.style.setProperty('--fit', '1');
+		while (content.scrollHeight > content.clientHeight && percent > 50) {
+			percent -= 5;
+			slide.style.setProperty('--fit', String(percent / 100));
+		}
+	}
+	const fitAll = () => slides.forEach(fitToScreen);
+	document.fonts.ready.then(fitAll);
+	window.addEventListener('resize', fitAll);
+
+	// Rotation ---------------------------------------------------------------
+	// Expiry is re-checked before every change, so a notice drops out on the
+	// day after its `expires` date even if nobody has rebuilt the site.
+	const counterEl = document.getElementById('display-counter')!;
+	const progressEl = document.getElementById('display-progress')!;
+	const emptyEl = document.querySelector<HTMLElement>('.display__empty')!;
+	const pinnedStrip = document.querySelector<HTMLElement>('.display__pinned')!;
+	const isExpired = (el: HTMLElement) => el.dataset.expires !== undefined && el.dataset.expires < todayInIndia();
+
+	let current = slides.findIndex((slide) => slide.classList.contains('is-active'));
+
+	function show(slide: HTMLElement | undefined) {
+		slides.forEach((s) => s.classList.toggle('is-active', s === slide));
+		emptyEl.hidden = slide !== undefined;
+
+		// Pinned strip along the bottom: only notices that are still current.
+		const pinnedItems = [...pinnedStrip.querySelectorAll<HTMLElement>('li')];
+		pinnedItems.forEach((item) => (item.hidden = isExpired(item)));
+		pinnedStrip.hidden = pinnedItems.every((item) => item.hidden);
+
+		const live = slides.filter((s) => !isExpired(s));
+		counterEl.textContent = slide && live.length > 1 ? `${live.indexOf(slide) + 1} / ${live.length}` : '';
+
+		// Restart the progress bar for this notice's duration.
+		const seconds = slide?.dataset.pinned ? SECONDS_PER_PINNED_NOTICE : SECONDS_PER_NOTICE;
+		progressEl.style.animation = 'none';
+		progressEl.offsetWidth; // restart the CSS animation
+		progressEl.style.animation = live.length > 1 ? `display-progress ${seconds}s linear` : 'none';
+
+		setTimeout(showNext, seconds * 1000);
+	}
+
+	function showNext() {
+		// Next notice that has not expired, wrapping round to the start.
+		for (let step = 1; step <= slides.length; step++) {
+			const index = (current + step) % slides.length;
+			if (!isExpired(slides[index])) {
+				current = index;
+				return show(slides[index]);
+			}
+		}
+		show(undefined); // every notice has expired
+	}
+
+	if (slides.length === 0) show(undefined);
+	else if (isExpired(slides[current])) showNext();
+	else show(slides[current]);
+
+	// Reload now and then to pick up newly deployed notices. Check first that
+	// the site answers, so a network outage never leaves an error page on the
+	// screen; if it doesn't, keep the current page and try again later.
+	setInterval(async () => {
+		try {
+			const response = await fetch(location.href, { cache: 'no-store' });
+			if (response.ok) location.reload();
+		} catch {
+			/* offline: try again next time */
+		}
+	}, RELOAD_EVERY_MINUTES * 60 * 1000);
+</script>
+
+<style>
+	/* Sized in vh so the layout scales with the screen (designed at 1920x1080). */
+	:global(html),
+	:global(body) {
+		height: 100%;
+		margin: 0;
+		overflow: hidden;
+		cursor: none;
+		background: var(--navy);
+	}
+
+	.display {
+		display: grid;
+		grid-template-rows: auto 1fr auto;
+		height: 100vh;
+		color: var(--color-on-dark);
+		background:
+			radial-gradient(circle at 100% 0%, rgba(123, 217, 176, 0.12), transparent 40%),
+			var(--navy);
+	}
+
+	/* Header: department name and clock */
+	.display__header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 3vh 5vh;
+		border-bottom: 1px solid rgba(199, 220, 229, 0.25);
+	}
+
+	.display__brand {
+		display: flex;
+		align-items: center;
+		gap: 2.2vh;
+	}
+
+	.display__mark {
+		width: 9vh;
+		height: 9vh;
+	}
+
+	.display__name {
+		margin: 0;
+		font-family: var(--font-serif);
+		font-size: 4.4vh;
+		font-weight: 600;
+		line-height: 1.1;
+		color: var(--color-on-dark);
+	}
+
+	.display__sub {
+		margin: 0.6vh 0 0;
+		font-size: 2.4vh;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--color-on-dark-muted);
+	}
+
+	.display__clock {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+	}
+
+	.display__time {
+		font-size: 6.5vh;
+		font-weight: 600;
+		line-height: 1;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.display__date {
+		margin-top: 0.8vh;
+		font-size: 2.6vh;
+		color: var(--color-on-dark-muted);
+	}
+
+	/* Stage: one notice at a time, fading in and out */
+	.display__stage {
+		position: relative;
+		min-height: 0;
+	}
+
+	.slide {
+		position: absolute;
+		inset: 0;
+		padding: 5vh 7vh;
+		opacity: 0;
+		transition: opacity 1s ease;
+		--fit: 1; /* reduced by the script for very long notices */
+	}
+
+	.slide.is-active {
+		opacity: 1;
+	}
+
+	/* Fills the slide inside its padding; the script compares its scroll
+	   height with this box to see whether the notice fits. */
+	.slide__content {
+		height: 100%;
+		overflow: hidden;
+	}
+
+	.slide--pinned {
+		box-shadow: inset 1.2vh 0 0 var(--color-cta);
+	}
+
+	.slide__meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 1.6vh;
+		font-size: calc(2.8vh * var(--fit));
+		color: var(--color-on-dark-muted);
+	}
+
+	.slide__badge {
+		padding: 0.5vh 1.8vh;
+		border-radius: var(--radius-pill);
+		border: 2px solid var(--color-on-dark-muted);
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--color-on-dark);
+	}
+
+	.slide__badge--pinned {
+		border-color: var(--color-cta);
+		background: var(--color-cta);
+		color: var(--navy);
+	}
+
+	.slide__title {
+		max-width: 75ch;
+		margin: 3vh 0 3.5vh;
+		font-size: calc(7.4vh * var(--fit));
+		line-height: 1.12;
+		color: var(--color-on-dark);
+	}
+
+	.slide__body {
+		max-width: 60ch;
+		font-size: calc(3.9vh * var(--fit));
+		line-height: 1.45;
+		color: var(--color-on-dark);
+	}
+
+	.slide__body :global(p) {
+		margin: 0 0 1.8vh;
+	}
+
+	.slide__body :global(a) {
+		color: inherit;
+	}
+
+	.slide__note {
+		margin: 3vh 0 0;
+		font-size: calc(2.6vh * var(--fit));
+		color: var(--color-on-dark-muted);
+	}
+
+	.display__empty {
+		position: absolute;
+		inset: 0;
+		display: grid;
+		place-items: center;
+		margin: 0;
+		font-size: 4.5vh;
+		color: var(--color-on-dark-muted);
+	}
+
+	.display__empty[hidden] {
+		display: none;
+	}
+
+	/* Footer: pinned titles, position, progress */
+	.display__footer {
+		position: relative;
+		display: flex;
+		align-items: center;
+		gap: 4vh;
+		min-height: 9vh;
+		padding: 2vh 5vh;
+		background: rgba(0, 0, 0, 0.22);
+	}
+
+	.display__pinned {
+		display: flex;
+		align-items: center;
+		gap: 2vh;
+		min-width: 0;
+		flex: 1;
+		font-size: 2.8vh;
+	}
+
+	.display__pinned[hidden] {
+		display: none;
+	}
+
+	.display__pinned-label {
+		flex-shrink: 0;
+		padding: 0.5vh 1.8vh;
+		border-radius: var(--radius-pill);
+		background: var(--color-cta);
+		color: var(--navy);
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+	}
+
+	.display__pinned ul {
+		display: flex;
+		gap: 3vh;
+		min-width: 0;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		overflow: hidden;
+		white-space: nowrap;
+	}
+
+	.display__pinned li {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		font-weight: 600;
+	}
+
+	.display__pinned li + li::before {
+		content: '•';
+		margin-right: 3vh;
+		color: var(--color-cta);
+	}
+
+	.display__position {
+		display: flex;
+		align-items: center;
+		gap: 3vh;
+		margin-left: auto;
+		font-size: 2.4vh;
+		color: var(--color-on-dark-muted);
+		font-variant-numeric: tabular-nums;
+	}
+
+	.display__url {
+		font-weight: 600;
+	}
+
+	.display__progress {
+		position: absolute;
+		top: 0;
+		left: 0;
+		height: 0.5vh;
+		width: 0;
+		background: var(--color-accent);
+	}
+
+	@keyframes display-progress {
+		from {
+			width: 0;
+		}
+		to {
+			width: 100%;
+		}
+	}
+</style>

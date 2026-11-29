@@ -17,5 +17,8 @@ node_modules/
 # jetbrains setting folder
 .idea/
 
+# OpenAlex API response cache (scripts/openalex-publications.js)
+scripts/output/.cache/
+
 # old claude worktrees (local checkouts, not part of the site)
 .claude/worktrees/

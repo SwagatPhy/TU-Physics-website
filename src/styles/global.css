@@ -345,6 +345,7 @@ hr {
 	color: var(--color-text);
 	text-decoration: none;
 	border-radius: var(--radius-sm);
+	white-space: nowrap;
 	transition: color 0.2s var(--ease), background-color 0.2s var(--ease);
 }
 
@@ -396,6 +397,12 @@ hr {
 	display: block;
 }
 
+.site-nav {
+	display: flex;
+	align-items: center;
+	gap: var(--space-sm);
+}
+
 /* Below ~1120px the nav collapses into a drop-down panel */
 @media (max-width: 70rem) {
 	.nav-toggle {
@@ -418,11 +425,18 @@ hr {
 		display: none;
 	}
 
+	.site-nav {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+	}
+
 	.site-nav ul {
 		flex-direction: column;
 		align-items: stretch;
 		gap: 0;
 		padding: var(--space-xs) var(--space-md) var(--space-md);
+		width: 100%;
 		max-width: var(--max-width);
 		margin-inline: auto;
 	}

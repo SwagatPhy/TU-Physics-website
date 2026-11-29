@@ -1,6 +1,6 @@
 # Admissions — National (Indian Students)
 
-Four programs available: **Integrated BSc-MSc**, **Integrated BSc-BEd**, **MSc**, **PhD**
+Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 
 **Note:** Existing src/content/admissions/*.md text is starter copy only, not verified facts. This document reflects the restructured programs.
 
@@ -37,40 +37,7 @@ Four programs available: **Integrated BSc-MSc**, **Integrated BSc-BEd**, **MSc**
 
 ---
 
-## Program 2: Integrated BSc-BEd (5 years)
-
-**Tagline:** [PLACEHOLDER — e.g. "Teacher-education pathway: earn B.Sc. and B.Ed. in Physics while training to teach at secondary level"]
-
-**Duration:** [PLACEHOLDER — 5 years / 10 semesters]
-
-**Seats:** [PLACEHOLDER — XX national seats]
-
-### Eligibility
-- [PLACEHOLDER — 10+2 / Higher Secondary with Physics, Chemistry, Mathematics]
-- [PLACEHOLDER — minimum XX% marks / CGPA requirement]
-- [PLACEHOLDER — pass teacher-aptitude assessment (if required)]
-- [PLACEHOLDER — health/fitness requirements for teaching profession]
-
-### How to Apply
-1. Visit [PLACEHOLDER Tezpur University Admissions Portal]
-2. Select "Integrated BSc-BEd Physics (National)"
-3. Complete application form
-4. Upload required documents
-5. Pay application fee: [PLACEHOLDER amount in INR]
-6. Submit and save receipt
-
-**Selection:** [PLACEHOLDER — Entrance exam with teaching-aptitude component / Merit-based]
-
-### Key Dates
-- **Application Opens:** [PLACEHOLDER Month DD]
-- **Deadline:** [PLACEHOLDER Month DD]
-- **Entrance Exam:** [PLACEHOLDER Month DD]
-- **Selection Result:** [PLACEHOLDER Month DD]
-- **Semester Starts:** [PLACEHOLDER Month DD]
-
----
-
-## Program 3: Master of Science (MSc Physics) (2 years)
+## Program 2: Master of Science (MSc Physics) (2 years)
 
 **Tagline:** [PLACEHOLDER — e.g. "Advanced study in physics with research focus; for B.Sc. Physics graduates"]
 
@@ -102,9 +69,11 @@ Four programs available: **Integrated BSc-MSc**, **Integrated BSc-BEd**, **MSc**
 
 ---
 
-## Program 4: Doctor of Philosophy (PhD)
+## Program 3: Doctor of Philosophy (PhD)
 
-**Tagline:** [PLACEHOLDER — e.g. "Doctoral research in physics; develop expertise, conduct original research, and contribute to the field"]
+**Tagline:** "Doctoral research in physics at Tezpur University." (approved headline, Planning-manager TU; live on `src/content/admissions/phd.md` via branch `phd-tagline`, commit 579a1d4)
+
+**Sub-line:** [PLACEHOLDER — waits on the supervisor-model decision; see "PhD tagline options" below]
 
 **Duration:** [PLACEHOLDER — typically 4–6 years]
 
@@ -133,6 +102,35 @@ Four programs available: **Integrated BSc-MSc**, **Integrated BSc-BEd**, **MSc**
 - **Interview/Evaluation:** [PLACEHOLDER Month DD]
 - **Result Announcement:** [PLACEHOLDER Month DD]
 - **Registration Opens:** [PLACEHOLDER Month DD]
+
+### PhD tagline options (drafted 2026-11-29, for Planning-manager TU)
+
+**Status:** Option 5 is approved as the headline and is on branch `phd-tagline` (commit 579a1d4). The sub-line is still open, pending the supervisor-model decision.
+
+Sources: `content-notes/` and `src/content/admissions/phd.md` only. Nothing here states rankings, funding amounts or seat numbers. Variants marked [PLACEHOLDER] depend on a fact the department has not yet confirmed.
+
+**Aspirational**
+1. "Go deeper than the textbook. Build the research career you want." (11 words)
+
+**Research-focused**
+2. "Original research, guided by faculty supervisors." (6 words) [PLACEHOLDER — confirm the supervisor model with the department]
+3. "Doctoral research in physics, from first question to thesis." (9 words) [PLACEHOLDER — confirm the supervisor model with the department]
+
+**Community-focused**
+4. "Join a community of physicists asking hard questions together." (10 words) [PLACEHOLDER — confirm department culture and lab life]
+
+**Plain / formal**
+5. "Doctoral research in physics at Tezpur University." (7 words) — approved headline
+6. "Doctor of Philosophy in Physics, Department of Physics, Tezpur University." (10 words)
+
+**Top 2 picks**
+
+- **Option 1 (aspirational):** "Go deeper than the textbook. Build the research career you want."
+  Sub-line: "Our PhD program is a research degree in which you develop an original line of inquiry under faculty guidance."
+- **Option 5 (plain):** "Doctoral research in physics at Tezpur University."
+  Sub-line: "Candidates apply with a research proposal and are matched to a faculty supervisor in the Department of Physics."
+
+**Recommendation:** Option 1 leads. Option 5 is the safest choice because it depends on no unverified fact. Both sub-lines rest on the supervisor model in `phd.md`, so the department should confirm that model before either goes live.
 
 ---
 
@@ -164,18 +162,6 @@ Four programs available: **Integrated BSc-MSc**, **Integrated BSc-BEd**, **MSc**
 - Confirmed duration (years/semesters)
 - Eligibility criteria (subjects required, minimum percentage/GPA)
 - Entrance exam: yes/no? (if yes: format, date, syllabus)
-- Application window and deadline dates
-- Selection method details
-- Per-semester tuition fee
-- Scholarships/financial aid available
-
-**Integrated BSc-BEd:**
-- Exact seat allocation (national)
-- Confirmed duration (years/semesters)
-- Eligibility criteria (subjects, minimum percentage/GPA)
-- Teacher-aptitude assessment: format, scoring, pass requirement?
-- Health/fitness requirements for teacher-education program
-- Entrance exam details (written + aptitude component format/date)
 - Application window and deadline dates
 - Selection method details
 - Per-semester tuition fee

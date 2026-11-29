@@ -1,0 +1,866 @@
+{
+	"generated": "2026-10-13T12:10:31.909Z",
+	"institution": "I126601174",
+	"faculty": [
+		{
+			"name": "Dambarudhar Mohanta",
+			"researchAreas": [
+				"Condensed Matter Physics",
+				"Nanoscale and Soft Matter Physics",
+				"Radiation Induced Effects"
+			],
+			"status": "ambiguous",
+			"candidates": [
+				{
+					"openalexId": "A5036189095",
+					"displayName": "Dambarudhar Mohanta",
+					"worksCount": 202,
+					"orcid": "https://orcid.org/0000-0002-1750-7620",
+					"nameVariants": [
+						"Dambarudhar Mohanta",
+						"D MOHANTA",
+						"D Mohanta",
+						"D. Mohanta",
+						"DAMBARUDHAR MOHANTA",
+						"Dambarudhar MOHANTA",
+						"Mohanta, Dambarudhar"
+					],
+					"topTopics": [
+						"Quantum Dots Synthesis And Properties",
+						"Luminescence Properties of Advanced Materials",
+						"ZnO doping and properties",
+						"2D Materials and Applications",
+						"Graphene research and applications"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": []
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Diana Thongjaomayum",
+			"researchAreas": [
+				"Nonequilibrium Statistical Mechanics",
+				"Disordered System",
+				"Interacting quantum particles"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5087869562",
+					"displayName": "Diana Thongjaomayum",
+					"worksCount": 16,
+					"orcid": "https://orcid.org/0000-0002-3864-9185",
+					"nameVariants": [
+						"Diana Thongjaomayum",
+						"Thongjaomayum, Diana"
+					],
+					"topTopics": [
+						"Theoretical and Computational Physics",
+						"Stochastic processes and statistical mechanics",
+						"Material Dynamics and Properties",
+						"Quantum many-body systems",
+						"Complex Network Analysis Techniques"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"stati",
+						"mecha",
+						"quant"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Gazi Ameen Ahmed",
+			"researchAreas": [
+				"Laser Physics",
+				"Computer Simulation",
+				"Photonics",
+				"Nanoscience"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5035565850",
+					"displayName": "Gazi A. Ahmed",
+					"worksCount": 115,
+					"orcid": "https://orcid.org/0000-0002-0631-4831",
+					"nameVariants": [
+						"Gazi A. Ahmed",
+						"Ahmed, Gazi A.",
+						"Ahmed, Gazi Ameen",
+						"G A Ahmed",
+						"G. A. Ahmed",
+						"G.A. Ahmed",
+						"GAZI A. AHMED",
+						"Gazi A Ahmed",
+						"Gazi Ameen Ahmed"
+					],
+					"topTopics": [
+						"Quantum Dots Synthesis And Properties",
+						"TiO2 Photocatalysis and Solar Cells",
+						"2D Materials and Applications",
+						"Atmospheric aerosols and clouds",
+						"ZnO doping and properties"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"photo"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Jayanta Kumar Sarma",
+			"researchAreas": [
+				"Theoretical High Energy Physics",
+				"Particle Physics"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5103241230",
+					"displayName": "Jayanta Kumar Sarma",
+					"worksCount": 83,
+					"orcid": "https://orcid.org/0000-0001-8854-0308",
+					"nameVariants": [
+						"Jayanta Kumar Sarma",
+						"J K Sarma",
+						"J. K. Sarma",
+						"J.K. Sarma",
+						"J. K. Sarma",
+						"JAYANTA KUMAR SARMA",
+						"Jayanta K. Sarma",
+						"Sarma, J K",
+						"Sarma, J. K.",
+						"Sarma, Jayanta Kumar"
+					],
+					"topTopics": [
+						"Particle physics theoretical and experimental studies",
+						"Quantum Chromodynamics and Particle Interactions",
+						"High-Energy Particle Collisions Research",
+						"Quantum and Classical Electrodynamics",
+						"Stellar, planetary, and galactic studies"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"high",
+						"energ",
+						"parti"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Jugal Lahkar",
+			"researchAreas": [
+				"Extra-dimensions",
+				"Non Perturbative QCD",
+				"Heavy Flavour Mesons"
+			],
+			"status": "ambiguous",
+			"candidates": [
+				{
+					"openalexId": "A5042385821",
+					"displayName": "Jugal Lahkar",
+					"worksCount": 12,
+					"orcid": "https://orcid.org/0009-0001-0897-3427",
+					"nameVariants": [
+						"Jugal Lahkar",
+						"Lahkar, Jugal"
+					],
+					"topTopics": [
+						"Particle physics theoretical and experimental studies",
+						"Quantum Chromodynamics and Particle Interactions",
+						"High-Energy Particle Collisions Research",
+						"Black Holes and Theoretical Physics",
+						"Noncommutative and Quantum Gravity Theories"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": []
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Moon Moon Devi",
+			"researchAreas": [
+				"Experimental High Energy and Astro-particle Physics",
+				"Neutrino Physics",
+				"UHE Cosmic Rays and Extensive Air Showers",
+				"Detector Instrumentation and Data Acquisition"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5047075412",
+					"displayName": "Moon Moon Devi",
+					"worksCount": 61,
+					"orcid": "https://orcid.org/0000-0001-6569-0792",
+					"nameVariants": [
+						"Moon Moon Devi",
+						"Devi, M. M.",
+						"Devi, M.M.",
+						"Devi, Moon Moon",
+						"M. M. Devi",
+						"M.M. Devi",
+						"Moon  Moon  Devi",
+						"MoonMoon Devi"
+					],
+					"topTopics": [
+						"Neutrino Physics Research",
+						"Particle physics theoretical and experimental studies",
+						"Particle Detector Development and Performance",
+						"Astrophysics and Cosmic Phenomena",
+						"Noncommutative and Quantum Gravity Theories"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"high",
+						"energ",
+						"astro",
+						"parti",
+						"neutr",
+						"cosmi",
+						"detec"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Mrinal Kumar Das",
+			"researchAreas": [
+				"High Energy Physics (Theory and Phenomenology)",
+				"Physics beyond Standard Model",
+				"Origin of Neutrino masses and mixing",
+				"Matter-antimatter asymmetry of the universe",
+				"Dark Matter"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5042758142",
+					"displayName": "Mrinal Kumar Das",
+					"worksCount": 100,
+					"orcid": "https://orcid.org/0000-0001-6969-4352",
+					"nameVariants": [
+						"Mrinal Kumar Das",
+						"Das, Mrinal K.",
+						"Das, Mrinal Kumar",
+						"M. K. Das",
+						"M.K. Das",
+						"Mrinal Kr. Das"
+					],
+					"topTopics": [
+						"Particle physics theoretical and experimental studies",
+						"Neutrino Physics Research",
+						"Advanced Mathematical Theories and Applications",
+						"Dark Matter and Cosmic Phenomena",
+						"Cosmology and Gravitation Theories"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"high",
+						"energ",
+						"pheno",
+						"neutr",
+						"matte",
+						"dark"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Nidhi Bhattacharya",
+			"researchAreas": [
+				"Microwave Materials and Technology",
+				"Instrumentation"
+			],
+			"status": "ambiguous",
+			"candidates": [
+				{
+					"openalexId": "A5038117381",
+					"displayName": "Nidhi Saxena Bhattacharyya",
+					"worksCount": 86,
+					"orcid": "https://orcid.org/0000-0003-2671-6982",
+					"nameVariants": [
+						"Nidhi Saxena Bhattacharyya",
+						"N. S. Bhattacharyya",
+						"N.S. Bhattacharyya",
+						"Nidhi Bhattacharyya",
+						"Nidhi S Bhattacharyya",
+						"Nidhi S. Bhattacharya",
+						"Nidhi S. Bhattacharyya"
+					],
+					"topTopics": [
+						"Advanced Antenna and Metasurface Technologies",
+						"Electromagnetic wave absorption materials",
+						"Antenna Design and Analysis",
+						"Microwave Engineering and Waveguides",
+						"Magnetic Properties and Synthesis of Ferrites"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"surname spelled differently"
+					],
+					"sharedTopicWords": [
+						"micro",
+						"mater",
+						"techn"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Nilakshi Das",
+			"researchAreas": [
+				"Strongly coupled complex plasma",
+				"Laser - Plasma interaction"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5076450406",
+					"displayName": "Nilakshi Das",
+					"worksCount": 59,
+					"orcid": "https://orcid.org/0000-0001-6067-1808",
+					"nameVariants": [
+						"Nilakshi Das",
+						"Das, Nilakshi",
+						"N Das",
+						"N. DAS",
+						"N. Das",
+						"NILAKSHI DAS"
+					],
+					"topTopics": [
+						"Dust and Plasma Wave Phenomena",
+						"Plasma Diagnostics and Applications",
+						"Ionosphere and magnetosphere dynamics",
+						"Laser-Plasma Interactions and Diagnostics",
+						"Vacuum and Plasma Arcs"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"plasm",
+						"laser",
+						"inter"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Pabitra Nath",
+			"researchAreas": [
+				"Fiber optic sensors and instrumentation",
+				"Photonic crystal modelling",
+				"SERS",
+				"Bio-medical imaging and instrumentation"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5083566654",
+					"displayName": "Pabitra Nath",
+					"worksCount": 84,
+					"orcid": "https://orcid.org/0000-0003-3768-076X",
+					"nameVariants": [
+						"Pabitra Nath",
+						"Nath Pabitra",
+						"P Nath",
+						"P. NATH",
+						"P. Nath",
+						"PABITRA NATH"
+					],
+					"topTopics": [
+						"Analytical Chemistry and Sensors",
+						"Biosensors and Analytical Detection",
+						"Gold and Silver Nanoparticles Synthesis and Applications",
+						"SARS-CoV-2 detection and testing",
+						"Advanced Fiber Optic Sensors"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"fiber",
+						"optic",
+						"senso"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Pralay Kumar Karmakar",
+			"researchAreas": [
+				"Plasma Physics",
+				"Theoretical Physics",
+				"Astrophysics"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5054137082",
+					"displayName": "Pralay Kumar Karmakar",
+					"worksCount": 140,
+					"orcid": "https://orcid.org/0000-0002-3078-9247",
+					"nameVariants": [
+						"Pralay Kumar Karmakar",
+						"P K KARMAKAR",
+						"P K Karmakar",
+						"P. K. Karmakar",
+						"P.K. Karmakar",
+						"PRALAY KUMAR KARMAKAR",
+						"Pralay K. Karmakar",
+						"Pralay Kr Karmakar",
+						"Pralay Kumar Karmakar"
+					],
+					"topTopics": [
+						"Dust and Plasma Wave Phenomena",
+						"Ionosphere and magnetosphere dynamics",
+						"Astrophysics and Star Formation Studies",
+						"Solar and Space Plasma Dynamics",
+						"Nonlinear Waves and Solitons"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"plasm",
+						"astro"
+					]
+				},
+				{
+					"openalexId": "A5073957407",
+					"displayName": "Pralay Kumar Karmakar",
+					"worksCount": 26,
+					"orcid": "https://orcid.org/0000-0003-0898-4166",
+					"nameVariants": [
+						"Pralay Kumar Karmakar",
+						"Karmakar, Pralay Kumar",
+						"P K Karmakar",
+						"P.K. Karmakar"
+					],
+					"topTopics": [
+						"Dust and Plasma Wave Phenomena",
+						"Stellar, planetary, and galactic studies",
+						"Ionosphere and magnetosphere dynamics",
+						"Pulsars and Gravitational Waves Research",
+						"Plasma Diagnostics and Applications"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"plasm",
+						"astro"
+					]
+				},
+				{
+					"openalexId": "A5157879832",
+					"displayName": "Pralay Kumar Karmakar",
+					"worksCount": 3,
+					"orcid": null,
+					"nameVariants": [
+						"Pralay Kumar Karmakar",
+						"Karmakar, Pralay Kumar"
+					],
+					"topTopics": [
+						"Dust and Plasma Wave Phenomena",
+						"Black Holes and Theoretical Physics",
+						"Cosmology and Gravitation Theories",
+						"Ionosphere and magnetosphere dynamics",
+						"Nonlinear Waves and Solitons"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"plasm",
+						"astro"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Pritam Deb",
+			"researchAreas": [
+				"Surface and Interface",
+				"Mesoscopic Physics",
+				"Topological Quantum materials",
+				"Quantum energy materials",
+				"Low dimension magnetism",
+				"Molecular Imaging"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5017539368",
+					"displayName": "Pritam Deb",
+					"worksCount": 170,
+					"orcid": "https://orcid.org/0000-0003-4461-8120",
+					"nameVariants": [
+						"Pritam Deb",
+						"Deb, Pritam",
+						"P Deb",
+						"P. DEB",
+						"P. Deb",
+						"PRITAM DEB"
+					],
+					"topTopics": [
+						"2D Materials and Applications",
+						"Characterization and Applications of Magnetic Nanoparticles",
+						"Magnetic Properties and Synthesis of Ferrites",
+						"Magnetic properties of thin films",
+						"Topological Materials and Phenomena"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"topol",
+						"mater",
+						"magne",
+						"molec"
+					]
+				},
+				{
+					"openalexId": "A5150664579",
+					"displayName": "P. Deb",
+					"worksCount": 1,
+					"orcid": "https://orcid.org/0000-0003-4461-8120",
+					"nameVariants": [
+						"P. Deb",
+						"Pritam Deb"
+					],
+					"topTopics": [
+						"Supercapacitor Materials and Fabrication",
+						"Advanced battery technologies research",
+						"MXene and MAX Phase Materials"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"mater",
+						"magne"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Rajib Biswas",
+			"researchAreas": [
+				"Geophysics",
+				"Seismic Microzonation",
+				"Optoelectronics",
+				"Fiber Optics and Instrumentation",
+				"Nano materials"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5052976840",
+					"displayName": "Rajib Biswas",
+					"worksCount": 170,
+					"orcid": "https://orcid.org/0000-0001-6246-2196",
+					"nameVariants": [
+						"Rajib Biswas",
+						"Biswas R",
+						"Biswas, R.",
+						"Biswas, Rajib",
+						"R Biswas",
+						"R. Biswas"
+					],
+					"topTopics": [
+						"Gold and Silver Nanoparticles Synthesis and Applications",
+						"Advanced Fiber Optic Sensors",
+						"Seismic Performance and Analysis",
+						"Seismic Waves and Analysis",
+						"earthquake and tectonic studies"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"geoph",
+						"seism",
+						"fiber",
+						"optic",
+						"mater"
+					]
+				},
+				{
+					"openalexId": "A5124162625",
+					"displayName": "Rajib Biswas",
+					"worksCount": 8,
+					"orcid": "https://orcid.org/0000-0001-6246-2196",
+					"nameVariants": [
+						"Rajib Biswas"
+					],
+					"topTopics": [
+						"Electrochemical sensors and biosensors",
+						"Electrospun Nanofibers in Biomedical Applications",
+						"Microplastics and Plastic Pollution",
+						"Electrochemical Analysis and Applications",
+						"TiO2 Photocatalysis and Solar Cells"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"micro"
+					]
+				},
+				{
+					"openalexId": "A5098754126",
+					"displayName": "Rajib Biswas",
+					"worksCount": 6,
+					"orcid": null,
+					"nameVariants": [
+						"Rajib Biswas"
+					],
+					"topTopics": [
+						"Quantum Dots Synthesis And Properties",
+						"Nanoplatforms for cancer theranostics",
+						"Carbon and Quantum Dots Applications",
+						"T-cell and B-cell Immunology",
+						"Malaria Research and Control"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"mater"
+					]
+				},
+				{
+					"openalexId": "A5112453068",
+					"displayName": "Rajib Biswas",
+					"worksCount": 5,
+					"orcid": "https://orcid.org/0000-0001-6246-2196",
+					"nameVariants": [
+						"Rajib Biswas",
+						"Biswas, R."
+					],
+					"topTopics": [
+						"earthquake and tectonic studies",
+						"Seismic Waves and Analysis",
+						"Seismic Performance and Analysis",
+						"Seismic Imaging and Inversion Techniques",
+						"Radioactivity and Radon Measurements"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"geoph",
+						"seism"
+					]
+				},
+				{
+					"openalexId": "A5108264683",
+					"displayName": "Rajib Biswas",
+					"worksCount": 3,
+					"orcid": null,
+					"nameVariants": [
+						"Rajib Biswas",
+						"Biswas  R",
+						"R Biswas",
+						"Remojit Biswas"
+					],
+					"topTopics": [
+						"Microplastics and Plastic Pollution",
+						"Ecology and Vegetation Dynamics Studies",
+						"Land Use and Ecosystem Services",
+						"Conservation, Biodiversity, and Resource Management",
+						"Microbial bioremediation and biosurfactants"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"micro"
+					]
+				},
+				{
+					"openalexId": "A5098715489",
+					"displayName": "Rajib Biswas",
+					"worksCount": 2,
+					"orcid": null,
+					"nameVariants": [
+						"Rajib Biswas"
+					],
+					"topTopics": [
+						"Photodynamic Therapy Research Studies",
+						"Microbial Inactivation Methods",
+						"Laser Applications in Dentistry and Medicine"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"micro"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Ritupan Sarmah",
+			"researchAreas": [
+				"Theoretical Condensed Matter Physics",
+				"Plasticity Theory",
+				"Time Series Analysis",
+				"Nonlinear Dynamics",
+				"Theoretical Material Science"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5054795891",
+					"displayName": "Ritupan Sarmah",
+					"worksCount": 21,
+					"orcid": "https://orcid.org/0000-0001-9239-0525",
+					"nameVariants": [
+						"Ritupan Sarmah",
+						"R. Sarmah",
+						"Sarmah, Ritupan"
+					],
+					"topTopics": [
+						"Microstructure and mechanical properties",
+						"Chaos control and synchronization",
+						"Microstructure and Mechanical Properties of Steels",
+						"Metallurgy and Material Forming",
+						"Ferroelectric and Piezoelectric Materials"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"nonli",
+						"mater"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Rupjyoti Gogoi",
+			"researchAreas": [
+				"Infrared Astronomy",
+				"Interstellar Dust"
+			],
+			"status": "confident",
+			"candidates": [
+				{
+					"openalexId": "A5101932752",
+					"displayName": "Rupjyoti Gogoi",
+					"worksCount": 37,
+					"orcid": "https://orcid.org/0000-0003-1715-0200",
+					"nameVariants": [
+						"Rupjyoti Gogoi",
+						"Gogoi, Rupjyoti",
+						"R. Gogoi"
+					],
+					"topTopics": [
+						"Astrophysical Phenomena and Observations",
+						"Astrophysics and Cosmic Phenomena",
+						"Gamma-ray bursts and supernovae",
+						"Galaxies: Formation, Evolution, Phenomena",
+						"Stellar, planetary, and galactic studies"
+					],
+					"status": "confident",
+					"doubts": [],
+					"sharedTopicWords": [
+						"astro"
+					]
+				}
+			],
+			"rejected": []
+		},
+		{
+			"name": "Shyamal Kumar Das",
+			"researchAreas": [
+				"Materials Science and Engineering"
+			],
+			"status": "ambiguous",
+			"candidates": [
+				{
+					"openalexId": "A5014428186",
+					"displayName": "Shyamal Kumar Das",
+					"worksCount": 236,
+					"orcid": "https://orcid.org/0000-0002-0229-3236",
+					"nameVariants": [
+						"Shyamal Kumar Das",
+						"Das, S.",
+						"Das, Shyamal",
+						"S Das",
+						"S. Das",
+						"S. K. Das",
+						"Shyamal Das",
+						"Shyamal K Das",
+						"Shyamal K. Das",
+						"Shyamal. Das"
+					],
+					"topTopics": [
+						"Photonic Crystal and Fiber Optics",
+						"Glass properties and applications",
+						"Advancements in Battery Materials",
+						"Solid State Laser Technologies",
+						"Advanced Fiber Laser Technologies"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"mater",
+						"engin"
+					]
+				},
+				{
+					"openalexId": "A5152935179",
+					"displayName": "Shyamal K. Das",
+					"worksCount": 1,
+					"orcid": null,
+					"nameVariants": [
+						"Shyamal K. Das"
+					],
+					"topTopics": [
+						"Supercapacitor Materials and Fabrication",
+						"Advanced battery technologies research",
+						"MXene and MAX Phase Materials"
+					],
+					"status": "ambiguous",
+					"doubts": [
+						"topics do not clearly match research_areas"
+					],
+					"sharedTopicWords": [
+						"mater",
+						"engin"
+					]
+				}
+			],
+			"rejected": []
+		}
+	]
+}

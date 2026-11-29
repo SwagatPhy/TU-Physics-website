@@ -1,7 +1,7 @@
 ---
 specialization: "Nonlinear Dynamics"
 order: 6
-faculties: []
+# faculties: []
 description: "[PLACEHOLDER: Nonlinear Dynamics description]"
 ---
 

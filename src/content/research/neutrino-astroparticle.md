@@ -1,7 +1,7 @@
 ---
 specialization: "Neutrino and Astroparticle Physics"
 order: 2
-faculties: []
+# faculties: []
 description: "[PLACEHOLDER: Neutrino and Astroparticle Physics description]"
 ---
 

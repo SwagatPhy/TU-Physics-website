@@ -16,8 +16,8 @@ const programs = (await getCollection('admissions')).sort((a, b) => a.data.order
 const newsEvents = (await getCollection('newsEvents', ({ data }) => !data.draft)).sort(
 	(a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
-const news = newsEvents.filter((item) => item.data.type === 'news').slice(0, 3);
-const events = newsEvents.filter((item) => item.data.type === 'event').slice(0, 3);
+// The rolling notification list shows the latest few items, news and events together.
+const latestUpdates = newsEvents.slice(0, 6);
 
 const stats = [
 	{ value: teaching.length, label: 'Faculty members' },
@@ -90,6 +90,67 @@ const VISITOR_COUNTER_URL = '';
 					</li>
 				))}
 			</ul>
+		</div>
+	</section>
+
+	<!-- News and events -->
+	<section class="section">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<p class="eyebrow">What's happening</p>
+					<h2>News &amp; events</h2>
+				</div>
+				<div class="section-head__links">
+					<a class="link-arrow" href={withBase('/notices')}>Notices <Icon name="arrow-right" /></a>
+					<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
+				</div>
+			</div>
+
+			<!-- Rolling notification list. The script below caps the height and
+			     rolls the items upward; without JavaScript, or with reduced motion,
+			     every item simply shows as a static list. -->
+			<div class="ticker" data-ticker>
+				<div class="ticker__bar">
+					<p class="ticker__title"><Icon name="calendar" /> Latest updates</p>
+					<button type="button" class="ticker__toggle" data-ticker-toggle hidden>
+						<Icon name="pause" class="ticker__icon-pause" />
+						<Icon name="play" class="ticker__icon-play" />
+						<span data-ticker-toggle-label>Pause</span>
+						<span class="visually-hidden">rolling news and events</span>
+					</button>
+				</div>
+
+				{latestUpdates.length === 0 && <p class="ticker__empty text-muted">No news or events at the moment.</p>}
+				<div class="ticker__viewport" data-ticker-viewport>
+					<ul class="ticker__list" aria-live="off" data-ticker-list>
+						{latestUpdates.map((item) => (
+							<li class="ticker__item">
+								<div class="ticker__date" aria-hidden="true">
+									<span class="ticker__day">{item.data.date.getUTCDate()}</span>
+									<span class="ticker__month">
+										{item.data.date.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })}
+									</span>
+								</div>
+								<div>
+									<p class={`ticker__type ticker__type--${item.data.type}`}>
+										{item.data.type === 'news' ? 'News' : 'Event'}
+										<span class="visually-hidden"> · {formatDate(item.data.date)}</span>
+									</p>
+									<h3 class="ticker__heading">
+										<a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a>
+									</h3>
+									{item.data.type === 'event' && item.data.location ? (
+										<p class="ticker__text"><Icon name="map-pin" /> {item.data.location}</p>
+									) : (
+										<p class="ticker__text">{item.data.summary}</p>
+									)}
+								</div>
+							</li>
+						))}
+					</ul>
+				</div>
+			</div>
 		</div>
 	</section>
 
@@ -180,65 +241,6 @@ const VISITOR_COUNTER_URL = '';
 		</div>
 	</section>
 
-	<!-- News and events -->
-	<section class="section">
-		<div class="container">
-			<div class="section-head">
-				<div>
-					<p class="eyebrow">What's happening</p>
-					<h2>News &amp; events</h2>
-				</div>
-				<a class="link-arrow" href={withBase('/news-events')}>All news &amp; events <Icon name="arrow-right" /></a>
-			</div>
-
-			<div class="news-layout">
-				<div>
-					<h3 class="column-title">Latest news</h3>
-					{news.length === 0 && <p class="text-muted">No news items at the moment.</p>}
-					<ul class="news-list">
-						{news.map((item) => (
-							<li>
-								<article class="news-item">
-									<time class="news-item__date" datetime={item.data.date.toISOString()}>
-										{formatDate(item.data.date)}
-									</time>
-									<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
-									<p>{item.data.summary}</p>
-								</article>
-							</li>
-						))}
-					</ul>
-				</div>
-
-				<div>
-					<h3 class="column-title">Events</h3>
-					{events.length === 0 && <p class="text-muted">No events at the moment.</p>}
-					<ul class="news-list">
-						{events.map((item) => (
-							<li>
-								<article class="event-item">
-									<div class="event-item__date" aria-hidden="true">
-										<span class="event-item__day">{item.data.date.getUTCDate()}</span>
-										<span class="event-item__month">
-											{item.data.date.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' })}
-										</span>
-									</div>
-									<div>
-										<h4><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h4>
-										<p class="event-item__meta">
-											<span class="visually-hidden">{formatDate(item.data.date)} · </span>
-											{item.data.location}
-										</p>
-									</div>
-								</article>
-							</li>
-						))}
-					</ul>
-				</div>
-			</div>
-		</div>
-	</section>
-
 	<!-- Admissions call to action -->
 	<section class="section section--tight">
 		<div class="container">
@@ -295,6 +297,88 @@ const VISITOR_COUNTER_URL = '';
 			.catch(() => {
 				/* leave the dash in place */
 			});
+	}
+
+	// Rolling News & events list: every few seconds the top item slides up and
+	// moves to the end. It pauses while hovered or focused, and when the
+	// visitor presses the pause button. With reduced motion it never starts,
+	// so the full static list stays on screen.
+	const ticker = document.querySelector<HTMLElement>('[data-ticker]');
+	const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+	if (ticker && !prefersReducedMotion) startTicker(ticker);
+
+	function startTicker(ticker: HTMLElement) {
+		const viewport = ticker.querySelector<HTMLElement>('[data-ticker-viewport]')!;
+		const list = ticker.querySelector<HTMLElement>('[data-ticker-list]')!;
+		const toggle = ticker.querySelector<HTMLButtonElement>('[data-ticker-toggle]')!;
+		const toggleLabel = ticker.querySelector<HTMLElement>('[data-ticker-toggle-label]')!;
+		const VISIBLE_COUNT = 2; // items on screen at once
+		const STEP_EVERY_MS = 5000;
+		const SLIDE_MS = 600; // keep in sync with the transitions in the CSS
+		const items = () => [...list.children] as HTMLElement[];
+
+		// Nothing to roll if every item already fits.
+		if (items().length <= VISIBLE_COUNT) return;
+
+		let pausedByVisitor = false;
+		let hovered = false;
+		let focusedInside = false;
+		let expanded = false;
+
+		// Show exactly the first few items (heights vary with title length).
+		function fitViewport(firstIndex = 0) {
+			if (expanded) return;
+			const shown = items().slice(firstIndex, firstIndex + VISIBLE_COUNT);
+			viewport.style.height = `${shown.reduce((sum, item) => sum + item.offsetHeight, 0)}px`;
+		}
+
+		function step() {
+			if (pausedByVisitor || hovered || focusedInside) return;
+			const first = items()[0];
+			fitViewport(1);
+			list.style.transform = `translateY(-${first.offsetHeight}px)`;
+			setTimeout(() => {
+				// Move the item that slid out to the end, then reset without animating.
+				list.classList.add('ticker__list--instant');
+				list.append(first);
+				list.style.transform = '';
+				list.offsetHeight; // apply the reset before animations are switched back on
+				list.classList.remove('ticker__list--instant');
+			}, SLIDE_MS);
+		}
+
+		toggle.addEventListener('click', () => {
+			pausedByVisitor = !pausedByVisitor;
+			ticker.toggleAttribute('data-paused', pausedByVisitor);
+			toggleLabel.textContent = pausedByVisitor ? 'Play' : 'Pause';
+		});
+
+		ticker.addEventListener('mouseenter', () => (hovered = true));
+		ticker.addEventListener('mouseleave', () => (hovered = false));
+
+		// Keyboard users: pause, and open the whole list while a link inside it
+		// has focus, so no item is hidden behind the cropped viewport.
+		ticker.addEventListener('focusin', (event) => {
+			focusedInside = true;
+			if (viewport.contains(event.target as Node)) {
+				expanded = true;
+				viewport.style.height = '';
+				ticker.classList.add('ticker--expanded');
+			}
+		});
+		ticker.addEventListener('focusout', (event) => {
+			if (ticker.contains(event.relatedTarget as Node)) return;
+			focusedInside = false;
+			expanded = false;
+			ticker.classList.remove('ticker--expanded');
+			fitViewport();
+		});
+
+		ticker.classList.add('ticker--rolling');
+		toggle.hidden = false;
+		fitViewport();
+		window.addEventListener('resize', () => fitViewport());
+		setInterval(step, STEP_EVERY_MS);
 	}
 </script>
 
@@ -547,69 +631,150 @@ const VISITOR_COUNTER_URL = '';
 	}
 
 	/* News & events ---------------------------------------------------------- */
-	.news-layout {
-		display: grid;
-		gap: var(--space-lg);
+	.ticker {
+		max-width: 56rem;
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius);
+		background: var(--color-bg);
+		overflow: hidden;
 	}
 
-	@media (min-width: 56rem) {
-		.news-layout {
-			grid-template-columns: 1.3fr 1fr;
-			gap: var(--space-xl);
-		}
+	.ticker__bar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--space-sm);
+		padding: var(--space-xs) var(--space-md);
+		background: var(--color-bg-soft);
+		border-bottom: 1px solid var(--color-border);
 	}
 
-	.column-title {
-		font-family: var(--font-sans);
+	.ticker__title {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		margin: 0;
 		font-size: 0.8rem;
 		font-weight: 600;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
 		color: var(--color-text-muted);
-		padding-bottom: var(--space-sm);
-		border-bottom: 1px solid var(--color-border);
 	}
 
-	.news-list {
+	.ticker__toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		min-height: 2.5rem;
+		padding: 0.3rem 1rem;
+		font: inherit;
+		font-size: 0.9rem;
+		font-weight: 600;
+		color: var(--color-link);
+		background: var(--color-bg);
+		border: 1px solid var(--color-border-strong);
+		border-radius: var(--radius-pill);
+		cursor: pointer;
+	}
+
+	.ticker__toggle:hover {
+		border-color: var(--color-link);
+	}
+
+	/* The button shows "pause" while rolling and "play" while paused. */
+	.ticker__toggle :global(.ticker__icon-play),
+	.ticker[data-paused] .ticker__toggle :global(.ticker__icon-pause) {
+		display: none;
+	}
+
+	.ticker[data-paused] .ticker__toggle :global(.ticker__icon-play) {
+		display: inline-block;
+	}
+
+	.ticker__empty {
+		margin: 0;
+		padding: var(--space-md);
+	}
+
+	/* Only cropped once the script starts rolling. */
+	.ticker--rolling .ticker__viewport {
+		overflow: hidden;
+		transition: height 600ms ease;
+	}
+
+	.ticker--expanded .ticker__viewport {
+		overflow: visible;
+	}
+
+	.ticker__list {
 		list-style: none;
 		margin: 0;
 		padding: 0;
+		transition: transform 600ms ease;
 	}
 
-	.news-list li {
-		padding-block: var(--space-md);
-		border-bottom: 1px solid var(--color-border);
+	.ticker__list--instant {
+		transition: none;
 	}
 
-	.news-list h4 {
-		font-size: 1.2rem;
-		margin: 0.25rem 0 0.4rem;
-	}
-
-	.news-list h4 a {
-		text-decoration: none;
-	}
-
-	.news-list h4 a:hover {
-		text-decoration: underline;
-	}
-
-	.news-item p {
-		margin: 0;
-	}
-
-	.news-item__date {
-		font-size: 0.88rem;
-		color: var(--color-text-muted);
-	}
-
-	.event-item {
+	.ticker__item {
 		display: flex;
 		gap: var(--space-md);
 		align-items: flex-start;
+		padding: var(--space-md);
 	}
 
-	.event-item__date {
+	.ticker__item + .ticker__item {
+		border-top: 1px solid var(--color-border);
+	}
+
+	@media (max-width: 40rem) {
+		.ticker__item {
+			gap: var(--space-sm);
+			padding: var(--space-sm) var(--space-md);
+		}
+	}
+
+	.ticker__type {
+		display: inline-block;
+		margin: 0;
+		padding: 0.1rem 0.6rem;
+		font-size: 0.72rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--navy);
+		border-radius: var(--radius-pill);
+	}
+
+	.ticker__type--news {
+		background: var(--color-surface);
+	}
+
+	.ticker__type--event {
+		background: var(--color-accent);
+	}
+
+	.ticker__heading {
+		font-size: 1.15rem;
+		margin: 0.35rem 0 0.3rem;
+	}
+
+	.ticker__heading a {
+		text-decoration: none;
+	}
+
+	.ticker__heading a:hover {
+		text-decoration: underline;
+	}
+
+	.ticker__text {
+		margin: 0;
+		font-size: 0.95rem;
+		color: var(--color-text-muted);
+	}
+
+	.ticker__date {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
@@ -622,7 +787,7 @@ const VISITOR_COUNTER_URL = '';
 		border: 1px solid var(--color-border);
 	}
 
-	.event-item__day {
+	.ticker__day {
 		font-family: var(--font-serif);
 		font-size: 1.5rem;
 		font-weight: 600;
@@ -630,7 +795,7 @@ const VISITOR_COUNTER_URL = '';
 		color: var(--navy);
 	}
 
-	.event-item__month {
+	.ticker__month {
 		font-size: 0.75rem;
 		font-weight: 600;
 		letter-spacing: 0.08em;
@@ -638,10 +803,10 @@ const VISITOR_COUNTER_URL = '';
 		color: var(--slate);
 	}
 
-	.event-item__meta {
-		margin: 0;
-		font-size: 0.92rem;
-		color: var(--color-text-muted);
+	.section-head__links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-xs) var(--space-md);
 	}
 
 	/* Call to action --------------------------------------------------------- */

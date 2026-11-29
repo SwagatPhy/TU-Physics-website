@@ -261,6 +261,63 @@ On October 14, we'll host Dr. Jane Smith discussing recent advances in quantum e
 
 ---
 
+### 3b. **Notices** (official notices, also shown on the wall monitor)
+
+**Location:** `src/content/notices/` (one Markdown file per notice)
+
+Notices appear on `/notices/` (pinned first, then newest first) and on the
+full-screen wall display `/notices/display/` (see "Notices on the wall
+monitor" in README.md).
+
+**Schema:**
+```yaml
+title: string        # Headline (keep it short: it is read from across the room)
+date: date           # "2026-10-13" format
+category: string     # (optional) e.g. "Examinations", "Seminar", "Admissions"
+pinned: boolean      # (optional, default false) urgent: listed first, stays on the
+                     #   wall display longer and is always shown along its bottom edge
+expires: date        # (optional) last day the notice is shown; it disappears the day after
+attachment: string   # (optional) a file in public/, written from the first "/",
+                     #   e.g. "/Notices-files/timetable.pdf" or "/Resources-files/program_objectives.pdf"
+draft: boolean       # (optional, default false) true = hidden on the live site
+```
+
+**To add a notice:**
+1. Copy one of the files in `src/content/notices/` (the `sample-*.md` files are
+   templates; they are drafts and never appear on the live site) and give it a
+   short name, e.g. `exam-schedule-autumn-2026.md`.
+2. Fill in `title` and `date`; add `category`, `pinned` or `expires` if needed.
+3. Write the notice itself below the second `---`. Two or three sentences is
+   best: long notices are shrunk to fit the wall screen.
+4. For a PDF: put the file in `public/` (new notice PDFs go in
+   `public/Notices-files/`) and set its path from the first slash, e.g.
+   `attachment: "/Notices-files/your-file.pdf"`. A PDF already on the site can be
+   reused, e.g. `attachment: "/Resources-files/program_objectives.pdf"`. The notice
+   gets a "Download attachment" button. The build stops if the path does not
+   start with "/", and `npm run check-links` catches a misspelt name.
+5. Set `draft: false` (or delete the `draft` line), build and deploy as usual.
+   The wall display picks the new notice up within about 10 minutes.
+
+**Example file:** `src/content/notices/exam-schedule-autumn-2026.md`
+```markdown
+---
+title: "End-semester examination schedule"
+date: 2026-11-02
+category: "Examinations"
+pinned: true
+expires: 2026-12-05
+attachment: "/Notices-files/end-sem-schedule-2026.pdf"
+---
+
+The end-semester examination schedule is attached. Contact the department office with any clashes.
+```
+
+**Expired notices** drop out on their own: once `expires` has passed, the notice
+is hidden on both pages even if the site has not been rebuilt. Remove old files
+now and then to keep the folder tidy.
+
+---
+
 ### 4. **Research** (research areas and their faculty groups)
 
 **Location:** `src/content/research/` (one file per area, e.g. `plasma.md`)

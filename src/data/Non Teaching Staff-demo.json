@@ -1,0 +1,28 @@
+[
+  {
+    "category": "Non Teaching Staff",
+    "name": "Suman Sharma",
+    "designation": "Office Assistant",
+    "photolink": "https://drive.google.com/open?id=1UomP2_tf3mYNlLVWQqTP5paDCDjrxKE0",
+    "Email ID 2": "ssumans@tezu.ernet.in",
+    "teleno": 5550.0,
+    "cabin_no": "002",
+    "lab_name": null,
+    "photo_jpg": "Suman_Sharma.jpg",
+    "photo_jpeg": "Suman_Sharma.jpeg",
+    "id": "sumansharma"
+  },
+  {
+    "category": "Non Teaching Staff",
+    "name": "Dhruba Deka",
+    "designation": "Laboratory Assistant ",
+    "photolink": "https://drive.google.com/open?id=1CH3mGPldCxNtVrYZGqSMhlOsa62bVAJU",
+    "Email ID 2": "ddeka@tezu.ernet.in",
+    "teleno": null,
+    "cabin_no": null,
+    "lab_name": "Intgrated M.Sc. 1st and 2nd Semester Physics Lab",
+    "photo_jpg": "Dhruba_Deka.jpg",
+    "photo_jpeg": "Dhruba_Deka.jpeg",
+    "id": "dhrubadeka"
+  }
+]

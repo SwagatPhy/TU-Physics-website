@@ -18,7 +18,7 @@ const admissions = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/admissions' }),
 	schema: z.object({
 		title: z.string(),
-		program: z.enum(['integrated-bsc-msc', 'integrated-bsc-bed', 'msc', 'phd']),
+		program: z.enum(['integrated-bsc-msc', 'msc', 'phd']),
 		tagline: z.string(),
 		duration: z.string(),
 		eligibility: z.array(z.string()),
@@ -37,6 +37,27 @@ const newsEvents = defineCollection({
 		date: z.date(),
 		summary: z.string(),
 		location: z.string().optional(),
+		draft: z.boolean().default(false),
+	}),
+});
+
+// Notices: one Markdown file per notice in src/content/notices/. The text of
+// the notice is the body of the file (below the frontmatter). Shown on
+// /notices/ and on the wall-monitor view /notices/display/.
+const notices = defineCollection({
+	loader: glob({ pattern: '**/*.md', base: './src/content/notices' }),
+	schema: z.object({
+		title: z.string(),
+		date: z.date(),
+		category: z.string().optional(), // e.g. "Examinations", "Seminar"
+		pinned: z.boolean().default(false), // urgent: listed first, always visible on the wall display
+		expires: z.date().optional(), // last day the notice is shown; it disappears the day after
+		// A file in public/, written as its site path, e.g. "/Notices-files/timetable.pdf"
+		// or "/Resources-files/program_objectives.pdf".
+		attachment: z
+			.string()
+			.startsWith('/', 'attachment must start with "/", e.g. "/Notices-files/timetable.pdf"')
+			.optional(),
 		draft: z.boolean().default(false),
 	}),
 });
@@ -107,6 +128,6 @@ const researchAssistants = defineCollection({
 });
 
 export const collections = {
-    courses, admissions, newsEvents, research,
+    courses, admissions, newsEvents, notices, research,
     teaching, nonTeaching, researchScholars, researchAssistants,
 };

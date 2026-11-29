@@ -6,28 +6,74 @@ import PersonCard from '../../components/PersonCard.astro';
 import Icon from '../../components/Icon.astro';
 import { withBase } from '../../lib/url';
 
-const byName = (a: { data: { name: string } }, b: { data: { name: string } }) => a.data.name.localeCompare(b.data.name);
-const teaching = (await getCollection('teaching')).sort(byName);
-const nonTeaching = (await getCollection('nonTeaching')).sort(byName);
-const scholars = (await getCollection('researchScholars')).sort(byName);
-const assistants = (await getCollection('researchAssistants')).sort(byName);
+
+//IMporting the data for faculty, scholars, non teaching from each ../../data/*.json files
+import faculty from '../../data/Faculty-demo.json';
+import scholars from '../../data/PhD Student.json';
+import nonTeaching from '../../data/Non Teaching Staff-demo.json';
+
+
+//Defining functions for both json and md typr files
+//json type => going to use to sort items of teaching, nonteaching, and scholars
+const byName = (
+	a: { name: string }, 
+	b: { name: string }) =>
+	a.name.localeCompare(b.name);
+
+//md type sorting => using for research assistants, as of now json for it is not created.
+const byCollectionName = (
+	a: { data: { name: string } },
+	b: { data: { name: string } }
+) => a.data.name.localeCompare(b.data.name);
+
+const teaching = [...faculty].sort(byName);
+const sortedNonTeaching = [...nonTeaching].sort(byName);
+const sortedScholars = [...scholars].sort(byName);
+
+// Research assistants still use the existing MD/content collection
+const assistants = (await getCollection('researchAssistants')).sort(byCollectionName);
+
+
+
 
 // One entry per tab. `id` links a tab button to its panel below.
 const tabs = [
 	{ id: 'teaching', label: 'Faculty', heading: 'Teaching faculty', count: teaching.length },
-	{ id: 'non-teaching', label: 'Staff', heading: 'Non-teaching staff', count: nonTeaching.length },
-	{ id: 'scholars', label: 'Research scholars', heading: 'Research scholars (PhD)', count: scholars.length },
+	{ id: 'non-teaching', label: 'Staff', heading: 'Non-teaching staff', count: sortedNonTeaching.length },
+	{ id: 'scholars', label: 'Research scholars', heading: 'Research scholars (PhD)', count: sortedScholars.length },
 	{ id: 'assistants', label: 'Research assistants', heading: 'Research assistants', count: assistants.length },
 ];
 
+
 // Research scholars and assistants share a card shape.
-const researcherCard = (p: (typeof scholars)[number] | (typeof assistants)[number]) => ({
+
+//newly added for scholar part
+const researcherCard = (p: (typeof scholars)[number]) => ({
+	name: p.name,
+	role: p.supervisor ? `Supervisor: ${p.supervisor}` : '',
+	//topics: p.researchArea ? [p.researchArea] : [],
+	topics: p.researchArea
+        ? p.researchArea.split(',').map((item) => item.trim()).filter(Boolean)
+        : [],
+	email: p.email,
+	photo: p.photo_jpg,
+});
+//newly added for assistant card
+const assistantCard = (p: (typeof assistants)[number]) => ({
 	name: p.data.name,
-	role: `Supervisor: ${p.data.supervisor}`,
+	role: p.data.supervisor ? `Supervisor: ${p.data.supervisor}` : '',
 	topics: p.data.research_area ? [p.data.research_area] : [],
 	email: p.data.email,
 	photo: p.data.photo,
 });
+
+const splitResearchArea = (researchArea: string | null | undefined) =>
+    researchArea
+        ? researchArea
+            .split(',')
+            .map((item) => item.trim())
+            .filter(Boolean)
+        : [];
 ---
 
 <Layout title="People" description="Faculty, staff and research scholars of the Department of Physics, Tezpur University.">
@@ -70,11 +116,11 @@ const researcherCard = (p: (typeof scholars)[number] | (typeof assistants)[numbe
 					{teaching.map((p) => (
 						<li>
 							<PersonCard
-								name={p.data.name}
-								role={p.data.designation}
-								topics={p.data.research_areas}
-								email={p.data.email}
-								photo={p.data.photo}
+								name={p.name.replace(/\b\w/g, (c) => c.toUpperCase())}
+								role={p.designation}
+								topics={splitResearchArea(p.researchArea)}
+								email={p.email}
+								photo={`../faculty-photos/${p.photo_jpg}`}
 								href={withBase(`/people/${p.id}`)}
 							/>
 						</li>
@@ -85,14 +131,14 @@ const researcherCard = (p: (typeof scholars)[number] | (typeof assistants)[numbe
 			<section class="panel" id="non-teaching" role="tabpanel" aria-labelledby="tab-non-teaching" hidden>
 				<h2 class="visually-hidden">{tabs[1].heading}</h2>
 				<ul class="grid grid--wide">
-					{nonTeaching.map((p) => (
+					{sortedNonTeaching.map((p) => (
 						<li>
 							<PersonCard
-								name={p.data.name}
-								role={p.data.designation}
-								topics={p.data.office ? [p.data.office] : []}
-								email={p.data.email}
-								photo={p.data.photo}
+								name={p.name}
+								role={p.designation}
+								topics={p.office ? [p.office] : []}
+								email={p.email}
+								photo={`../faculty-photos/${p.photo_jpg}`}
 							/>
 						</li>
 					))}
@@ -102,14 +148,32 @@ const researcherCard = (p: (typeof scholars)[number] | (typeof assistants)[numbe
 			<section class="panel" id="scholars" role="tabpanel" aria-labelledby="tab-scholars" hidden>
 				<h2 class="visually-hidden">{tabs[2].heading}</h2>
 				<ul class="grid grid--wide">
-					{scholars.map((p) => <li><PersonCard {...researcherCard(p)} /></li>)}
+					<!--{scholars.map((p) => <li><PersonCard {...researcherCard(p)} /></li>)}-->
+					{sortedScholars.map((p) => (
+						<li>
+							<PersonCard
+								name={p.name}
+								role={p.supervisor ? `${p.supervisor}` : ''}
+								//<!--topics={p.researchArea ? [p.researchArea] : []}-->
+								topics={splitResearchArea(p.researchArea)}
+								email={p.email}
+								photo={`../scholars-photos/${p.photo_jpg}`}
+								href={withBase(`/people/${p.id_supervisor}`)}
+							/>
+						</li>
+					))}
 				</ul>
 			</section>
 
 			<section class="panel" id="assistants" role="tabpanel" aria-labelledby="tab-assistants" hidden>
 				<h2 class="visually-hidden">{tabs[3].heading}</h2>
 				<ul class="grid grid--wide">
-					{assistants.map((p) => <li><PersonCard {...researcherCard(p)} /></li>)}
+					<!--{assistants.map((p) => <li><PersonCard {...researcherCard(p)} /></li>)}-->
+					{assistants.map((p) => (
+						<li>
+							<PersonCard {...assistantCard(p)} />
+						</li>
+					))}
 				</ul>
 			</section>
 

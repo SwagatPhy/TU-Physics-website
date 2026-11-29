@@ -2,10 +2,25 @@
 import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Icon from '../../components/Icon.astro';
+import { withBase } from '../../lib/url';
+
+//importing Alumni data form /data/Alumni.json created from google sheet DOP_responds.xlsx
+import people from '../../data/Alumni.json'
 
 // Copy from content-notes/alumni.md. Everything marked [PLACEHOLDER] is
 // pending from the department.
-const impact = ['Total alumni', 'Countries', 'Research publications', 'Faculty positions'];
+const impact = [
+	{label:'Total alumni', value: people.length },
+	{label:'Countries',    value: 4}, 
+	{label:'Research publications',value: 56},
+	{label:'Faculty positions',value: 6}
+];
+
+//Adding Dr. to All PhD alumni
+
+const displayName = (name) => {
+	return `Dr. ${name.replace(/^Dr\.?\s*/i, '')}`;
+};
 
 const spotlights = [
 	{ track: 'Research & academia' },
@@ -50,8 +65,8 @@ const network = [
 			<ul class="stats">
 				{impact.map((label) => (
 					<li class="stat">
-						<span class="stat__value stat__value--pending">[PLACEHOLDER]</span>
-						<span class="stat__label">{label}</span>
+						<span class="stat__value stat__value--pending">{label.value}</span>
+						<span class="stat__label">{label.label}</span>
 					</li>
 				))}
 			</ul>
@@ -68,17 +83,33 @@ const network = [
 				</div>
 			</div>
 			<ul class="grid">
-				{spotlights.map((story) => (
+				{people.map((person) => (
 					<li>
 						<article class="card">
 							<div class="card__media story-media" aria-hidden="true">
-								<span>[PLACEHOLDER photo]</span>
+								<!--<span>[PLACEHOLDER photo]</span>-->
+								 <img
+									src={withBase(`Alumni-photos/${person.photo_jpg || 'photoplaceholder.jpg'}`)}
+									alt={person.name}
+									loading="lazy"
+									decoding="async"
+								/>
 							</div>
 							<div class="card__body">
-								<span class="card__eyebrow">{story.track}</span>
-								<h3 class="card__title">[PLACEHOLDER — Alumni name]</h3>
-								<p class="card__text text-muted">[PLACEHOLDER — Current position/organization]</p>
-								<p class="card__text">[PLACEHOLDER — Brief career journey and achievements]</p>
+								<span class="card__eyebrow">{person.track}</span>
+								<h3 class="card__title">{displayName(person.name)}</h3>
+								<p class="card__text">{person.supervisor}</p>
+								<div class="alumni-current-info">
+									{person.curr_designation && (
+										<p class="alumni-designation">{person.curr_designation}</p>
+									)}
+
+									{person.curr_affiliation && (
+										<p class="alumni-affiliation">{person.curr_affiliation}</p>
+									)}
+								</div>
+								<p class="card__text">{person.year_completion}</p>
+								
 							</div>
 						</article>
 					</li>
@@ -182,4 +213,28 @@ const network = [
 	.section--navy .icon-list .icon {
 		color: var(--mint);
 	}
+	/* Current position and affiliation */
+.alumni-current-info {
+    margin-top: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    background: #f1f5f9;
+    border-left: 3px solid #64748b;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.alumni-designation {
+    margin: 0;
+    color: #334155;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.alumni-affiliation {
+    margin: 0.25rem 0 0;
+    color: #64748b;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
 </style>

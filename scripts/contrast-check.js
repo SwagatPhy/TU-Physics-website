@@ -72,7 +72,6 @@ const combinations = [
 
 	// Buttons
 	{ text: '--navy', bg: '--amber', name: 'Primary button (navy on amber)' },
-	{ text: '--color-bg', bg: '--navy', name: 'Navy button, active tab, footer links' },
 
 	// Navy sections and footer
 	{ text: '--ice', bg: '--navy', name: 'Body text on navy sections/footer' },

@@ -1,7 +1,7 @@
 ---
 title: "PhD in Physics"
 program: "phd"
-tagline: "A research degree supervised by departmental faculty with opportunities in departmental research areas."
+tagline: "Doctoral research in physics at Tezpur University."
 duration: "[PLACEHOLDER — 4–6 years]"
 eligibility:
   - "[PLACEHOLDER — A master's degree in Physics or a related field (or exceptional undergraduate performance for direct-entry applicants)]"

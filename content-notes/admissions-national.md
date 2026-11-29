@@ -71,7 +71,7 @@ Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 
 ## Program 3: Doctor of Philosophy (PhD)
 
-**Tagline:** "Doctoral research in physics at Tezpur University." (approved headline, Planning-manager TU; live on `src/content/admissions/phd.md` via branch `phd-tagline`, commit 579a1d4)
+**Tagline:** "Doctoral research in physics at Tezpur University." (approved headline, Planning-manager TU; pending merge: `src/content/admissions/phd.md` is on branch `phd-tagline`, commit 579a1d4, held and not yet merged)
 
 **Sub-line:** [PLACEHOLDER — waits on the supervisor-model decision; see "PhD tagline options" below]
 

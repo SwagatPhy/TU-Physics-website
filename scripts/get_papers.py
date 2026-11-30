@@ -3,9 +3,11 @@ Add faculty publications from the faculty Google Form to src/data/papers.json.
 
 Reads data/Department_of_Physics_Website_faculty_Responses.xlsx (the
 "Please list up to 5 recent publications ..." answers, one paper per line).
-Each line needs the title between % signs, e.g.
+Each paper needs its title marked, e.g.
     A. Author, B. Author %Title of the paper% Journal 12, 345 (2024) DOI
-Lines without %...% are skipped and listed in the summary.
+    A. Author, B. Author, “Title of the paper”, Journal 12, 345 (2024) DOI
+(%...% wins; otherwise curly “...” or straight "..." quotes). Lines with no
+marked title are skipped and listed in the summary; a title is never guessed.
 
 papers.json is MERGED, never rebuilt:
   - papers are matched by "paperid" (a hash of faculty id + title + year);
@@ -23,6 +25,36 @@ import os
 import string
 from datetime import datetime
 import hashlib
+
+
+# Title markers, in order of preference (see FIND TITLE below).
+TITLE_PATTERNS = [
+    r'%(.*?)%',   # %Title%  (the site's own convention; always wins)
+    r'“(.*?)”',   # “Title”  (what the form asks for)
+    r'"(.*?)"',   # "Title"
+]
+
+# A line that starts a new numbered item: "1.", "2)", "3.\t", ...
+NUMBERED_LINE = re.compile(r'^\s*\d+[.)]')
+
+
+def split_into_papers(text):
+    """
+    One paper per line, except in a numbered list: there, a line that does
+    NOT start with a number is joined to the numbered item above it (a paper
+    that wrapped onto a second line). Lists without numbers are left as-is.
+    """
+    lines = [line.strip() for line in str(text).splitlines() if line.strip()]
+    if not lines or not NUMBERED_LINE.match(lines[0]):
+        return lines
+
+    papers = []
+    for line in lines:
+        if NUMBERED_LINE.match(line) or not papers:
+            papers.append(line)
+        else:
+            papers[-1] = f"{papers[-1]} {line}"
+    return papers
 
 
 # Function to detect Title, authors, Journals, Year, DOI
@@ -112,11 +144,14 @@ def get_paper_info(paper):
     # -----------------------------
     # FIND TITLE
     # -----------------------------
-    title_match = re.search(
-        r'%(.*?)%',
-        paper,
-        re.DOTALL
-    )
+    # The title is the text between the first matching pair of markers,
+    # tried in this order: %Title%, then “Title” (curly quotes), then
+    # "Title" (straight quotes). No pair -> no title (the line is skipped).
+    title_match = None
+    for pattern in TITLE_PATTERNS:
+        title_match = re.search(pattern, paper, re.DOTALL)
+        if title_match:
+            break
 
     if title_match:
         title = title_match.group(1).strip()
@@ -288,8 +323,8 @@ for _, row in faculty.iterrows():
     if pd.isna(all_papers):
         continue
 
-    # One paper per line
-    papers = str(all_papers).splitlines()
+    # One paper per line (wrapped numbered items joined back together)
+    papers = split_into_papers(all_papers)
 
     for paper in papers:
 
@@ -355,4 +390,4 @@ print(f"papers.json updated: {PAPERS_JSON}")
 for counts in summary:
     print(f"  {counts['id']}: {counts['added']} added, {counts['updated']} updated, {len(counts['skipped'])} skipped")
     for line in counts["skipped"]:
-        print(f"      skipped (title not found, needs %Title%): {line[:90]}")
+        print(f"      skipped (no marked title; use %Title% or “Title”): {line[:90]}")

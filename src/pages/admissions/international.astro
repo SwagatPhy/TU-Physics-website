@@ -2,8 +2,33 @@
 import Layout from '../../layouts/Layout.astro';
 import AdmissionsAudience from '../../components/AdmissionsAudience.astro';
 
-// From content-notes/admissions-international.md
-// ("General Information for International Students").
+// Copy from content-notes/admissions-international.md:
+// "Web Copy: How to Apply (International)" (steps, notes, contact card)
+// and "General Information for International Students" (other cards).
+
+const stepsIntro = 'Study in India (SII) is the portal for international students who want to study in India. Follow these steps.';
+
+const steps = [
+	'<strong>Register on Study in India.</strong> Create an account at <a href="https://www.studyinindia.gov.in/" rel="noopener">studyinindia.gov.in</a>. You receive a unique SII ID, which you need for your visa and for e-FRRO registration.',
+	'<strong>Choose institutes and apply.</strong> Fill in at least three institute preferences on the portal. To confirm how to apply to Tezpur University for your programme, contact the Directorate of International Affairs (details below).',
+	'<strong>Accept one offer letter.</strong> You can accept only one offer letter at a time. Once an institute has been allotted, it cannot be changed.',
+	'<strong>Apply for your e-Student visa.</strong> Apply on indianvisaonline.gov.in with your SII ID and offer letter. Applying through the Study in India portal does not guarantee a student visa.',
+	'<strong>Gather your documents.</strong> You need a passport, passport-size photographs, a photocopy of your passport, proof of residential address, a printed copy of your completed online form, your formal admission letter, printed proof of fees paid to the institute, and a bank statement. Document requirements differ by country, so check with your nearest Indian mission.',
+	'<strong>Check the visa fee.</strong> Visa fees generally range from US$14 to US$118. Confirm the exact amount with your nearest Indian mission.',
+	'<strong>Travel to India.</strong> Carry your visa, your offer letter and your SII ID.',
+	'<strong>Register with e-FRRO within 14 days of arrival.</strong> Students on a student visa must register within 14 days of first arrival, whatever the length of stay. You do not need to visit an FRRO office unless you are called. Students are advised to apply at least 2 weeks in advance.',
+];
+
+const notes = [
+	'Undergraduate courses require 10+2 years of schooling. A PhD requires a postgraduate degree.',
+	'Undergraduate courses take 3 to 5 years, postgraduate courses 1 to 2 years, and a PhD 3 to 5 years.',
+	'Student visas are issued for up to five years, depending on the length of the course.',
+	'The Study in India FAQ puts average living costs at about US$400 per month. It advises every international student to get medical insurance.',
+	'Delays in e-FRRO fee payment, document upload or interview can lead to fines or prosecution under Indian law.',
+	'The Study in India Scholarship is not open to NRIs.',
+	'Tezpur University lists the ICCR General Scholarship Scheme on its International Affairs page (www.tezu.ernet.in/io). Check eligibility and deadlines on the ICCR scholarship portal, a2ascholarships.iccr.gov.in.',
+];
+
 const info = [
 	{
 		title: 'Arrival & support',
@@ -16,37 +41,15 @@ const info = [
 	},
 	{
 		title: 'Health insurance',
-		items: [
-			'<strong>Mandatory:</strong> All international students must maintain health insurance',
-			'[PLACEHOLDER — Approved providers, coverage amount, annual premium]',
-		],
+		items: ['<strong>Mandatory:</strong> All international students must maintain health insurance'],
 	},
 	{
-		title: 'Hostel accommodation',
+		title: 'Contact and useful numbers',
 		items: [
-			'[PLACEHOLDER — Separate hostel for international students]',
-			'[PLACEHOLDER — Cost: ₹XXXX/month (single room), ₹XXXX/month (shared)]',
-			'[PLACEHOLDER — Includes: meals, furniture, internet, utilities]',
-		],
-	},
-	{
-		title: 'Living expenses (estimated)',
-		items: ['[PLACEHOLDER — Monthly breakdown: hostel/rent, food, transport, phone/internet, misc.]'],
-	},
-	{
-		title: 'On-campus work',
-		items: [
-			'[PLACEHOLDER — Student Visa permits limited on-campus work: X hours/week during semester]',
-			'[PLACEHOLDER — Off-campus work requires special permission (generally not permitted during coursework)]',
-		],
-	},
-	{
-		title: 'Contact: International Office',
-		items: [
-			'<strong>Email:</strong> [PLACEHOLDER international.students@tezu.ac.in]',
-			'<strong>Phone:</strong> [PLACEHOLDER +91-XXXX-XXXXXX]',
-			'<strong>Office:</strong> [PLACEHOLDER location on campus]',
-			'<strong>Hours:</strong> [PLACEHOLDER Mon–Fri, 10:00 AM – 5:00 PM IST]',
+			'<strong>Directorate of International Affairs (DIA), Tezpur University:</strong> Director, Room 66 and 67, Administration Building. Phone 03712-275802. Email diatu@tezu.ernet.in. All correspondence on international and NRI students goes to the Director, DIA.',
+			'<strong>Study in India help desk:</strong> +91 120-6565065, help.studyinindia@gov.in.',
+			'<strong>Emergency numbers in India:</strong> 112 (all emergency services), 100 (police), 102 or 108 (ambulance).',
+			'<strong>Admission rules and fee documents:</strong> The International Affairs page (www.tezu.ernet.in/io) lists "Admission Rules 2025", "Fee with Fellowship" and "Fee without Fellowship". Ask the DIA for the current fee for your programme.',
 		],
 	},
 ];
@@ -58,5 +61,8 @@ const info = [
 		title="International admissions"
 		lead="Information and guidelines for international students applying to the Department of Physics."
 		info={info}
+		steps={steps}
+		stepsIntro={stepsIntro}
+		notes={notes}
 	/>
 </Layout>

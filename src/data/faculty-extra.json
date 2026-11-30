@@ -32,7 +32,7 @@
     "designation": "Professor",
     "email": "ndas@tezu.ernet.in",
     "teleno": "03712-275557",
-    "researchArea": "Strongly coupled complex plasma, Laser - Plasma interaction",
+    "researchArea": "Strongly coupled complex plasma, Laser-plasma interaction",
     "photo_jpg": "Nilakshi_Das.jpg"
   },
   {
@@ -50,7 +50,7 @@
     "designation": "Professor",
     "email": "pdeb@tezu.ernet.in",
     "teleno": "03712-275560",
-    "researchArea": "Surface and Interface, Mesoscopic Physics, Topological Quantum materials, Quantum energy materials, Low dimension magnetism, Molecular Imaging",
+    "researchArea": "Surface and Interface, Mesoscopic Physics, Topological quantum materials, Quantum energy materials, Low-dimensional magnetism, Molecular Imaging",
     "photo_jpg": "Pritam_Deb.jpg"
   },
   {
@@ -77,7 +77,7 @@
     "designation": "Associate Professor",
     "email": "rajib@tezu.ernet.in",
     "teleno": "03712-275564",
-    "researchArea": "Geophysics, Seismic Microzonation, Optoelectronics, Fiber Optics and Instrumentation, Nano materials",
+    "researchArea": "Geophysics, Seismic Microzonation, Optoelectronics, Fiber Optics and Instrumentation, Nanomaterials",
     "photo_jpg": "Rajib_Biswas.jpg"
   },
   {
@@ -129,7 +129,7 @@
     "id": "jugallahkar",
     "name": "Jugal Lahkar",
     "designation": "Assistant Professor",
-    "researchArea": "Extra-dimensions, Non Perturbative QCD, Heavy Flavour mesons",
+    "researchArea": "Extra-dimensions, Non-perturbative QCD, Heavy flavour mesons",
     "photo_jpg": "Jugal_Lahkar.jpg"
   },
   {
@@ -137,7 +137,7 @@
     "name": "Diana Thongjaomayum",
     "designation": "Assistant Professor",
     "email": "dianat@tezu.ernet.in",
-    "researchArea": "Nonequilibrium Statistical Mechanics, Disordered System, Interacting quantum particles",
+    "researchArea": "Nonequilibrium Statistical Mechanics, Disordered Systems, Interacting quantum particles",
     "photo_jpg": "Diana_Thongjaomayum.jpg"
   }
 ]

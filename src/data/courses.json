@@ -4,7 +4,8 @@
     "msc-syllabus-2020": "Detailed Syllabus, M.Sc. Physics Programme, revised from Autumn 2020 (old department site, files/syllabus/2021/MSc-Phy-Detail-Syllabus.pdf)",
     "int-msc-syllabus": "Learning Outcomes Based Curriculum, Int. M.Sc. Physics Programme (public/Resources-files/Int-MSc-Detail-Syllabus.pdf)",
     "timetable-2026": "Autumn 2026 timetable legend (photos in data/course/)",
-    "phd-course-list": "Approved PhD Course List (as e-mail receipt from CoE office on 01/03/2021), Department of Physics (old department site, NAAC Corner, Criterian-1/syllabus/PhD/PhD-Course-List.pdf)"
+    "phd-course-list": "Approved PhD Course List (as e-mail receipt from CoE office on 01/03/2021), Department of Physics (old department site, NAAC Corner, Criterian-1/syllabus/PhD/PhD-Course-List.pdf)",
+    "nep-syllabus-docx": "Course Syllabus under NEP 2020 (old site .docx, files/NEP_Couse_Structure/NEP_2025_Course_Syllabus_Physics.docx; not published)"
   },
   "courses": {
     "PH 400": {
@@ -895,6 +896,102 @@
     "EDED 301": {
       "title": "Classroom Organization and Management",
       "source": "timetable-2026"
+    },
+    "PHIN 101": {
+      "title": "Physics-I",
+      "ltp": "3-0-1",
+      "credits": 4,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 201": {
+      "title": "Classical Mechanics-I",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 202": {
+      "title": "Mathematical Physics-I",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 203": {
+      "title": "Optics and Laser Physics",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 209": {
+      "title": "Fundamentals of Optics",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 301": {
+      "title": "Waves & Acoustics",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 302": {
+      "title": "Atomic Physics",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 303": {
+      "title": "Basic Material Science",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 304": {
+      "title": "Analog Electronics and Communications",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 312": {
+      "title": "The theory of waves",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 401": {
+      "title": "Statistical Physics",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 402": {
+      "title": "Classical Mechanics-II",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 403": {
+      "title": "Mathematical Physics-III",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 404": {
+      "title": "Electromagnetic Theory-II",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 408": {
+      "title": "Semiconductor Devices",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
+    },
+    "PHIN 413": {
+      "title": "Fundamentals of Nanomaterial and Applications",
+      "ltp": "3-0-0",
+      "credits": 3,
+      "source": "nep-syllabus-docx"
     }
   }
 }

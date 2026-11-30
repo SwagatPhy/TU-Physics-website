@@ -41,8 +41,10 @@ const pageTitle = title === 'Home' ? 'Department of Physics | Tezpur University'
 		<meta name="generator" content={Astro.generator} />
 		<meta name="theme-color" content="#00254e" />
 		{noindex && <meta name="robots" content="noindex, nofollow" />}
-		<link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
-		<link rel="icon" href={withBase('/favicon.ico')} />
+		<!-- Tezpur University emblem (made from public/Dept-photos/tu_logo.png) -->
+		<link rel="icon" type="image/png" sizes="192x192" href={withBase('/Dept-photos/tu-logo-mark.png')} />
+		<link rel="icon" href={withBase('/favicon.ico')} sizes="48x48" />
+		<link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link

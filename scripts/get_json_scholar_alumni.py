@@ -61,7 +61,7 @@ def clean_lab_name(lab_name):
 SCRIPT_DIR = Path(__file__).resolve().parent
 #print(SCRIPT_DIR.parent)
 
-EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Department_of_Physics_Website_students_Responses"
+EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Department_of_Physics_Website_students_Responses.xlsx"
 
 JSON_OUTPUT = SCRIPT_DIR.parent / "src" / "data"
 

@@ -84,7 +84,7 @@ def parse_orcid(value):
 SCRIPT_DIR = Path(__file__).resolve().parent
 #print(SCRIPT_DIR.parent)
 
-EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Faculty_responses_Demo3.xlsx"
+EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Department_of_Physics_Website_faculty_Responses.xlsx"
 
 JSON_OUTPUT = SCRIPT_DIR.parent / "src" / "data"
 

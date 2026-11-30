@@ -25,10 +25,6 @@ const stats = [
 	{ value: research.length, label: 'Research areas' },
 	{ value: programs.length, label: 'Degree programs' },
 ];
-
-// Visitor counter: set this to a URL that returns JSON like {"count": 1234}
-// to show a live count. While empty, the counter shows a dash.
-const VISITOR_COUNTER_URL = '';
 ---
 
 <Layout title="Home" description="Official website of the Department of Physics, Tezpur University.">
@@ -54,16 +50,12 @@ const VISITOR_COUNTER_URL = '';
 			</div>
 		</div>
 
-		<!-- Clock and visitor counter (DESIGN.md) -->
+		<!-- Clock (DESIGN.md) -->
 		<div class="container">
-			<dl class="hero__info" data-counter-url={VISITOR_COUNTER_URL}>
+			<dl class="hero__info">
 				<div>
 					<dt><Icon name="clock" /> Tezpur (IST)</dt>
 					<dd><time id="clock-time">--:--</time> <span id="clock-date" class="hero__info-sub"></span></dd>
-				</div>
-				<div>
-					<dt><Icon name="eye" /> Visitors</dt>
-					<dd id="visitor-count">&mdash;</dd>
 				</div>
 			</dl>
 		</div>
@@ -284,20 +276,6 @@ const VISITOR_COUNTER_URL = '';
 
 	updateClock();
 	setInterval(updateClock, 1000);
-
-	// Visitor counter: only runs once a counter URL is configured in index.astro.
-	const counterUrl = document.querySelector<HTMLElement>('.hero__info')?.dataset.counterUrl;
-	const countEl = document.getElementById('visitor-count');
-	if (counterUrl && countEl) {
-		fetch(counterUrl)
-			.then((response) => response.json())
-			.then((data) => {
-				if (typeof data.count === 'number') countEl.textContent = data.count.toLocaleString('en-IN');
-			})
-			.catch(() => {
-				/* leave the dash in place */
-			});
-	}
 
 	// Rolling News & events list: every few seconds the top item slides up and
 	// moves to the end. It pauses while hovered or focused, and when the

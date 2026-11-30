@@ -6,26 +6,26 @@ import Icon from '../components/Icon.astro';
 // Copy from content-notes/contact.md. [PLACEHOLDER] values are still pending
 // from the department — replace them in place when confirmed.
 const officeContacts = [
-	{ office: '[PLACEHOLDER Head of Department]', email: '[PLACEHOLDER hod.physics@tezu.ac.in]', phone: '[PLACEHOLDER phone]' },
-	{ office: '[PLACEHOLDER Admissions Coordinator]', email: '[PLACEHOLDER admissions.physics@tezu.ac.in]', phone: '[PLACEHOLDER phone]' },
-	{ office: '[PLACEHOLDER Office Superintendent]', email: '[PLACEHOLDER office.physics@tezu.ac.in]', phone: '[PLACEHOLDER phone]' },
+	{ office: 'Head of Department', email: 'hod_phy@tezu.ernet.in', phone: '+913712275558' },
 ];
 
 const directions = [
 	{
 		icon: 'globe',
 		title: 'By air',
-		text: 'Nearest airport is [PLACEHOLDER — Tezpur Airport (Salonibari) / Guwahati’s LGBI, whichever is standard], approximately [PLACEHOLDER distance/time] from campus.',
+		text: 'Nearest airport is [PLACEHOLDER — Guwahati’s Lokapriya Gopinath Bordoloi International Airport located at Guwahati city, approximately 4 hours from campus. There are direct flights to Guwahati from all major cities of India.',
 	},
 	{
 		icon: 'map-pin',
 		title: 'By rail',
 		text: 'Nearest railway station is [PLACEHOLDER — Rangapara North / Tezpur], approximately [PLACEHOLDER distance/time] from campus.',
+        text: 'Nearest main rail hub is Guwahati which is well connected by different Trains from all major cities of India. Tezpur has its own Railway Station, Dekargaon Railway Station which is about 10 km away from Tezpur city and is connected to Guwahati and all other major cities of Assam. On reaching Guwahati Railway Station by train, kindly take the exit towards Paltan bazar (South of the Railway Station) through the Railway Over Bridge. You will notice on the right side-the Assam State Transport Corporation (ASTC) Bus stand. Enquire there about the Bus service to Tezpur. Alternatively, you may take the Winger Service from Guwahati to Tezpur which starts from the ASTC Bus Stand. There are also a number of Private Travel Agencies,viz., the Green Valley, Blue Hills, Net Work, Warispiya, etc, that ply buses between Guwahati and Tezpur at regular intervals.'
 	},
 	{
 		icon: 'book',
 		title: 'On campus',
 		text: 'The department is located in [PLACEHOLDER — building/block], [PLACEHOLDER — brief landmark].',
+        text: 'Enter through the main gate and ask the security staff for the Department of Physics, School of Science and Technology. Alternatively, one can take the left direction after entering the main gate and reach the Department of Physics, which is about 300 meters from the University main gate. '
 	},
 ] as const;
 ---
@@ -41,13 +41,13 @@ const directions = [
 					<li>
 						<Icon name="map-pin" />
 						<address>
-							[PLACEHOLDER — Building/Block name]<br />
+							School of Science & Technology <br />
 							Tezpur University, Napaam, Tezpur<br />
-							[PLACEHOLDER PIN Code], Assam, India
+							784-028, Assam, India
 						</address>
 					</li>
-					<li><Icon name="phone" /> <span>[PLACEHOLDER +91-XXXX-XXXXXX]</span></li>
-					<li><Icon name="mail" /> <span>[PLACEHOLDER — physics@tezu.ac.in]</span></li>
+					<li><Icon name="phone" /> <span>+913712275558</span></li>
+					<li><Icon name="mail" /> <span>hod_phy@tezu.ernet.in</span></li>
 				</ul>
 				<p class="text-muted">
 					For matters outside the department's scope, see the{' '}

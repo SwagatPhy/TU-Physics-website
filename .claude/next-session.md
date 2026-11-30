@@ -17,7 +17,6 @@ Session-note entries for `Session_log/` still go through Notes-manager TU (send 
   - Jayanta Kumar Sarma and Dambarudhar Mohanta share the email `jks@tezu.ernet.in`
   - Victoria (Research Assistant): no surname; uses `researchArea` key, schema expects `research_area`
   - Narayan Sharma (Non-teaching): email empty
-- Visitor counter on the home page needs a data source: set `VISITOR_COUNTER_URL` in `src/pages/index.astro` (expects JSON `{"count": n}`).
 
 ## Remember
 - Site is served from https://www.tezu.ernet.in/dphy/ (`base: '/dphy'`, `trailingSlash: 'always'`). Wrap every internal link/asset path in `withBase()` (src/lib/url.ts); `npm run check-links` after a build catches any that miss it. Deploy = upload contents of dist/ into /dphy/ (README, "How to update and deploy").

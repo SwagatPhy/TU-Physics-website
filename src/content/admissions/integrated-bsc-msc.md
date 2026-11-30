@@ -1,32 +1,30 @@
 ---
 title: "Integrated BSc-MSc (5-Year) Physics"
 program: "integrated-bsc-msc"
-tagline: "Combined undergraduate and postgraduate program, eliminating the need to apply separately to MSc after BSc."
-duration: "[PLACEHOLDER — 5 years / 10 semesters]"
+tagline: "Integrated BSc-MSc in Physics"
+duration: "5 years / 10 semesters"
 eligibility:
-  - "[PLACEHOLDER — 10+2 / Higher Secondary with Physics, Chemistry, Mathematics]"
-  - "[PLACEHOLDER — minimum XX% marks / CGPA requirement]"
-  - "[PLACEHOLDER — any additional criteria]"
+  - "For Physics programme: Minimum 60% aggregate marks in PCM (Physics, Chemistry and Mathematics) subjects at 10+2 and pass marks in English."
 howToApply:
-  - "Visit [PLACEHOLDER Tezpur University Admissions Portal](link)"
+  - "Visit (link)"
   - "Select 'Integrated BSc-MSc Physics'"
   - "Complete the full application form"
   - "Upload required documents"
-  - "Pay application fee: [PLACEHOLDER amount in INR]"
+  - "Pay application fee: [PLACEHOLDER]"
   - "Submit and save receipt"
-applicationDeadline: "[PLACEHOLDER]"
-contactEmail: "admissions@tezu.ac.in"
+applicationDeadline: "TBD"
 order: 1
 ---
 
+Physics applies scientific methodologies to understand the most fundamental principles of nature: matter and energy, and how they interact. Energy can take the form of mechanical energy, light energy, electrical energy, radiation energy and sound energy. Physics deals with matter on scales ranging from sub-atomic to stars and even entire galaxies. In this sense, Physics answers questions about universe and the way elements of universe interact to compose natural phenomena. As well as being concerned with deep fundamental questions, physics forms the basis of most present and future technology like computers, cell phones, lasers and the internet.
+
 **Degree Awarded:** B.Sc. + M.Sc. in Physics (integrated pathway)
 
-**Intake:** [PLACEHOLDER — XX seats]
+**Intake:** 30
 
-**Selection Method:** [PLACEHOLDER — Entrance exam / Merit-based / Mixed]
+**Selection Method:** Entrance exam - Tezpur University Entrance Examination (TUEE)
+- Notification for Admission is usually issued in February
 
 **Advantages:**
-- Seamless progression from B.Sc. to M.Sc. without separate entrance exam
 - Early exposure to research during undergrad coursework
 - Dedicated mentorship and support
-- [PLACEHOLDER — additional program-specific benefits]

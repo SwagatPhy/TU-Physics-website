@@ -19,4 +19,4 @@ reference sites: []
 - Also should be able to work on a phone.
 
 ## Addition
-- Add an option to add counter and current time in the homepage.
+- Add an option to add current time in the homepage.

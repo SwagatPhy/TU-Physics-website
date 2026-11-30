@@ -15,7 +15,10 @@ export async function getStaticPaths() {
 }
 
 const { item } = Astro.props;
-const { type, title, date, summary, location } = item.data;
+const { type, title, date, summary, location, attachments } = item.data;
+
+// Label for a file link: the given label, else the file name without folders.
+const fileLabel = (a: { file: string; label?: string }) => a.label ?? a.file.split('/').pop();
 const { Content } = await render(item);
 ---
 
@@ -43,6 +46,20 @@ const { Content } = await render(item);
 					{location && <li><Icon name="map-pin" /> {location}</li>}
 				</ul>
 			</div>
+
+			{attachments.length > 0 && (
+				<div class="aside-card">
+					<h2>Attachments</h2>
+					<ul class="icon-list">
+						{attachments.map((a) => (
+							<li>
+								<Icon name="file" />
+								<a href={withBase(a.file)} target="_blank" rel="noopener">{fileLabel(a)}</a>
+							</li>
+						))}
+					</ul>
+				</div>
+			)}
 		</aside>
 	</div>
 </Layout>

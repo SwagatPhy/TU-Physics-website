@@ -292,10 +292,11 @@ for (const scholar of supervisedScholars) {
 	// If there is no lab name, use Lab 1.
 	const actualLabName = labName ?? 'Lab 1';
 
-	// Find an existing lab.
-	let lab = scholarLabs.find(
-		(item) => item.name === actualLabName
-	);
+	// Find an existing lab. Names are compared ignoring capital letters and
+	// extra spaces, so "Lab In X" and "lab in  x" end up in the same lab.
+	const sameName = (a: string, b: string) =>
+		a.replace(/\s+/g, ' ').toLowerCase() === b.replace(/\s+/g, ' ').toLowerCase();
+	let lab = scholarLabs.find((item) => sameName(item.name, actualLabName));
 
 	// If the lab does not exist yet, create it.
 	if (!lab) {
@@ -420,7 +421,7 @@ const researchGroupData = facultyResearchGroups.map((groupName) => ({
  *
  *     prof.id
  *
- * Only the latest 10 papers are displayed.
+ * Papers with "show": false are hidden. Only the latest 10 shown papers are displayed.
  *
  * The complete historical list remains in papers.json.
  */
@@ -429,7 +430,9 @@ const facultyPaperData = papersData.find(
 	(item) => item.id === prof.id
 );
 
-const allPapers = facultyPaperData?.papers ?? [];
+// Each paper has "show": true/false in papers.json. Set it to false to hide
+// that paper from the profile. A paper with no "show" key is shown.
+const allPapers = (facultyPaperData?.papers ?? []).filter((paper) => paper.show !== false);
 
 // Sort papers from newest to oldest.
 const sortedPapers = [...allPapers].sort((a, b) => {

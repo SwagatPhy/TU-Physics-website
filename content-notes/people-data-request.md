@@ -56,3 +56,17 @@ The publications question on the faculty form should show an example that matche
 Put the paper title in curly or straight quotes, as in the example. Papers that do not follow this pattern are skipped by the import script. Titles are not invented, so a paper with an unclear title will not be added until the faculty member fixes the entry.
 
 Status (2026-11-30): the script is being changed to accept titles in curly or straight quotes (Script-manager TU, approved by Planning-manager TU). The form example is for the department to update.
+
+---
+
+## Autumn 2026 timetable: questions for the department
+
+Source: the user's six photos of the printed timetable (`data/course/`). Built into `/academics/timetable/` on branch `timetable-autumn-2026` (761fb70).
+
+- **"CF" and "SB"** appear as co-teachers in the timetable. Who are they (full names and designations)?
+- **Room codes:** what do RFLH, AELH, CRLH, WHLH, PDLH, SHLH and E.LAB stand for (full names)?
+- **Possible typos on the sheet**, to confirm:
+  - Monday, Int. MSc VII: "PI 402" or "PHIN 402"?
+  - "ED 301" or "EDED 301"?
+  - Wednesday, BSc-BEd I: "PHIN 101" or "PHED 101"?
+- **Course titles and syllabi:** the page shows course titles only where a source gives them (the Int. MSc syllabus PDF for 11 PI codes, and the timetable for EDED 201/301 and the labs and projects). All PH, PHIN and PHED titles, and PI 539, are missing. The department needs to supply the course list with titles and syllabi.

@@ -37,16 +37,7 @@ const expiresOf = (expires?: Date) => (expires ? isoDay(expires) : undefined);
 		<div class="display">
 			<header class="display__header">
 				<div class="display__brand">
-					<svg class="display__mark" viewBox="0 0 48 48" aria-hidden="true">
-						<circle cx="24" cy="24" r="23" fill="#ffffff" fill-opacity="0.08" />
-						<g fill="none" stroke="#c7dce5" stroke-width="1.6">
-							<ellipse cx="24" cy="24" rx="16" ry="6.5" />
-							<ellipse cx="24" cy="24" rx="16" ry="6.5" transform="rotate(60 24 24)" />
-							<ellipse cx="24" cy="24" rx="16" ry="6.5" transform="rotate(120 24 24)" />
-						</g>
-						<circle cx="24" cy="24" r="3.2" fill="#7bd9b0" />
-						<circle cx="40" cy="24" r="1.8" fill="#ffbf3e" />
-					</svg>
+					<img class="display__mark" src={withBase('/Dept-photos/tu-logo-mark.png')} alt="" width="192" height="192" />
 					<div>
 						<p class="display__name">Department of Physics</p>
 						<p class="display__sub">Tezpur University · Notice board</p>

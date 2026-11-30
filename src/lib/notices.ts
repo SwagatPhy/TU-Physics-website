@@ -19,3 +19,22 @@ export async function getCurrentNotices() {
 		(a, b) => Number(b.data.pinned) - Number(a.data.pinned) || b.data.date.valueOf() - a.data.date.valueOf(),
 	);
 }
+
+/**
+ * Notices whose `expires` day has passed, for the "Past notices" archive:
+ * grouped by the year of their date, newest year first, newest notice first.
+ * (Old notices from the previous department site are in notices/archive/.)
+ */
+export async function getPastNoticesByYear() {
+	const today = todayInIndia();
+	const past = (
+		await getCollection('notices', ({ data }) => !data.draft && !!data.expires && isoDay(data.expires) < today)
+	).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+	const years = new Map<number, typeof past>();
+	for (const notice of past) {
+		const year = notice.data.date.getUTCFullYear();
+		years.set(year, [...(years.get(year) ?? []), notice]);
+	}
+	return [...years.entries()].map(([year, notices]) => ({ year, notices }));
+}

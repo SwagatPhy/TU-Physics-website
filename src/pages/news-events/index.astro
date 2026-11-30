@@ -60,7 +60,7 @@ const badgeFor = { news: 'News', upcoming: 'Upcoming', past: 'Past event' };
 									)}
 								</div>
 								<h2 class="card__title"><a href={withBase(`/news-events/${item.id}`)}>{item.data.title}</a></h2>
-								<p class="card__text">{item.data.summary}</p>
+								{item.data.summary && <p class="card__text">{item.data.summary}</p>}
 							</div>
 						</article>
 					</li>

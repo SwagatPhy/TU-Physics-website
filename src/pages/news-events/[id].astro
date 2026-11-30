@@ -22,7 +22,7 @@ const fileLabel = (a: { file: string; label?: string }) => a.label ?? a.file.spl
 const { Content } = await render(item);
 ---
 
-<Layout title={title} description={summary}>
+<Layout title={title} description={summary ?? title}>
 	<PageHeader
 		title={title}
 		eyebrow={type === 'event' ? 'Event' : 'News'}

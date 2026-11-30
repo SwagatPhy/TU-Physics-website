@@ -453,7 +453,7 @@ const papersByYear = recentPapers.reduce((groups, paper) => {
 											-->
 
 											{area.data.description && (
-												<p class="card__text">
+												<p class="card__text area-summary">
 													{area.data.description}
 												</p>
 											)}
@@ -1005,6 +1005,16 @@ const papersByYear = recentPapers.reduce((groups, paper) => {
 	/* =========================================================
 	   PROFILE SECTIONS
 	   ========================================================= */
+
+	/* Research-group cards show the first 4 lines of the category
+	   description; the full text is on the category page. Visual only. */
+	.area-summary {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		line-clamp: 4;
+		overflow: hidden;
+	}
 
 	.profile-section + .profile-section {
 		margin-top: var(--space-lg);

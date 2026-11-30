@@ -32,7 +32,7 @@ const areas = (await getResearchAreas()).map(({ area, faculty }) => ({ ...area, 
 							</div>
 							<div class="card__body">
 								<h2 class="card__title"><a href={withBase(`/research/${item.id}`)}>{item.data.specialization}</a></h2>
-								{item.data.description && <p class="card__text">{item.data.description}</p>}
+								{item.data.description && <p class="card__text area-summary">{item.data.description}</p>}
 								{item.faculty.length > 0 && (
 									<div class="card__footer">
 										<span class="card__eyebrow">Faculty</span>
@@ -53,6 +53,16 @@ const areas = (await getResearchAreas()).map(({ area, faculty }) => ({ ...area, 
 </Layout>
 
 <style>
+	/* Cards show the first 4 lines of the description; the full text is the
+	   lead on each category's own page. Visual only: the text isn't cut. */
+	.area-summary {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		line-clamp: 4;
+		overflow: hidden;
+	}
+
 	.faculty-names {
 		list-style: none;
 		margin: 0.35rem 0 0;

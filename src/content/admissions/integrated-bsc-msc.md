@@ -10,7 +10,7 @@ howToApply:
   - "Select 'Integrated BSc-MSc Physics'"
   - "Complete the full application form"
   - "Upload required documents"
-  - "Pay application fee: [PLACEHOLDER]"
+  - "Pay the application fee: ₹600 for General, OBC and OBC-NCL candidates, or ₹300 for SC, ST, EWS and PwD candidates (CUET-UG route)"
   - "Submit and save receipt"
 applicationDeadline: "TBD"
 order: 1

@@ -7,8 +7,7 @@ import { withBase } from '../../lib/url';
 //importing Alumni data form /data/Alumni.json created from google sheet DOP_responds.xlsx
 import people from '../../data/Alumni.json'
 
-// Copy from content-notes/alumni.md. Everything marked [PLACEHOLDER] is
-// pending from the department.
+// Copy from content-notes/alumni.md.
 const impact = [
 	{label:'Total alumni', value: people.length },
 	{label:'Countries',    value: 4}, 
@@ -31,7 +30,7 @@ const spotlights = [
 const network = [
 	{
 		title: 'Alumni events & reunions',
-		text: 'Department anniversary celebration, regional alumni meetups and a homecoming seminar series. [PLACEHOLDER — dates and cities]',
+		text: 'The department’s 25th-year celebration was announced for January 2023 on the department website.',
 	},
 	{
 		title: 'Mentorship',
@@ -40,10 +39,6 @@ const network = [
 	{
 		title: 'Collaboration & research',
 		text: 'Reach out to fellow alumni working on complementary topics.',
-	},
-	{
-		title: 'Visiting lectures',
-		text: 'Alumni return to campus for seminars, lab visits and career talks. [PLACEHOLDER — number of talks last academic year]',
 	},
 ];
 ---
@@ -87,7 +82,6 @@ const network = [
 					<li>
 						<article class="card">
 							<div class="card__media story-media" aria-hidden="true">
-								<!--<span>[PLACEHOLDER photo]</span>-->
 								 <img
 									src={withBase(`Alumni-photos/${person.photo_jpg || 'photoplaceholder.jpg'}`)}
 									alt={person.name}
@@ -141,40 +135,25 @@ const network = [
 		<div class="container grid grid--wide">
 			<div>
 				<h2 class="connect-title">Stay connected</h2>
-				<p>
-					Quarterly updates on department achievements, alumni news, events, and opportunities.
-					[PLACEHOLDER — newsletter subscription link]
-				</p>
 			</div>
 			<div>
 				<h3>Give back</h3>
 				<p>
 					Contributions from alumni can support scholarships, research equipment, student travel and alumni
-					events. [PLACEHOLDER — how to contribute]
+					events.
 				</p>
 			</div>
 			<div>
 				<h3>Alumni coordinator</h3>
 				<ul class="icon-list">
-					<li><Icon name="mail" /> [PLACEHOLDER alumni@tezu.ac.in]</li>
-					<li><Icon name="phone" /> [PLACEHOLDER +91-XXXX-XXXXXX]</li>
-					<li><Icon name="map-pin" /> [PLACEHOLDER Department of Physics, Building/Block, Room #]</li>
+					<li><Icon name="mail" /> hod_phy@tezu.ernet.in</li>
+					<li><Icon name="phone" /> +91-3712-26-5050</li>
+					<li><Icon name="map-pin" /> Department of Physics, Tezpur University, Napaam, Tezpur - 784 028, Assam</li>
 				</ul>
 			</div>
 		</div>
 	</section>
 
-	<section class="section">
-		<div class="container container--narrow">
-			<div class="pending">
-				<Icon name="users" />
-				<p>
-					<strong>Alumni directory.</strong> Search for classmates by name, graduation year, or research area.
-					[PLACEHOLDER — Searchable alumni directory]
-				</p>
-			</div>
-		</div>
-	</section>
 </Layout>
 
 <style>

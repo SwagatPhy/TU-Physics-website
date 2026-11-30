@@ -38,7 +38,7 @@ const observatoryPhotos = [
 	<PageHeader
 		title="Facilities"
 		eyebrow="Labs & observatory"
-		lead="[PLACEHOLDER — intro] The Department of Physics, Tezpur University maintains a range of teaching and research laboratories supporting its UG, PG, and PhD programs."
+		lead="The Department of Physics, Tezpur University maintains teaching and research laboratories supporting its UG, PG and PhD programmes."
 	/>
 
 	<section class="section">
@@ -49,7 +49,6 @@ const observatoryPhotos = [
 			<div>
 				<p class="eyebrow">Observatory</p>
 				<h2>Tezpur University Observatory</h2>
-				<p class="text-muted">[PLACEHOLDER — description of the observatory, its telescope and how it is used]</p>
 				<PhotoGallery photos={observatoryPhotos} label="Observatory photos" />
 			</div>
 		</div>
@@ -74,7 +73,9 @@ const observatoryPhotos = [
 				<Icon name="info" />
 				<p>
 					Details of the teaching laboratories, research laboratories (names, faculty in charge and major
-					equipment) and shared facilities are [PLACEHOLDER — pending from the department].
+					equipment) and shared facilities are listed in the department's
+					<a href={withBase('/Resources-files/naac/criterion-4/infrastructure-facilities.pdf')}>Infrastructure and Facilities report</a>
+					(data as of June 2021).
 				</p>
 			</div>
 		</div>

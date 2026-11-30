@@ -4,13 +4,12 @@ import PageHeader from '../../components/PageHeader.astro';
 import Icon from '../../components/Icon.astro';
 import { withBase } from '../../lib/url';
 
-// The department's actual policies are still pending. Each section keeps a
-// [PLACEHOLDER] until the real text arrives via Notes-manager.
+// Text from Tezpur University Prospectus 2026, sections 8.2–8.3 (via
+// content-notes/placeholder-replacements.md).
 const sections = [
-	{ id: 'grading', title: 'Grading', text: '[PLACEHOLDER — grading scheme and minimum grades required]' },
-	{ id: 'attendance', title: 'Attendance', text: '[PLACEHOLDER — attendance requirement for sitting examinations]' },
-	{ id: 'integrity', title: 'Academic integrity', text: '[PLACEHOLDER — policy on plagiarism, collaboration and data fabrication]' },
-	{ id: 'progression', title: 'Progression', text: '[PLACEHOLDER — progression requirements for UG, PG and PhD students]' },
+	{ id: 'grading', title: 'Grading', text: 'Students are evaluated through a relative grading system. Each course is awarded a Letter Grade: O (Outstanding, 10), A+ (Excellent, 9), A (Very Good, 8), B+ (Good, 7), B (Above Average, 6), C (Average, 5), P (Pass, 4) or F (Fail, 0). The letter grades O to P are qualifying grades, and F is a disqualifying grade; a student with F must re-register the course.' },
+	{ id: 'attendance', title: 'Attendance', text: 'All students must attend every lecture, tutorial and practical class of each course registered by them. The minimum attendance requirement is 75% of the classes. Students with a shortage in attendance in a course will not be allowed to appear in the semester-end examination.' },
+	{ id: 'progression', title: 'Requirements for the award of degree', text: 'A student must obtain a qualifying grade in each registered course, earn the minimum credits required for the degree within the prescribed maximum duration of the programme, and secure a minimum CGPA of 4.5. Students must also renew their admission in every successive semester on the notified dates.' },
 ];
 ---
 

@@ -1,12 +1,8 @@
 ---
 type: "event"
-title: "Research scholars' seminar: [PLACEHOLDER: topic]"
+title: "Research scholars' seminar"
 date: 2026-11-05
-summary: "Short talks by research scholars on their current work. [PLACEHOLDER: speakers and schedule]"
+summary: "Seminar of the Department of Physics research scholars."
 location: "Yukawa Building"
-draft: false
+draft: true
 ---
-
-[PLACEHOLDER: who the seminar is for and whether it is open to visitors.]
-
-This is a seminar

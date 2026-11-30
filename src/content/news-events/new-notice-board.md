@@ -2,7 +2,7 @@
 type: "news"
 title: "Department notices now in one place"
 date: 2026-10-13 # PLACEHOLDER: confirm the launch date
-summary: "Department notices appear on this site and on the department display screen. [PLACEHOLDER: confirm launch]"
+summary: "Department notices now appear on this website."
 draft: false
 ---
 

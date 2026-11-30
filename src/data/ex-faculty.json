@@ -1,6 +1,6 @@
 {
   "faculty": [
-    { "name": "Ashok Kumar", "designation": "Professor" },
+    { "name": "Ashok Kumar", "designation": "Professor", "note": "In memoriam. Passed away on 6 April 2020." },
     { "name": "Prof. A. J. Choudhary" },
     { "name": "Padmashree Prof. Rajpal Sirohi" },
     { "name": "Dr. Debashish Borah" },

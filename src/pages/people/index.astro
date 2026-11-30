@@ -198,6 +198,7 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 								<li>
 									<span class="former-list__name">{person.name}</span>
 									{person.designation && <span class="text-muted">{person.designation}</span>}
+									{person.note && <span class="former-list__note">{person.note}</span>}
 								</li>
 							))}
 						</ul>
@@ -292,6 +293,12 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 		display: flex;
 		flex-direction: column;
 		line-height: 1.35;
+	}
+
+	.former-list__note {
+		font-size: 0.9rem;
+		font-style: italic;
+		color: var(--color-text-muted);
 	}
 
 	.former-list__name {

@@ -34,6 +34,7 @@ export interface Person {
 export interface FormerMember {
 	name: string;
 	designation?: string;
+	note?: string; // short line shown under the name, e.g. an "In memoriam" note
 }
 
 const isEmpty = (value: unknown) => value === null || value === undefined || value === '';

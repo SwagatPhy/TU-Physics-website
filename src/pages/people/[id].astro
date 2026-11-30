@@ -24,19 +24,16 @@ import { withBase } from '../../lib/url';
 
 
 // Faculty: the form JSON merged with faculty-extra.json (see src/lib/people.ts).
-import { faculty } from '../../lib/people';
+// Scholars and alumni: form JSON with supervisor names matched to faculty ids.
+import { faculty, scholars, alumni } from '../../lib/people';
 // Research categories this faculty member belongs to (src/data/research-faculty.json).
 import { getAreasForFaculty } from '../../lib/research';
 
 
-//PhD student information comes from the automated  PhD Student.JSON.
-import scholars from '../../data/PhD Student.json';
 
 //paper information comes from '../../data/papers.json'
 import papersData from '../../data/papers.json';
 
-//importing Alumni members to each professor
-import alumni from '../../data/Alumni.json';
 
 
 /*

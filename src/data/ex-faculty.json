@@ -1,9 +1,15 @@
-[
-  { "name": "Ashok Kumar", "designation": "Professor" },
-  { "name": "Prof. A. J. Choudhary" },
-  { "name": "Padmashree Prof. Rajpal Sirohi" },
-  { "name": "Dr. Debashish Borah" },
-  { "name": "Dr. Amit Pathak" },
-  { "name": "Dr. Arup Jyoti Choudhary" },
-  { "name": "Dr. Sorokhaibam Nilakash Singh" }
-]
+{
+  "faculty": [
+    { "name": "Ashok Kumar", "designation": "Professor" },
+    { "name": "Prof. A. J. Choudhary" },
+    { "name": "Padmashree Prof. Rajpal Sirohi" },
+    { "name": "Dr. Debashish Borah" },
+    { "name": "Dr. Amit Pathak" },
+    { "name": "Dr. Arup Jyoti Choudhary" },
+    { "name": "Dr. Sorokhaibam Nilakash Singh" }
+  ],
+  "staff": [
+    { "name": "Kishore Boruah", "designation": "Technical Officer" },
+    { "name": "Umesh Patir", "designation": "Office Staff" }
+  ]
+}

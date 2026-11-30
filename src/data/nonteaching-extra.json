@@ -1,12 +1,5 @@
 [
   {
-    "id": "kishoreboruah",
-    "name": "Kishore Boruah",
-    "designation": "Technical Officer",
-    "email": "kiba@tezu.ernet.in",
-    "teleno": "03712-275550"
-  },
-  {
     "id": "palashdutta",
     "name": "Palash Dutta",
     "designation": "Technical Assistant",
@@ -40,13 +33,6 @@
     "teleno": "03712-275550",
     "lab_name": "General Laboratory",
     "photo_jpg": "Dhruba_Deka.jpg"
-  },
-  {
-    "id": "umeshpatir",
-    "name": "Umesh Patir",
-    "designation": "Office Staff",
-    "email": "patir@tezu.ernet.in",
-    "teleno": "03712-275550"
   },
   {
     "id": "narayansarma",

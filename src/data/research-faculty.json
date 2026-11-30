@@ -1,12 +1,12 @@
 {
-  "astrophysics": ["pralaykumarkarmakar", "rupjyotigogoi"],
-  "neutrino-astroparticle": ["mrinalkumardas", "moonmoondevi"],
-  "soft-matter": ["dambarudharmohanta", "pritamdeb"],
+  "astrophysics": ["rupjyotigogoi", "gaziameenahmed", "pralaykumarkarmakar"],
+  "neutrino-astroparticle": ["moonmoondevi", "mrinalkumardas"],
+  "soft-matter": ["dambarudharmohanta"],
   "cosmology": ["mrinalkumardas"],
-  "condensed-matter": ["dambarudharmohanta", "pritamdeb", "rajibbiswas", "shyamalkdas", "ritupansarmah"],
+  "condensed-matter": ["nidhibhattacharya", "pritamdeb", "rajibbiswas", "shyamalkdas", "ritupansarmah"],
   "nonlinear-dynamics": ["ritupansarmah"],
   "high-energy-physics": ["jayantakumarsarma", "mrinalkumardas", "moonmoondevi", "jugallahkar"],
   "plasma": ["nilakshidas", "pralaykumarkarmakar"],
   "statistical-physics": ["dianathongjaomayum"],
-  "laser-photonics": ["gaziameenahmed", "nilakshidas", "rajibbiswas", "pabitranath"]
+  "laser-photonics": ["gaziameenahmed", "rajibbiswas", "pabitranath"]
 }

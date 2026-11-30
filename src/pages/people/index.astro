@@ -8,9 +8,8 @@ import { withBase } from '../../lib/url';
 
 
 // Faculty, staff and former faculty: form JSON merged with the hand-edited
-// files (see src/lib/people.ts). Scholars come straight from the form JSON.
-import { faculty, nonTeaching, formerFaculty } from '../../lib/people';
-import scholars from '../../data/PhD Student.json';
+// files, plus scholars (see src/lib/people.ts).
+import { faculty, nonTeaching, formerFaculty, formerStaff, scholars } from '../../lib/people';
 
 
 //Defining functions for both json and md typr files
@@ -37,6 +36,13 @@ const assistants = (await getCollection('researchAssistants')).sort(byCollection
 
 
 // One entry per tab. `id` links a tab button to its panel below.
+// Former members (src/data/ex-faculty.json), shown below the tabs.
+// A group with no one in it is left out.
+const formerGroups = [
+	{ heading: 'Former faculty', people: formerFaculty },
+	{ heading: 'Former staff', people: formerStaff },
+].filter((group) => group.people.length > 0);
+
 const tabs = [
 	{ id: 'teaching', label: 'Faculty', heading: 'Teaching faculty', count: teaching.length },
 	{ id: 'non-teaching', label: 'Staff', heading: 'Non-teaching staff', count: sortedNonTeaching.length },
@@ -181,22 +187,22 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 		</div>
 	</section>
 
-	{formerFaculty.length > 0 && (
+	{formerGroups.length > 0 && (
 		<section class="section section--soft">
-			<div class="container">
-				<div class="section-head">
+			<div class="container former-groups">
+				{formerGroups.map((group) => (
 					<div>
-						<h2>Former faculty</h2>
+						<h2>{group.heading}</h2>
+						<ul class="former-list">
+							{group.people.map((person) => (
+								<li>
+									<span class="former-list__name">{person.name}</span>
+									{person.designation && <span class="text-muted">{person.designation}</span>}
+								</li>
+							))}
+						</ul>
 					</div>
-				</div>
-				<ul class="former-faculty">
-					{formerFaculty.map((person) => (
-						<li>
-							<span class="former-faculty__name">{person.name}</span>
-							{person.designation && <span class="text-muted">{person.designation}</span>}
-						</li>
-					))}
-				</ul>
+				))}
 			</div>
 		</section>
 	)}
@@ -266,22 +272,29 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 		margin: 0;
 	}
 
-	.former-faculty {
-		list-style: none;
-		margin: 0;
-		padding: 0;
+	/* Former faculty and former staff, side by side on wide screens */
+	.former-groups {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
-		gap: var(--space-sm) var(--space-lg);
+		grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+		gap: var(--space-lg);
+		align-items: start;
 	}
 
-	.former-faculty li {
+	.former-list {
+		list-style: none;
+		margin: var(--space-sm) 0 0;
+		padding: 0;
+		display: grid;
+		gap: var(--space-sm);
+	}
+
+	.former-list li {
 		display: flex;
 		flex-direction: column;
 		line-height: 1.35;
 	}
 
-	.former-faculty__name {
+	.former-list__name {
 		font-weight: 600;
 		color: var(--navy);
 	}

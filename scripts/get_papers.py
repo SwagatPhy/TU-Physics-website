@@ -1,3 +1,20 @@
+"""
+Add faculty publications from the faculty Google Form to src/data/papers.json.
+
+Reads data/Department_of_Physics_Website_faculty_Responses.xlsx (the
+"Please list up to 5 recent publications ..." answers, one paper per line).
+Each line needs the title between % signs, e.g.
+    A. Author, B. Author %Title of the paper% Journal 12, 345 (2024) DOI
+Lines without %...% are skipped and listed in the summary.
+
+papers.json is MERGED, never rebuilt:
+  - papers are matched by "paperid" (a hash of faculty id + title + year);
+  - a new paper is added with "show": true;
+  - an existing paper gets its title/authors/journal/year/doi refreshed, but
+    its "show" value is never changed (set "show": false by hand to hide it);
+  - papers are never deleted, even if they're no longer in the form.
+"""
+
 from pathlib import Path
 import json
 import pandas as pd
@@ -171,9 +188,31 @@ def make_paper_id(faculty_id, title, year):
     return paper_id
 
 
+# The form has used both wordings for the category question.
+CATEGORY_COLUMNS = ["Please choose your category", "Please select your category"]
+
+# The publications question; matched by its start because the export
+# sometimes has a line break after "format:" and sometimes a space.
+PAPERS_COLUMN_START = "Please list up to 5 recent publications"
+
+
+def find_category_column(df):
+    for column in CATEGORY_COLUMNS:
+        if column in df.columns:
+            return column
+    raise SystemExit(f"No category column found in {EXCEL_FILE.name}; expected one of {CATEGORY_COLUMNS}")
+
+
+def find_papers_column(df):
+    for column in df.columns:
+        if str(column).startswith(PAPERS_COLUMN_START):
+            return column
+    raise SystemExit(f'No publications column found in {EXCEL_FILE.name}; expected a column starting with "{PAPERS_COLUMN_START}"')
+
+
 # PATH DIRECTIONS
 SCRIPT_DIR = Path(__file__).resolve().parent
-EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Faculty_responses_Demo3.xlsx"
+EXCEL_FILE = SCRIPT_DIR.parent / "data" / "Department_of_Physics_Website_faculty_Responses.xlsx"
 JSON_OUTPUT = SCRIPT_DIR.parent / "src" / "data"
 
 
@@ -191,14 +230,19 @@ else:
 # Loading data from excel sheets
 df = pd.read_excel(EXCEL_FILE)
 
+category_column = find_category_column(df)
+papers_column = find_papers_column(df)
+if "Name" not in df.columns:
+    raise SystemExit(f"{EXCEL_FILE.name}: missing required column 'Name'")
+
 faculty = df[
-    df["Please choose your category"] == 'Faculty'
+    df[category_column] == 'Faculty'
 ].copy()
 
 faculty = faculty.rename(columns={
     "Name": "name",
-    "Please choose your category": "category",
-    "Please list up to 5 recent publications in the following format: Authors, “Title,” Journal, Volume, Page/Article Number (Year). DOI/Link": "papers",
+    category_column: "category",
+    papers_column: "papers",
 })
 
 
@@ -210,16 +254,16 @@ faculty["id"] = (
 )
 
 
-# papers = faculty["papers"][10]
-# papers = papers.splitlines()
+# Per-faculty counts for the summary at the end.
+summary = []
 
 for _, row in faculty.iterrows():
 
     faculty_id = row["id"]
     all_papers = row["papers"]
 
-    print("Faculty:", row["name"])
-    print("ID:", faculty_id)
+    counts = {"id": faculty_id, "added": 0, "updated": 0, "skipped": []}
+    summary.append(counts)
 
     # Find this faculty in existing papers.json
     faculty_record = next(
@@ -255,9 +299,9 @@ for _, row in faculty.iterrows():
         # Parse citation
         paper_info = get_paper_info(paper)
 
-        # Cannot create a reliable ID without title/year
+        # Cannot create a reliable ID without a title
         if paper_info["title"] is None:
-            print("Skipping paper: title not found")
+            counts["skipped"].append(paper.strip())
             continue
 
         paper_id = make_paper_id(
@@ -280,17 +324,17 @@ for _, row in faculty.iterrows():
 
         if existing_paper is None:
 
-            # New paper
+            # New paper: shown on the profile until someone sets "show": false
+            paper_info["show"] = True
             faculty_record["papers"].append(paper_info)
-
-            print("Added:", paper_info["title"])
+            counts["added"] += 1
 
         else:
 
-            # Existing paper → update its information
+            # Existing paper: refresh its details. paper_info has no "show"
+            # key, so a "show": false set by hand is kept.
             existing_paper.update(paper_info)
-
-            print("Updated:", paper_info["title"])
+            counts["updated"] += 1
 
 
 with open(PAPERS_JSON, "w", encoding="utf-8") as f:
@@ -303,4 +347,12 @@ with open(PAPERS_JSON, "w", encoding="utf-8") as f:
     )
 
 
-# print(get_paper_info(papers[4]))
+# --------------------------------------------------
+# Summary
+# --------------------------------------------------
+
+print(f"papers.json updated: {PAPERS_JSON}")
+for counts in summary:
+    print(f"  {counts['id']}: {counts['added']} added, {counts['updated']} updated, {len(counts['skipped'])} skipped")
+    for line in counts["skipped"]:
+        print(f"      skipped (title not found, needs %Title%): {line[:90]}")

@@ -20,7 +20,7 @@ Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 - [PLACEHOLDER — English proficiency test (TOEFL/IELTS/Duolingo) if education was not in English]
 
 ### Visa & Immigration
-- **Student Visa (Category D):** Required for full 5-year program
+- **e-Student visa:** Required for full 5-year program
 - [PLACEHOLDER — Tezpur University provides Admission Letter for visa application]
 - **FRRO Registration:** Within 14 days of arrival in India
 - **Financial proof:** Funds for 5 years (tuition + living expenses)
@@ -59,7 +59,7 @@ Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 - [PLACEHOLDER — English proficiency test (TOEFL/IELTS) if education was not in English]
 
 ### Visa & Immigration
-- **Student Visa (Category D):** Required for 2-year program
+- **e-Student visa:** Required for 2-year program
 - [PLACEHOLDER — Admission Letter for visa application]
 - **FRRO Registration:** Within 14 days of arrival
 - **Financial proof:** Funds for 2 years (tuition + living expenses)
@@ -100,7 +100,7 @@ Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 - [PLACEHOLDER — qualifying exam / interview requirement]
 
 ### Visa & Immigration
-- **Student Visa (Category D):** Required for full program duration
+- **e-Student visa:** Required for full program duration
 - [PLACEHOLDER — Admission Letter for visa application]
 - **FRRO Registration:** Within 14 days of arrival
 - **Financial proof:** Funds for program duration (stipend available; may cover tuition + partial living expenses)
@@ -155,6 +155,71 @@ Three programs available: **Integrated BSc-MSc**, **MSc**, **PhD**
 - **Phone:** [PLACEHOLDER +91-XXXX-XXXXXX]
 - **Office:** [PLACEHOLDER location on campus]
 - **Hours:** [PLACEHOLDER Mon–Fri, 10:00 AM – 5:00 PM IST]
+
+---
+
+## Web Copy: How to Apply (International)
+
+Approved by Planning-manager TU on 2026-11-30 for the page. Contains only facts from the official sources listed below. Nothing here is a placeholder. Script-manager TU wires the lists into `international.astro`.
+
+### Heading and intro
+
+- **Heading:** How to apply
+- **Intro:** Study in India (SII) is the portal for international students who want to study in India. Follow these steps.
+
+### Ordered steps
+
+1. **Register on Study in India.** Create an account at studyinindia.gov.in. You receive a unique SII ID, which you need for your visa and for e-FRRO registration.
+2. **Choose institutes and apply.** Fill in at least three institute preferences on the portal. To confirm how to apply to Tezpur University for your programme, contact the Directorate of International Affairs (details below).
+3. **Accept one offer letter.** You can accept only one offer letter at a time. Once an institute has been allotted, it cannot be changed.
+4. **Apply for your e-Student visa.** Apply on indianvisaonline.gov.in with your SII ID and offer letter. Applying through the Study in India portal does not guarantee a student visa.
+5. **Gather your documents.** You need a passport, passport-size photographs, a photocopy of your passport, proof of residential address, a printed copy of your completed online form, your formal admission letter, printed proof of fees paid to the institute, and a bank statement. Document requirements differ by country, so check with your nearest Indian mission.
+6. **Check the visa fee.** Visa fees generally range from US$14 to US$118. Confirm the exact amount with your nearest Indian mission.
+7. **Travel to India.** Carry your visa, your offer letter and your SII ID.
+8. **Register with e-FRRO within 14 days of arrival.** Students on a student visa must register within 14 days of first arrival, whatever the length of stay. You do not need to visit an FRRO office unless you are called. Students are advised to apply at least 2 weeks in advance.
+
+### Important notes
+
+- Undergraduate courses require 10+2 years of schooling. A PhD requires a postgraduate degree.
+- Undergraduate courses take 3 to 5 years, postgraduate courses 1 to 2 years, and a PhD 3 to 5 years.
+- Student visas are issued for up to five years, depending on the length of the course.
+- The Study in India FAQ puts average living costs at about US$400 per month. It advises every international student to get medical insurance.
+- Delays in e-FRRO fee payment, document upload or interview can lead to fines or prosecution under Indian law.
+- The Study in India Scholarship is not open to NRIs.
+- Tezpur University lists the ICCR General Scholarship Scheme on its International Affairs page (www.tezu.ernet.in/io). Check eligibility and deadlines on the ICCR scholarship portal, a2ascholarships.iccr.gov.in.
+
+### Extra details (for the page)
+
+- **Directorate of International Affairs (DIA), Tezpur University:** Director, Room 66 and 67, Administration Building. Phone 03712-275802. Email diatu@tezu.ernet.in. All correspondence on international and NRI students goes to the Director, DIA.
+- **Study in India help desk:** +91 120-6565065, help.studyinindia@gov.in.
+- **Emergency numbers in India:** 112 (all emergency services), 100 (police), 102 or 108 (ambulance).
+- **Admission rules and fee documents:** The International Affairs page (www.tezu.ernet.in/io) lists "Admission Rules 2025", "Fee with Fellowship" and "Fee without Fellowship". Ask the DIA for the current fee for your programme.
+
+### Source notes (working record, not for the page)
+
+Verified sources:
+- https://www.studyinindia.gov.in/ (six-step process, help line and email)
+- https://www.studyinindia.gov.in/FAQ (registration, three institute preferences, one offer letter at a time, visa portal, visa fee range, document list, living cost, medical insurance advice)
+- https://www.studyinindia.gov.in/Onboarding-&-FRRO (student visa after offer letter, five-year validity, e-FRRO within 14 days, 2 weeks in advance, fines and prosecution)
+- https://www.studyinindia.gov.in/Eligibility-Criteria (10+2 for undergraduate, postgraduate for PhD, course durations, NRI scholarship exclusion)
+- https://www.studyinindia.gov.in/Local-Support (emergency numbers)
+- http://www.tezu.ernet.in/io (DIA, ICCR scholarship link, admission rules and fee documents)
+- http://www.tezu.ernet.in/io/contact.php (DIA address, phone and emails)
+
+Omitted because not verified:
+- Tezpur University's participation in SII (its pages mention SII only for self-financing direct entry)
+- Tezpur University application route, deadlines and intake dates
+- Application fee; tuition amounts (the fee PDFs could not be read)
+- English test requirements; medical requirements; minimum funds
+- ICCR scholarship eligibility, amounts and deadlines (iccr.gov.in did not resolve; the scholarship link on the TU page was not fetched)
+- Dependants' visa (e-Student-X) and visa validity beyond the five-year figure
+- indianvisaonline.gov.in did not load (TLS certificate mismatch). The visa fee range is taken from the SII FAQ.
+
+Open for the department:
+- Confirm SII participation and the application route for each programme.
+- Medical insurance: the SII FAQ says "advised"; the General Information section says "Mandatory". Decide which applies.
+- The SII FAQ lists three different help emails. The footer email, help.studyinindia@gov.in, is used here.
+- General Information still has placeholders (living expenses, hostel, insurance providers, contact email). Fill or remove them before General Information is wired in.
 
 ---
 

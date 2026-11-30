@@ -101,22 +101,6 @@ draft: true
 [PLACEHOLDER: link or attachment for each PDF.] Both PDFs are in the repository (`public/Resources-files/Int-MSc-Detail-Syllabus.pdf` and `Syllabus_phd_prospectus.pdf`, added in 720297b), so only the wording and the link remain to confirm.
 ```
 
-### 6. News: student and faculty portal trial (draft: true)
-
-File: `portal-trial.md`
-
-```markdown
----
-type: "news"
-title: "Student and faculty portal in trial"
-date: 2026-10-13 # PLACEHOLDER: confirm the date the trial opens
-summary: "A login portal for students and faculty is being tested. [PLACEHOLDER: who can register and when]"
-draft: true
----
-
-[PLACEHOLDER: trial dates and how to sign up.] The portal is still on a trial branch and is not part of the public site.
-```
-
 ## Draft: false candidate
 
 - **Item 1 is not draft-false.** It has a placeholder deadline.
@@ -127,5 +111,4 @@ draft: true
 - Application window and deadlines for the three programmes.
 - Speaker, title, date and room for the colloquium and the research scholars' seminar.
 - Confirmation that the two syllabus PDFs have been supplied and whether they should be linked or attached.
-- Portal trial dates and who may sign up.
 - Launch date for the notice board.

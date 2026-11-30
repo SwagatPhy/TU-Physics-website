@@ -75,21 +75,6 @@ draft: true
 [PLACEHOLDER: the department's current lab safety rules, as supplied by the department.] Ask the lab supervisor if you are unsure.
 ```
 
-## 5. Normal, no category, no expiry: portal trial
-
-File: `portal-trial-notice.md`
-
-```markdown
----
-title: "Student and faculty portal trial"
-date: 2026-10-13 # PLACEHOLDER: confirm the date the trial opens
-pinned: false
-draft: true
----
-
-[PLACEHOLDER: who can register and when.] The portal is on a trial and is not yet open to everyone.
-```
-
 ## 6. Normal, with category: publications list
 
 File: `publications-list-notice.md`
@@ -165,6 +150,5 @@ draft: true
 - Exam timetable dates and expiry.
 - Admission window, session name and deadline.
 - Current lab safety rules.
-- Portal trial dates and sign-up rules.
 - Publications listing link.
 - Confirmation of the notice-board launch date.

@@ -9,7 +9,7 @@ import { withBase } from '../../lib/url';
 
 // Faculty, staff and former faculty: form JSON merged with the hand-edited
 // files, plus scholars (see src/lib/people.ts).
-import { faculty, nonTeaching, formerFaculty, formerStaff, scholars } from '../../lib/people';
+import { faculty, nonTeaching, formerFaculty, formerStaff, scholars, splitInterests } from '../../lib/people';
 
 
 //Defining functions for both json and md typr files
@@ -58,9 +58,7 @@ const researcherCard = (p: (typeof scholars)[number]) => ({
 	name: p.name,
 	role: p.supervisor ? `Supervisor: ${p.supervisor}` : '',
 	//topics: p.researchArea ? [p.researchArea] : [],
-	topics: p.researchArea
-        ? p.researchArea.split(',').map((item) => item.trim()).filter(Boolean)
-        : [],
+	topics: splitInterests(p.researchArea),
 	email: p.email,
 	photo: p.photo_jpg,
 });
@@ -73,13 +71,8 @@ const assistantCard = (p: (typeof assistants)[number]) => ({
 	photo: p.data.photo,
 });
 
-const splitResearchArea = (researchArea: string | null | undefined) =>
-    researchArea
-        ? researchArea
-            .split(',')
-            .map((item) => item.trim())
-            .filter(Boolean)
-        : [];
+// Research-interest chips: split on commas or semicolons (src/lib/people.ts).
+const splitResearchArea = splitInterests;
 ---
 
 <Layout title="People" description="Faculty, staff and research scholars of the Department of Physics, Tezpur University.">

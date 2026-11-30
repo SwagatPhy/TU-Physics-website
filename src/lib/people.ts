@@ -78,5 +78,19 @@ function withFacultyIds<T extends { id_supervisor?: string | null }>(people: T[]
 	});
 }
 
+/**
+ * Turn a research-interests text into a list of chips.
+ * People separate items with commas or semicolons; both work. Extra spaces
+ * are tidied and empty items dropped. The wording itself is never changed.
+ *   "Condensed Matter;  Soft Matter , DFT" -> ["Condensed Matter", "Soft Matter", "DFT"]
+ */
+export function splitInterests(text: string | null | undefined): string[] {
+	if (!text) return [];
+	return text
+		.split(/[,;]/)
+		.map((item) => item.replace(/\s+/g, ' ').trim())
+		.filter(Boolean);
+}
+
 export const scholars = withFacultyIds(formScholars);
 export const alumni = withFacultyIds(formAlumni);

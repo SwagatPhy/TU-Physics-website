@@ -25,7 +25,7 @@ import { withBase } from '../../lib/url';
 
 // Faculty: the form JSON merged with faculty-extra.json (see src/lib/people.ts).
 // Scholars and alumni: form JSON with supervisor names matched to faculty ids.
-import { faculty, scholars, alumni } from '../../lib/people';
+import { faculty, scholars, alumni, splitInterests } from '../../lib/people';
 // Research categories this faculty member belongs to (src/data/research-faculty.json).
 import { getAreasForFaculty } from '../../lib/research';
 
@@ -126,17 +126,12 @@ const facultyLabWebsite = scholars.find(
  * "researchArea": "Astronomy, DFT"
  * The PersonCard/profile design expects an array.
  * Therefore:
- * "Astronomy, DFT"
+ * "Astronomy, DFT" (or "Astronomy; DFT")
  * becomes:
  * ["Astronomy", "DFT"]
  */
 
-const research_areas = prof.researchArea
-	? prof.researchArea
-			.split(',')
-			.map((item) => item.trim())
-			.filter(Boolean)
-	: [];
+const research_areas = splitInterests(prof.researchArea);
 
 
 /*

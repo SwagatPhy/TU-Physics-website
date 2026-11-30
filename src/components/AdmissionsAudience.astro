@@ -2,6 +2,8 @@
 // Shared body of /admissions/national and /admissions/international:
 // the National | International switch, the program cards, and
 // audience-specific information blocks passed in by the page.
+// Optional `steps` (numbered) and `notes` (check-mark list) each get their
+// own section, shown only when the page passes them.
 import { getCollection } from 'astro:content';
 import PageHeader from './PageHeader.astro';
 import Icon from './Icon.astro';
@@ -17,9 +19,27 @@ interface Props {
 	title: string;
 	lead: string;
 	info: InfoBlock[];
+	// Items may contain inline HTML (e.g. <strong>, links), like `info` items.
+	steps?: string[];
+	stepsHeading?: string;
+	stepsIntro?: string;
+	notes?: string[];
+	notesHeading?: string;
+	notesIntro?: string;
 }
 
-const { audience, title, lead, info } = Astro.props;
+const {
+	audience,
+	title,
+	lead,
+	info,
+	steps = [],
+	stepsHeading = 'How to apply',
+	stepsIntro,
+	notes = [],
+	notesHeading = 'Important notes',
+	notesIntro,
+} = Astro.props;
 const programs = (await getCollection('admissions')).sort((a, b) => a.data.order - b.data.order);
 
 const switches = [
@@ -65,6 +85,38 @@ const switches = [
 		</ul>
 	</div>
 </section>
+
+{steps.length > 0 && (
+	<section class="section">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<h2>{stepsHeading}</h2>
+					{stepsIntro && <p set:html={stepsIntro} />}
+				</div>
+			</div>
+			<ol class="steps">
+				{steps.map((step) => <li set:html={step} />)}
+			</ol>
+		</div>
+	</section>
+)}
+
+{notes.length > 0 && (
+	<section class="section">
+		<div class="container">
+			<div class="section-head">
+				<div>
+					<h2>{notesHeading}</h2>
+					{notesIntro && <p set:html={notesIntro} />}
+				</div>
+			</div>
+			<ul class="checklist">
+				{notes.map((note) => <li set:html={note} />)}
+			</ul>
+		</div>
+	</section>
+)}
 
 <section class="section section--soft">
 	<div class="container">

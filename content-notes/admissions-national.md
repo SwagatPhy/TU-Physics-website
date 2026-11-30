@@ -158,7 +158,7 @@ Intro: Each programme has its own entrance route. Follow these steps.
 3. **Register for CUET.** Register at the NTA portal, choose Tezpur University and your programme, select the correct test paper (general and Physics), and choose your exam centre. Then register on the Tezpur University admission portal and fill in your CUET details. Prospectus 3.2, p. 50.
 4. **Register for TUEE.** Register on the Tezpur University admission portal (https://www.tezu.ernet.in/adm26/) and choose a test centre. TUEE is a 2-hour computer-based test with 50 multiple-choice questions. Each correct answer scores 2 marks and each wrong answer loses 0.5 marks. Some programmes also include descriptive questions. Prospectus 3.1, pp. 49–50.
 5. **Fill in the Admission cum Counselling Form (ACF) online.** Create a new registration on the admission portal, log in, complete your personal profile, choose your programme and fill in the form. Prospectus 3.1, p. 49; portal steps at tezuadm.samarth.edu.in/2025/.
-6. **Pay the application fee online.** Accepted by credit card, debit card, net banking or UPI. Keep the transaction record. The form is not complete until the fee is paid. See the fee table below. Prospectus 3.6, p. 53.
+6. **Pay the application fee online.** Accepted by credit card, debit card, net banking or UPI. Keep the transaction record. The form is not complete until the fee is paid. The figures are listed under Important notes. Prospectus 3.6, p. 53.
 7. **Wait for the merit list and counselling.** Merit lists are prepared from TUEE or CUET scores, and candidates are called for admission and counselling. Updates are posted on the admission portal and sent to your registered email or mobile number. Prospectus 3.4 and 3.1–3.2.
 8. **Attend the interview (PhD only).** PhD candidates are shortlisted on TUEE scores, or on an exempting test score, and then called for a personal interview in the department. Prospectus 2.3 and 3.1.
 9. **Submit your documents at admission.** Bring the originals of your documents and self-attested copies. Documents are listed in the notes below. Prospectus 5, p. 55.
@@ -166,7 +166,7 @@ Intro: Each programme has its own entrance route. Follow these steps.
 
 ### Important notes (for the "Important notes" heading)
 
-- **Fees:** Application fees are listed in the fee table below. Programme fees per semester, the one-time caution deposit and the total at admission are in the prospectus fee tables (Section 9.1). Ask the Department of Physics or check the portal for current figures.
+- **Fees:** Application fees are listed under Important notes. Programme fees per semester, the one-time caution deposit and the total at admission are in the prospectus fee tables (Section 9.1). Ask the Department of Physics or check the portal for current figures.
 - **Application fee (CUET-UG and CUET-PG):** ₹600 for General, OBC and OBC-NCL candidates; ₹300 for SC, ST, EWS and PwD candidates.
 - **Application fee (TUEE):** ₹1,000 for General, OBC and OBC-NCL candidates; ₹500 for SC, ST, EWS and PwD candidates.
 - **Reservation:** Seats are reserved for SC, ST, OBC (NCL), EWS and differently-abled candidates as per Government of India rules. Differently-abled candidates need a minimum 40% permanent disability. Reserved-category candidates get a 5% relaxation in marks or grade point. Prospectus Section 4a, p. 54.

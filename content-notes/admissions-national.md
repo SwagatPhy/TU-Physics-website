@@ -166,7 +166,7 @@ Intro: Each programme has its own entrance route. Follow these steps.
 
 ### Important notes (for the "Important notes" heading)
 
-- **Fees:** Application fees are listed under Important notes. Programme fees per semester, the one-time caution deposit and the total at admission are in the prospectus fee tables (Section 9.1). Ask the Department of Physics or check the portal for current figures.
+- **Fees:** Application fees are listed below. Programme fees per semester, the one-time caution deposit and the total at admission are in the prospectus fee tables (Section 9.1). Ask the Department of Physics or check the portal for current figures.
 - **Application fee (CUET-UG and CUET-PG):** ₹600 for General, OBC and OBC-NCL candidates; ₹300 for SC, ST, EWS and PwD candidates.
 - **Application fee (TUEE):** ₹1,000 for General, OBC and OBC-NCL candidates; ₹500 for SC, ST, EWS and PwD candidates.
 - **Reservation:** Seats are reserved for SC, ST, OBC (NCL), EWS and differently-abled candidates as per Government of India rules. Differently-abled candidates need a minimum 40% permanent disability. Reserved-category candidates get a 5% relaxation in marks or grade point. Prospectus Section 4a, p. 54.

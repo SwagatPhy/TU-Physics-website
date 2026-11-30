@@ -1,0 +1,60 @@
+{
+  "_about": "Groups on /academics/downloads/ (General information). Items with \"file\" are documents in public/ (type and size are shown automatically); items with \"href\" are links. Titles follow the old department site where it gave one.",
+  "groups": [
+    {
+      "id": "nep-2020",
+      "heading": "NEP 2020",
+      "items": [
+        { "title": "Course Structure under NEP 2020", "file": "/Resources-files/NEP2020_guidelines.pdf" },
+        { "title": "Semesterwise Credit Table under NEP 2020", "file": "/Resources-files/nep-2020-credit-table.pdf" }
+      ]
+    },
+    {
+      "id": "programme-documents",
+      "heading": "Curriculum and programme documents",
+      "items": [
+        { "title": "Program Objective and Program Output", "file": "/Resources-files/program_objectives.pdf" },
+        { "title": "Detailed Syllabus: Integrated M.Sc. Programme", "file": "/Resources-files/Int-MSc-Detail-Syllabus.pdf" },
+        { "title": "Detailed Syllabus: M.Sc. Physics Programme", "file": "/Course-files/msc-physics-detailed-syllabus-2020.pdf" },
+        { "title": "Approved Ph.D. Course List (2021)", "file": "/Course-files/phd-course-list-2021.pdf" },
+        { "title": "Prospectus 2010 for Doctor of Philosophy", "file": "/Resources-files/Syllabus_phd_prospectus.pdf" }
+      ]
+    },
+    {
+      "id": "accreditation",
+      "heading": "Accreditation (NAAC)",
+      "subgroups": [
+        {
+          "heading": "Criterion 1",
+          "items": [
+            { "title": "Integrated M.Sc. structure and syllabus, 2015", "file": "/Resources-files/naac/criterion-1/int-msc-structure-syllabus-2015.pdf" },
+            { "title": "M.Sc. Physics structure and syllabus, 2015", "file": "/Resources-files/naac/criterion-1/msc-physics-structure-syllabus-2015.pdf" },
+            { "title": "Integrated M.Sc. detailed syllabus, 2018", "file": "/Resources-files/naac/criterion-1/int-msc-detailed-syllabus-2018.pdf" },
+            { "title": "M.Sc. Physics detailed syllabus, 2018", "file": "/Resources-files/naac/criterion-1/msc-physics-detailed-syllabus-2018.pdf" },
+            { "title": "Integrated M.Sc. detailed syllabus, 2021", "file": "/Resources-files/Int-MSc-Detail-Syllabus.pdf" },
+            { "title": "M.Sc. Physics detailed syllabus, 2020", "file": "/Course-files/msc-physics-detailed-syllabus-2020.pdf" },
+            { "title": "CBCS Physics syllabus", "file": "/Resources-files/naac/criterion-1/cbcs-physics-syllabus.pdf" },
+            { "title": "Feedback, 2015", "file": "/Resources-files/naac/criterion-1/feedback-2015.pdf" },
+            { "title": "Feedback, 2016", "file": "/Resources-files/naac/criterion-1/feedback-2016.pdf" },
+            { "title": "Feedback, 2017", "file": "/Resources-files/naac/criterion-1/feedback-2017.pdf" },
+            { "title": "Feedback, 2018", "file": "/Resources-files/naac/criterion-1/feedback-2018.pdf" },
+            { "title": "Feedback, 2019", "file": "/Resources-files/naac/criterion-1/feedback-2019.pdf" },
+            { "title": "Feedback, 2020", "file": "/Resources-files/naac/criterion-1/feedback-2020.pdf" }
+          ]
+        },
+        {
+          "heading": "Criterion 2",
+          "items": [
+            { "title": "Student Intake Information (up to Autumn 2020)", "file": "/Resources-files/naac/criterion-2/student-intake-information.pdf" }
+          ]
+        },
+        {
+          "heading": "Criterion 4",
+          "items": [
+            { "title": "Infrastructure and Facilities", "file": "/Resources-files/naac/criterion-4/infrastructure-facilities.pdf" }
+          ]
+        }
+      ]
+    }
+  ]
+}

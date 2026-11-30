@@ -1,0 +1,41 @@
+---
+// General information and downloads: NEP 2020, programme documents and the
+// NAAC accreditation documents. Data: src/data/general-information.json.
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import DocumentList from '../../components/DocumentList.astro';
+import data from '../../data/general-information.json';
+---
+
+<Layout title="General information" description="NEP 2020, programme and accreditation documents of the Department of Physics, Tezpur University.">
+	<PageHeader title="General information" crumbs={[{ label: 'Academics', href: '/academics' }]} />
+
+	{data.groups.map((group, i) => (
+		<section class={`section ${i % 2 === 1 ? 'section--soft' : ''}`} id={group.id}>
+			<div class="container">
+				<h2>{group.heading}</h2>
+				{group.items && <DocumentList items={group.items} />}
+				{group.subgroups?.map((subgroup) => (
+					<div class="subgroup">
+						<h3>{subgroup.heading}</h3>
+						<DocumentList items={subgroup.items} />
+					</div>
+				))}
+			</div>
+		</section>
+	))}
+</Layout>
+
+<style>
+	h2 {
+		margin-bottom: var(--space-md);
+	}
+
+	.subgroup + .subgroup {
+		margin-top: var(--space-lg);
+	}
+
+	.subgroup h3 {
+		margin: 0 0 0.6rem;
+	}
+</style>

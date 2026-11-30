@@ -1,0 +1,30 @@
+{
+  "_about": "Sections of /academics/students/ (Students Corner). Items with \"file\" are documents in public/; items with \"href\" are links. \"people\" lists names exactly as the department gave them.",
+  "sections": [
+    {
+      "id": "courses",
+      "heading": "Courses, syllabus and timetable",
+      "items": [
+        { "title": "Course catalogue", "href": "/academics/courses" },
+        { "title": "Timetable", "href": "/academics/timetable" },
+        { "title": "Course Structure under NEP 2020", "file": "/Resources-files/NEP2020_guidelines.pdf" },
+        { "title": "Semesterwise Credit Table under NEP 2020", "file": "/Resources-files/nep-2020-credit-table.pdf" },
+        { "title": "Detailed Syllabus: Integrated M.Sc. Programme", "file": "/Resources-files/Int-MSc-Detail-Syllabus.pdf" },
+        { "title": "Detailed Syllabus: M.Sc. Physics Programme", "file": "/Course-files/msc-physics-detailed-syllabus-2020.pdf" }
+      ]
+    },
+    {
+      "id": "admission",
+      "heading": "Admission",
+      "items": [
+        { "title": "Admission 2026 flyer", "file": "/Students-files/admission-2026-flyer.png" },
+        { "title": "Selection Criteria for M.Sc. in Physics Program", "file": "/Students-files/msc-physics-selection-criteria.pdf" }
+      ]
+    },
+    {
+      "id": "appeal-committee",
+      "heading": "Students Appeal Committee",
+      "people": ["Prof. D. Mahanta", "Dr. Rupjyoti Gogoi", "Dr. Ritupan Sarmah"]
+    }
+  ]
+}

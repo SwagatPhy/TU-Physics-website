@@ -19,6 +19,8 @@ interface Programme {
 	id: string;
 	name: string;
 	document?: { label: string; href: string }; // the source document, if it's on the site
+	// A note shown under the course list: text, then one link, then text.
+	note?: { before: string; link: { text: string; href: string }; after: string };
 }
 
 export const PROGRAMMES: Programme[] = [
@@ -31,6 +33,12 @@ export const PROGRAMMES: Programme[] = [
 		id: 'int-msc',
 		name: 'Integrated M.Sc. in Physics',
 		document: { label: 'Learning Outcomes Based Curriculum, Int. M.Sc. Physics', href: '/Resources-files/Int-MSc-Detail-Syllabus.pdf' },
+		note: {
+			before:
+				"The course list above follows the Learning Outcomes Based Curriculum syllabus for the Integrated M.Sc. Physics programme. The department's NEP 2020 course structure is published separately, in the ",
+			link: { text: 'NEP 2020 documents', href: '/academics/downloads/#nep-2020' },
+			after: ' on this site.',
+		},
 	},
 	{
 		id: 'phd',

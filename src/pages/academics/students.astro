@@ -1,0 +1,39 @@
+---
+// Students Corner: courses and syllabus, admission documents and the
+// Students Appeal Committee. Data: src/data/students-corner.json.
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import DocumentList from '../../components/DocumentList.astro';
+import data from '../../data/students-corner.json';
+---
+
+<Layout title="Students Corner" description="Courses, syllabus, timetable and admission documents for students of the Department of Physics, Tezpur University.">
+	<PageHeader title="Students Corner" crumbs={[{ label: 'Academics', href: '/academics' }]} />
+
+	{data.sections.map((section, i) => (
+		<section class={`section ${i % 2 === 1 ? 'section--soft' : ''}`} id={section.id}>
+			<div class="container">
+				<h2>{section.heading}</h2>
+				{section.items && <DocumentList items={section.items} />}
+				{section.people && (
+					<ul class="people-list">
+						{section.people.map((person) => <li>{person}</li>)}
+					</ul>
+				)}
+			</div>
+		</section>
+	))}
+</Layout>
+
+<style>
+	h2 {
+		margin-bottom: var(--space-md);
+	}
+
+	.people-list {
+		margin: 0;
+		padding-left: 1.2rem;
+		display: grid;
+		gap: 0.35rem;
+	}
+</style>

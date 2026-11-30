@@ -63,6 +63,12 @@ const programmes = PROGRAMMES.map((programme) => ({ ...programme, ...catalogueFo
 							</div>
 						</>
 					))}
+
+				{programme.note && (
+					<p class="programme-note">
+						{programme.note.before}<a href={withBase(programme.note.link.href)}>{programme.note.link.text}</a>{programme.note.after}
+					</p>
+				)}
 			</div>
 		</section>
 	))}
@@ -109,5 +115,11 @@ const programmes = PROGRAMMES.map((programme) => ({ ...programme, ...catalogueFo
 
 	.nowrap {
 		white-space: nowrap;
+	}
+
+	.programme-note {
+		max-width: 52rem;
+		margin-top: var(--space-md);
+		color: var(--color-text-muted);
 	}
 </style>

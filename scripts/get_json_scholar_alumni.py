@@ -71,6 +71,59 @@ def find_category_column(df):
 SCHOLAR_CATEGORIES = ["PhD Student", "Alumni"]
 
 
+# Spreadsheet header -> JSON key, per category.
+# Where the form wording changed, both the current and the older header are
+# listed; only one of them is present in any given export.
+COLUMN_NAMES = {
+    "PhD Student": {
+        "Name 2": "name",
+        "Email ID": "email",                          # current form
+        "Email ID2": "email",                         # older form
+        "Name of the Supervisor": "supervisor",       # current form
+        "Name of the Supervisor2": "supervisor",      # older form
+        "Research Area (Please use keywords only)": "researchArea",
+        "Name of your lab": "lab_name",
+        "Additionally, mention the name of your group if your lab has multiple research groups": "division",
+        "Google Scholar profile URL 2": "googleScholarID",  # current form
+        "Google Scholar 2": "googleScholarID",              # older form
+        "LinkedIn profile URL 2": "linkedin",               # current form
+        "LinkedIn 2": "linkedin",                           # older form
+        "Lab Website (if any)": "labWebsite",
+        "Photo (Please upload a recent front facing photo with a solid background) 2": "photoLink",
+    },
+    "Alumni": {
+        "Name": "name",
+        "Email Id": "email",                          # current form
+        "Email ID": "email",                          # older form
+        "Current Affiliation": "curr_affiliation",
+        "Current Designation": "curr_designation",
+        "Year of PhD completion": "year_completion",
+        "Name of the supervisor": "supervisor",
+        "Photo (Please upload a recent front facing photo with a solid background)": "photolink",
+        "Google Scholar profile URL": "googleScholarID",    # current form
+        "Google Scholar": "googleScholarID",                # older form
+        "LinkedIn profile URL": "linkedin",                 # current form
+        "LinkedIn": "linkedin",                             # older form
+        "Awards and Recognitions (if any)": "awards_recognition",
+        "Anything else you'd like to add": "feedback",
+    },
+}
+
+# JSON keys the rest of the script needs; stop with a clear message if the
+# spreadsheet has none of the headers for one of these.
+REQUIRED_KEYS = {
+    "PhD Student": ["name", "supervisor", "lab_name"],
+    "Alumni": ["name", "supervisor"],
+}
+
+
+def check_required_columns(people, catagory):
+    missing = [key for key in REQUIRED_KEYS[catagory] if key not in people.columns]
+    if missing:
+        lines = [f"  {key}: expected one of {[h for h, k in COLUMN_NAMES[catagory].items() if k == key]}" for key in missing]
+        raise SystemExit(f"{EXCEL_FILE.name}: {catagory} rows are missing required columns:\n" + "\n".join(lines))
+
+
 # --------------------------------------------------
 # Paths
 # --------------------------------------------------
@@ -135,37 +188,12 @@ for catagory in catagories:
 # --------------------------------------------------
 # Rename columns
 # --------------------------------------------------
-    if catagory == 'PhD Student':
-        people = people.rename(columns={
-            "Name 2": "name",
-            "Email ID2": "email",
-            "Name of the Supervisor2": "supervisor",
-            "Research Area (Please use keywords only)": "researchArea",
-            "Name of your lab": "lab_name",
-            "Additionally, mention the name of your group if your lab has multiple research groups": "division",
-            "Google Scholar 2": "googleScholarID",
-            "LinkedIn 2": "linkedin",
-            "Lab Website (if any)": "labWebsite",
-            "Photo (Please upload a recent front facing photo with a solid background) 2": "photoLink"
-        })
+    people = people.rename(columns=COLUMN_NAMES[catagory])
+    check_required_columns(people, catagory)
 
+    if catagory == 'PhD Student':
         # Clean laboratory names
         people["lab_name"] = people["lab_name"].apply(clean_lab_name)
-
-    elif catagory == 'Alumni':
-        people = people.rename(columns={
-            "Name": "name",
-            "Email ID": "email",
-            "Current Affiliation": "curr_affiliation",
-            "Current Designation": "curr_designation",
-            "Year of PhD completion": "year_completion",
-            "Name of the supervisor": "supervisor",
-            "Photo (Please upload a recent front facing photo with a solid background)":"photolink",
-            "Google Scholar": "googleScholarID",
-            "LinkedIn": "linkedin",
-            "Awards and Recognitions (if any)": "awards_recognition",
-            "Anything else you'd like to add":"feedback",
-        })
 
 
 # --------------------------------------------------

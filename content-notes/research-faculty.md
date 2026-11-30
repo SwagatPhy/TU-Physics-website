@@ -44,6 +44,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
 [
   {
     "name": "Jayanta Kumar Sarma",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "jks@tezu.ernet.in",
     "phone": "03712-275554",
@@ -56,6 +57,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Nidhi Bhattacharya",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "nidhi@tezu.ernet.in",
     "email_extra": ["nidhisbhatta@gmail.com", "nidhibhatta@gmail.com"],
@@ -120,6 +122,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Pralay Kumar Karmakar",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "pkk@tezu.ernet.in",
     "email_extra": ["pkk.766@live.com", "pkk.766@rediffmail.com"],
@@ -159,6 +162,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Pabitra Nath",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "pnath@tezu.ernet.in",
     "email_extra": ["pnath07@gmail.com"],
@@ -171,6 +175,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Rupjyoti Gogoi",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "rgogoi@tezu.ernet.in",
     "email_extra": ["rupjyotigogoi@gmail.com"],
@@ -195,6 +200,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Ritupan Sarmah",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "ritupan@tezu.ernet.in",
     "phone": "03712-275591",
@@ -206,6 +212,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Moon Moon Devi",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "devimm@tezu.ernet.in",
     "phone": "03712-275565",

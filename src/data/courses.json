@@ -3,39 +3,898 @@
     "autumn-2023": "Courses Offered for Autumn Semester-2023, Department of Physics (old department site, files/Courses/Autumn_2023/Course_Offered_Autumn_2023.pdf)",
     "msc-syllabus-2020": "Detailed Syllabus, M.Sc. Physics Programme, revised from Autumn 2020 (old department site, files/syllabus/2021/MSc-Phy-Detail-Syllabus.pdf)",
     "int-msc-syllabus": "Learning Outcomes Based Curriculum, Int. M.Sc. Physics Programme (public/Resources-files/Int-MSc-Detail-Syllabus.pdf)",
-    "timetable-2026": "Autumn 2026 timetable legend (photos in data/course/)"
+    "timetable-2026": "Autumn 2026 timetable legend (photos in data/course/)",
+    "phd-course-list": "Approved PhD Course List (as e-mail receipt from CoE office on 01/03/2021), Department of Physics (old department site, NAAC Corner, Criterian-1/syllabus/PhD/PhD-Course-List.pdf)"
   },
   "courses": {
-  "PH 400": { "title": "Physics and Computational Lab.", "ltp": "0-1-3", "credits": 4, "source": "autumn-2023" },
-  "PH 405": { "title": "Semiconductor Devices", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PH 411": { "title": "Statistical Physics", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 415": { "title": "Nuclear and Particle Physics", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PH 417": { "title": "Advanced Classical Mechanics", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PH 418": { "title": "Quantum Mechanics-I", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PH 419": { "title": "Advanced Mathematical Physics", "ltp": "2-0-1", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 498": { "title": "Physics Laboratory-I", "ltp": "0-0-4", "credits": 4, "source": "autumn-2023" },
-  "PH 500": { "title": "Project-I", "ltp": "0-0-6", "credits": 6, "source": "autumn-2023" },
-  "PH 519": { "title": "Quantum Field Theory", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 524": { "title": "Digital Signal Processing", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 539": { "title": "Advanced Condensed Matter Physics and Material Science", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 545": { "title": "Fundamental of Plasma Physics", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 551": { "title": "Electromagnetic Theory II", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 553": { "title": "Atomic and Molecular Spectroscopy", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PH 557": { "title": "Photonics", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 562": { "title": "Quantum Effects in Low Dimensional Systems", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PH 564": { "title": "Introductory Astrophysics", "ltp": "2-1-0", "credits": 3, "source": "msc-syllabus-2020" },
-  "PI 400": { "title": "Physics Laboratory-VII", "ltp": "0-0-4", "credits": 4, "source": "autumn-2023" },
-  "PI 402": { "title": "Nuclear and Particle Physics", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PI 500": { "title": "Project-II", "ltp": "0-0-10", "credits": 10, "source": "int-msc-syllabus" },
-  "PI 501": { "title": "Quantum Field Theory", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 507": { "title": "Digital Signal Processing", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 521": { "title": "Fundamental of Plasma Physics", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 553": { "title": "Atomic and Molecular Spectroscopy", "ltp": "2-1-0", "credits": 3, "source": "autumn-2023" },
-  "PI 557": { "title": "Photonics", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 562": { "title": "Quantum Effects in Low Dimensional Systems", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 564": { "title": "Introductory Astrophysics", "ltp": "2-1-0", "credits": 3, "source": "int-msc-syllabus" },
-  "PI 599": { "title": "Project-I", "ltp": "0-0-6", "credits": 6, "source": "autumn-2023" },
-  "EDED 201": { "title": "Learner and Learning", "ltp": "2-0-1", "source": "timetable-2026" },
-  "EDED 301": { "title": "Classroom Organization and Management", "source": "timetable-2026" }
+    "PH 400": {
+      "title": "Physics and Computational Lab.",
+      "ltp": "0-1-3",
+      "credits": 4,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 405": {
+      "title": "Semiconductor Devices",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 408": {
+      "title": "Electromagnetic Theory I",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 411": {
+      "title": "Statistical Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 412": {
+      "title": "Analog and Digital Electronics",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 415": {
+      "title": "Nuclear and Particle Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 416": {
+      "title": "Condensed Matter Physics and Material Science",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 417": {
+      "title": "Advanced Classical Mechanics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 418": {
+      "title": "Quantum Mechanics-I",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 419": {
+      "title": "Advanced Mathematical Physics",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 455": {
+      "title": "Seminar",
+      "ltp": "0-0-1",
+      "credits": 1,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 498": {
+      "title": "Physics Laboratory-I",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 499": {
+      "title": "Physics Lab-II",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 500": {
+      "title": "Project-I",
+      "ltp": "0-0-6",
+      "credits": 6,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 519": {
+      "title": "Quantum Field Theory",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 522": {
+      "title": "Communication System",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 523": {
+      "title": "Microwave Systems and Antenna Propagation",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 524": {
+      "title": "Digital Signal Processing",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 525": {
+      "title": "Microprocessors and Digital Signal Processing Based Systems",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 539": {
+      "title": "Advanced Condensed Matter Physics and Material Science",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 540": {
+      "title": "Particle Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 545": {
+      "title": "Fundamental of Plasma Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 547": {
+      "title": "Nonlinear Plasma Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 551": {
+      "title": "Electromagnetic Theory II",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 552": {
+      "title": "Quantum Mechanics-II",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 553": {
+      "title": "Atomic and Molecular Spectroscopy",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "msc",
+      "type": "Core"
+    },
+    "PH 554": {
+      "title": "Soft Condensed Matter Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 557": {
+      "title": "Photonics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 559": {
+      "title": "Nanophotonics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 562": {
+      "title": "Quantum Effects in Low Dimensional Systems",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 563": {
+      "title": "Physics of Nano devices",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 564": {
+      "title": "Introductory Astrophysics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "msc-syllabus-2020",
+      "programme": "msc",
+      "type": "Elective"
+    },
+    "PH 565": {
+      "title": "Elements of GTR and Cosmology",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PH 599": {
+      "title": "Project-II",
+      "ltp": "0-0-10",
+      "credits": 10,
+      "type": "Core",
+      "programme": "msc",
+      "source": "msc-syllabus-2020"
+    },
+    "PI 101": {
+      "title": "Physics-I (non-major)",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 102": {
+      "title": "Physics-II (non-major)",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 103": {
+      "title": "General Physics-I",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 104": {
+      "title": "General Physics-II",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 197": {
+      "title": "Physics Lab-I",
+      "ltp": "0-0-3",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 198": {
+      "title": "Physics Lab-II",
+      "ltp": "0-0-3",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 201": {
+      "title": "Physics III (non-major)",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 202": {
+      "title": "Introductory QM",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 203": {
+      "title": "Classical Mechanics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 204": {
+      "title": "Atomic and Nuclear Physics",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 205": {
+      "title": "Electromagnetism",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 214": {
+      "title": "Electronics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 217": {
+      "title": "Mathematical Physics-I",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 218": {
+      "title": "Modern Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 297": {
+      "title": "Physics Lab-III",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 298": {
+      "title": "Physics Lab-IV",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 300": {
+      "title": "Project cum Physics Lab-VI",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 302": {
+      "title": "Analog and Digital Electronics",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 303": {
+      "title": "Physical and Geometrical Optics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 307": {
+      "title": "Basic Material Science",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 308": {
+      "title": "Laser Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 309": {
+      "title": "Analog Electronics and communications",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 310": {
+      "title": "Statistical Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 311": {
+      "title": "Waves and Acoustics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 314": {
+      "title": "Measurement Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 315": {
+      "title": "Mathematical Physics II",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 317": {
+      "title": "Basic Computation Techniques",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 325": {
+      "title": "Thermodynamics and Statistical Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 399": {
+      "title": "Physics Lab-V",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 400": {
+      "title": "Physics Laboratory-VII",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "source": "autumn-2023",
+      "programme": "int-msc",
+      "type": "Core"
+    },
+    "PI 402": {
+      "title": "Nuclear and Particle Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "int-msc",
+      "type": "Core"
+    },
+    "PI 403": {
+      "title": "Electromagnetic Theory I",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 405": {
+      "title": "Semiconductor Devices",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 413": {
+      "title": "Advanced Classical Mechanics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 414": {
+      "title": "Quantum Mechanics-I",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 416": {
+      "title": "Condensed Matter Physics and Material Science",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 417": {
+      "title": "Advanced Mathematical Physics",
+      "ltp": "2-0-1",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 450": {
+      "title": "Seminar",
+      "ltp": "0-0-1",
+      "credits": 1,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 498": {
+      "title": "Physics Lab-VIII",
+      "ltp": "0-0-4",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 499": {
+      "title": "Physics and Computational Lab",
+      "ltp": "0-0-3",
+      "credits": 4,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 500": {
+      "title": "Project-II",
+      "ltp": "0-0-10",
+      "credits": 10,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Core"
+    },
+    "PI 501": {
+      "title": "Quantum Field Theory",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 507": {
+      "title": "Digital Signal Processing",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 508": {
+      "title": "Digital Communication System",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 510": {
+      "title": "Advanced Condensed Matter Physics and Material Science",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 516": {
+      "title": "Microprocessors and Digital Signal Processing Based Systems",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 517": {
+      "title": "Microwave Systems and Antenna Propagation",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 521": {
+      "title": "Fundamental of Plasma Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 525": {
+      "title": "Nonlinear Plasma Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 540": {
+      "title": "Particle Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 551": {
+      "title": "Electromagnetic Theory II",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 552": {
+      "title": "Quantum Mechanics-II",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Core",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 553": {
+      "title": "Atomic and Molecular Spectroscopy",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "autumn-2023",
+      "programme": "int-msc",
+      "type": "Core"
+    },
+    "PI 554": {
+      "title": "Soft Condensed Matter Physics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 557": {
+      "title": "Photonics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 559": {
+      "title": "Nanophotonics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 562": {
+      "title": "Quantum Effects in Low Dimensional Systems",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 563": {
+      "title": "Physics of Nano Devices",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 564": {
+      "title": "Introductory Astrophysics",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "source": "int-msc-syllabus",
+      "programme": "int-msc",
+      "type": "Elective"
+    },
+    "PI 565": {
+      "title": "Elements of GTR and Cosmology",
+      "ltp": "2-1-0",
+      "credits": 3,
+      "type": "Elective",
+      "programme": "int-msc",
+      "source": "int-msc-syllabus"
+    },
+    "PI 599": {
+      "title": "Project-I",
+      "ltp": "0-0-6",
+      "credits": 6,
+      "source": "autumn-2023",
+      "programme": "int-msc",
+      "type": "Core"
+    },
+    "PH 714": {
+      "title": "Research Methodology in Physics",
+      "ltp": "3-1-0",
+      "credits": 4,
+      "type": "Core",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 715": {
+      "title": "Measurements and Analytical Techniques",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 716": {
+      "title": "Surface Science",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 717": {
+      "title": "Low Dimensional Structures",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 718": {
+      "title": "Advanced Materials and Properties",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 719": {
+      "title": "Applied Geophysics",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 720": {
+      "title": "Structure of Hadrons",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 721": {
+      "title": "Physics of Complex Plasma",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 722": {
+      "title": "Microwave Systems and Measurements",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 723": {
+      "title": "Computer Basics and Simulation",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 724": {
+      "title": "Introduction to Neutrino Physics",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 725": {
+      "title": "Introduction to Interstellar Medium",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 726": {
+      "title": "Introduction to Applied Photonics",
+      "ltp": "2-2-0",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 727": {
+      "title": "Computational Electromagnetics",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "PH 728": {
+      "title": "Statistical Methods and Data Analysis Techniques",
+      "ltp": "2-1-1",
+      "credits": 4,
+      "type": "Elective",
+      "programme": "phd",
+      "source": "phd-course-list"
+    },
+    "EDED 201": {
+      "title": "Learner and Learning",
+      "ltp": "2-0-1",
+      "source": "timetable-2026"
+    },
+    "EDED 301": {
+      "title": "Classroom Organization and Management",
+      "source": "timetable-2026"
+    }
   }
 }

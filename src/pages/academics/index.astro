@@ -5,9 +5,15 @@ import PageHeader from '../../components/PageHeader.astro';
 import Icon from '../../components/Icon.astro';
 import { withBase } from '../../lib/url';
 import { term as timetableTerm } from '../../lib/timetable';
+import { PROGRAMMES, catalogueFor } from '../../lib/courses';
 
 const programs = (await getCollection('admissions')).sort((a, b) => a.data.order - b.data.order);
-const courses = (await getCollection('courses')).sort((a, b) => a.data.code.localeCompare(b.data.code));
+
+// One row per programme in the course catalogue, with its course count.
+const catalogue = PROGRAMMES.map((programme) => {
+	const { core, elective } = catalogueFor(programme.id);
+	return { ...programme, core: core.length, elective: elective.length };
+});
 ---
 
 <Layout title="Academics" description="Programs, course structure, and rules and regulations of the Department of Physics, Tezpur University.">
@@ -48,22 +54,19 @@ const courses = (await getCollection('courses')).sort((a, b) => a.data.code.loca
 				<div>
 					<p class="eyebrow">Course structure</p>
 					<h2>Courses</h2>
-					<p>Courses offered by the department, undergraduate and postgraduate.</p>
+					<p>Core and elective courses of each programme, with credits.</p>
 				</div>
-				<a class="link-arrow" href={withBase('/academics/courses')}>Full course catalog <Icon name="arrow-right" /></a>
+				<a class="link-arrow" href={withBase('/academics/courses')}>Full course catalogue <Icon name="arrow-right" /></a>
 			</div>
 			<ul class="course-list">
-				{courses.map((course) => (
+				{catalogue.map((programme) => (
 					<li>
-						<a class="course-row" href={withBase(`/academics/courses/${course.id}`)}>
-							<span class="course-row__code">{course.data.code}</span>
+						<a class="course-row" href={withBase(`/academics/courses/#${programme.id}`)}>
 							<span class="course-row__main">
-								<strong>{course.data.title}</strong>
-								<span class="text-muted">{course.data.faculty}</span>
+								<strong>{programme.name}</strong>
 							</span>
 							<span class="course-row__meta">
-								<span class="badge">{course.data.level === 'undergraduate' ? 'UG' : 'PG'}</span>
-								{course.data.credits} credits
+								{programme.core} core{programme.elective > 0 && ` · ${programme.elective} elective`}
 							</span>
 							<Icon name="arrow-right" />
 						</a>
@@ -113,7 +116,7 @@ const courses = (await getCollection('courses')).sort((a, b) => a.data.code.loca
 
 	.course-row {
 		display: grid;
-		grid-template-columns: 6.5rem 1fr auto auto;
+		grid-template-columns: 1fr auto auto;
 		gap: var(--space-md);
 		align-items: center;
 		padding: var(--space-md) var(--space-sm);
@@ -136,12 +139,6 @@ const courses = (await getCollection('courses')).sort((a, b) => a.data.code.loca
 		transform: translateX(3px);
 	}
 
-	.course-row__code {
-		font-family: var(--font-serif);
-		font-weight: 600;
-		color: var(--navy);
-	}
-
 	.course-row__main {
 		display: flex;
 		flex-direction: column;
@@ -150,10 +147,6 @@ const courses = (await getCollection('courses')).sort((a, b) => a.data.code.loca
 	.course-row__main strong {
 		color: var(--navy);
 		font-weight: 600;
-	}
-
-	.course-row__main .text-muted {
-		font-size: 0.9rem;
 	}
 
 	.course-row__meta {

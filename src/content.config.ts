@@ -2,17 +2,8 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-const courses = defineCollection({
-	loader: glob({ pattern: '**/*.md', base: './src/content/courses' }),
-	schema: z.object({
-		title: z.string(),
-		code: z.string(),
-		credits: z.number(),
-		level: z.enum(['undergraduate', 'postgraduate']),
-    description: z.string(),
-    faculty: z.string(),
-	}),
-});
+// Courses are not a content collection: the catalogue lives in
+// src/data/courses.json (see src/lib/courses.ts).
 
 const admissions = defineCollection({
 	loader: glob({ pattern: '**/*.md', base: './src/content/admissions' }),
@@ -137,6 +128,6 @@ const researchAssistants = defineCollection({
 });
 
 export const collections = {
-    courses, admissions, newsEvents, notices, research,
+    admissions, newsEvents, notices, research,
     teaching, nonTeaching, researchScholars, researchAssistants,
 };

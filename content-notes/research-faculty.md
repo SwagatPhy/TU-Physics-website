@@ -44,6 +44,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
 [
   {
     "name": "Jayanta Kumar Sarma",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "jks@tezu.ernet.in",
     "phone": "03712-275554",
@@ -56,6 +57,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Nidhi Bhattacharya",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "nidhi@tezu.ernet.in",
     "email_extra": ["nidhisbhatta@gmail.com", "nidhibhatta@gmail.com"],
@@ -120,6 +122,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Pralay Kumar Karmakar",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "pkk@tezu.ernet.in",
     "email_extra": ["pkk.766@live.com", "pkk.766@rediffmail.com"],
@@ -159,6 +162,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Pabitra Nath",
+    "title": "Prof.",
     "designation": "Professor",
     "email": "pnath@tezu.ernet.in",
     "email_extra": ["pnath07@gmail.com"],
@@ -171,6 +175,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Rupjyoti Gogoi",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "rgogoi@tezu.ernet.in",
     "email_extra": ["rupjyotigogoi@gmail.com"],
@@ -195,6 +200,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Ritupan Sarmah",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "ritupan@tezu.ernet.in",
     "phone": "03712-275591",
@@ -206,6 +212,7 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
   },
   {
     "name": "Moon Moon Devi",
+    "title": "Dr.",
     "designation": "Assistant Professor",
     "email": "devimm@tezu.ernet.in",
     "phone": "03712-275565",
@@ -435,3 +442,39 @@ Notes on the assignment:
 5. Whether to correct the site typos listed in section 5.
 6. Whether Suman Sharma and Sweety Biswas stay on the current non-teaching list. Kishore Boruah and Umesh Patir are now recorded as former staff (section 4b).
 7. Whether to publish the six name-only ex-faculty entries.
+
+---
+
+## 7. Category paragraphs
+
+For the `description` field of each `src/content/research/*.md`. Two to three sentences each, 40 to 60 words. Each describes the field in general terms. The faculty sentence lists the research interests of the faculty assigned in section 4c, using their site wording with light tidying. No claims about facilities, collaborations, funding, rankings or numbers.
+
+**Astronomy and Astrophysics**
+Astronomy and astrophysics study stars, galaxies and the wider universe. Researchers use light and other signals to learn how celestial objects form, evolve and interact. Such work combines observation, theory and computer modelling. Faculty research interests in this area include infrared astronomy, interstellar dust and astrophysics.
+
+**Neutrino and Astroparticle Physics**
+Neutrino and astroparticle physics studies some of the lightest known particles and the high-energy particles that arrive at Earth from space. Key questions include how neutrinos acquire mass and mix with one another. Faculty research interests in this area include neutrino physics, ultra-high-energy cosmic rays, extensive air showers, detector instrumentation and the origin of neutrino masses.
+
+**Nanoscience, Soft Matter and Interfacial Physics**
+This field studies matter at the nanometre scale and soft materials such as polymers, colloids and liquid crystals, where surfaces and interfaces strongly influence behaviour. Faculty research interests in this area include nanoscale and soft matter physics, nanoscience, surface and interface physics, and radiation-induced effects.
+
+**Cosmology**
+Cosmology is the study of the origin, structure and evolution of the universe as a whole. It draws on observations of distant galaxies and the cosmic microwave background, together with theories of the early universe. Faculty research interests in this area include dark matter, the matter-antimatter asymmetry of the universe and physics beyond the Standard Model.
+
+**Condensed Matter Physics and Material Science**
+Condensed matter physics explains how atoms and electrons in solids give rise to properties such as conduction, magnetism and superconductivity. Materials science applies this understanding to design and study materials for use in devices. Faculty research interests in this area include surfaces and interfaces, low-dimensional magnetism, topological quantum materials, microwave materials, nanomaterials and theoretical materials physics.
+
+**Non-linear Dynamics**
+Nonlinear dynamics studies systems in which small changes in conditions can lead to large and complex effects, such as oscillations, chaos and pattern formation. Mathematical models and time series analysis are used to find order in such behaviour. Faculty research interests in this area include nonlinear dynamics, time series analysis and the theory of plastic deformation in materials.
+
+**High Energy Physics**
+High energy physics investigates the most basic particles and forces by studying collisions at very high energies. Much of the field is organised around the Standard Model and the search for physics beyond it. Faculty research interests in this area include theoretical and particle physics, phenomenology, heavy flavour mesons, non-perturbative QCD and extra dimensions.
+
+**Plasma Physics**
+Plasma physics studies ionised gases in which electrons and ions behave collectively, as they do in stars, fusion experiments and laboratory discharges. Faculty research interests in this area include strongly coupled complex plasmas, laser-plasma interaction and theoretical plasma physics.
+
+**Statistical Physics**
+Statistical physics connects the behaviour of very large numbers of particles to properties such as temperature and pressure. Systems that are not in equilibrium, and systems with disorder, are important topics in the field. Faculty research interests in this area include nonequilibrium statistical mechanics, disordered systems and interacting quantum particles.
+
+**Laser Physics and Photonics**
+Laser physics studies how coherent light is generated and how it interacts with matter. Photonics uses light to guide, process and sense information, with applications in communications, sensing and imaging. Faculty research interests in this area include laser physics, photonics, optoelectronics, fibre optic sensors, photonic crystal modelling and biomedical imaging.

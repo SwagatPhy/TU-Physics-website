@@ -44,3 +44,37 @@ The 7 alumni come from a form (`DOP_responds.xlsx`). Please confirm each alumnus
 
 - `src/content/research/astrophysics.md` contains a contributor test line: "its very hard to study. Definitely I don't recommend." Script-manager TU left it "by decision". It should be removed or replaced with department-approved text before the page is published.
 - Debug `console.log` calls from the contributor code remain in the build (Script-manager TU's note). Not a content matter, listed here for completeness.
+
+---
+
+## Publications question on the faculty form: example format
+
+The publications question on the faculty form should show an example that matches what the parser reads. Suggested example wording for the form:
+
+> Authors, “Title,” Journal, Volume, Page (Year). DOI
+
+Put the paper title in curly or straight quotes, as in the example. Papers that do not follow this pattern are skipped by the import script. Titles are not invented, so a paper with an unclear title will not be added until the faculty member fixes the entry.
+
+Status (2026-11-30): the script is being changed to accept titles in curly or straight quotes (Script-manager TU, approved by Planning-manager TU). The form example is for the department to update.
+
+---
+
+## Autumn 2026 timetable: questions for the department
+
+Source: the user's six photos of the printed timetable (`data/course/`). Built into `/academics/timetable/` on branch `timetable-autumn-2026` (761fb70).
+
+- **"CF" and "SB"** appear as co-teachers in the timetable. Who are they (full names and designations)?
+- **Room codes:** what do RFLH, AELH, CRLH, WHLH, PDLH, SHLH and E.LAB stand for (full names)?
+- **Possible typos on the sheet**, to confirm:
+  - Monday, Int. MSc VII: "PI 402" or "PHIN 402"?
+  - "ED 301" or "EDED 301"?
+  - Wednesday, BSc-BEd I: "PHIN 101" or "PHED 101"?
+- **Course titles and syllabi:** the page shows course titles only where a source gives them (the Int. MSc syllabus PDF for 11 PI codes, and the timetable for EDED 201/301 and the labs and projects). All PH, PHIN and PHED titles, and PI 539, are missing. The department needs to supply the course list with titles and syllabi.
+
+## Course catalogue and NEP 2020 structure: questions for the department
+
+Added 2026-11-30, after the real course catalogue went live on `/academics/courses` (main `851527a`).
+
+- **(a) NEP course codes.** The NEP 2020 course structure (`Course_Structure_Under_NEP2020`, four-year UG programme) lists its courses with codes written as "XX" (for example "XX101: Physics-I", "XX203: Optics & Laser Physics"). Please confirm that the "XX" codes are the "PHIN" codes on the timetable. The course titles are printed in that document, but the codes are not. Please supply the NEP course codes and confirm the titles.
+- **(b) PI 539 or PH 539.** The timetable shows PI 539. The course catalogue shows PH 539. Which code is correct?
+- **Programme status.** The NEP documents describe a four-year UG programme. They do not say whether the Integrated M.Sc. Physics programme runs under NEP 2020. Please confirm, so the catalogue note can say so.

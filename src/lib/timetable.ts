@@ -7,14 +7,23 @@
 //
 // From the cell text this file also builds each programme's course list:
 // the course codes it contains and who teaches them (initials in brackets,
-// matched to faculty via src/data/faculty-initials.json). Course titles come
-// from src/data/course-titles.json, or from the timetable itself when it
-// names the course (e.g. "PH 500 Project work"); otherwise the title is blank.
+// matched to faculty via src/data/faculty-initials.json). Course titles and
+// credits come from src/data/courses.json (each entry names its source
+// document), or the title from the timetable itself when it names the course
+// (e.g. "Physics Lab"); otherwise they are left blank.
 
 import timetable from '../data/timetable-autumn-2026.json';
 import initialsToId from '../data/faculty-initials.json';
-import courseTitles from '../data/course-titles.json';
+import courseData from '../data/courses.json';
 import { faculty } from './people';
+
+interface CourseInfo {
+	title: string;
+	ltp?: string; // lecture-tutorial-practical hours, e.g. "2-1-0"
+	credits?: number;
+	source: string; // key into courseData.sources
+}
+const COURSES: Record<string, CourseInfo> = courseData.courses;
 
 export const term = timetable.term;
 export const source = timetable.source;
@@ -95,6 +104,8 @@ export interface Teacher {
 export interface Course {
 	code: string;
 	title?: string;
+	ltp?: string;
+	credits?: number;
 	teachers: Teacher[];
 }
 
@@ -142,7 +153,9 @@ export function coursesFor(programme: string): Course[] {
 		.sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))
 		.map(([code, { title, initials }]) => ({
 			code,
-			title: (courseTitles as Record<string, string>)[code] ?? title,
+			title: COURSES[code]?.title ?? title,
+			ltp: COURSES[code]?.ltp,
+			credits: COURSES[code]?.credits,
 			teachers: [...initials].map(teacherFor),
 		}));
 }

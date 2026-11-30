@@ -87,6 +87,8 @@ const sections = programmes.map((programme) => ({
 									<tr>
 										<th scope="col">Code</th>
 										<th scope="col">Course</th>
+										<th scope="col"><abbr title="Lecture-Tutorial-Practical hours per week">L-T-P</abbr></th>
+										<th scope="col">Credits</th>
 										<th scope="col">Taught by</th>
 									</tr>
 								</thead>
@@ -95,6 +97,8 @@ const sections = programmes.map((programme) => ({
 										<tr>
 											<th scope="row">{course.code}</th>
 											<td>{course.title}</td>
+											<td class="nowrap">{course.ltp}</td>
+											<td>{course.credits}</td>
 											<td>
 												{course.teachers.map((teacher, i) => (
 													<>
@@ -211,7 +215,11 @@ const sections = programmes.map((programme) => ({
 	}
 
 	.course-table {
-		max-width: 48rem;
+		max-width: 56rem;
+	}
+
+	.course-table .nowrap {
+		white-space: nowrap;
 	}
 
 	.course-table tbody th {

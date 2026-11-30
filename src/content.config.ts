@@ -25,7 +25,7 @@ const newsEvents = defineCollection({
 		type: z.enum(['news', 'event']),
 		title: z.string(),
 		date: z.date(),
-		summary: z.string(),
+		summary: z.string().optional(), // one line under the title; leave out if there is nothing to add
 		location: z.string().optional(),
 		// Optional PDFs (or other files) kept in public/News-files/. List as many as you like:
 		//   attachments:

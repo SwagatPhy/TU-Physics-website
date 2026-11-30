@@ -16,8 +16,12 @@ const programs = (await getCollection('admissions')).sort((a, b) => a.data.order
 const newsEvents = (await getCollection('newsEvents', ({ data }) => !data.draft)).sort(
 	(a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
-// The rolling notification list shows the latest few items, news and events together.
-const latestUpdates = newsEvents.slice(0, 6);
+// The rolling notification list shows the latest few items, news and events
+// together, from the last 12 months only (older items, e.g. those carried over
+// from the previous department site, stay on the News & Events page).
+const oneYearAgo = new Date();
+oneYearAgo.setFullYear(oneYearAgo.getFullYear() - 1);
+const latestUpdates = newsEvents.filter((item) => item.data.date >= oneYearAgo).slice(0, 6);
 
 const stats = [
 	{ value: teaching.length, label: 'Faculty members' },
@@ -135,7 +139,7 @@ const stats = [
 									{item.data.type === 'event' && item.data.location ? (
 										<p class="ticker__text"><Icon name="map-pin" /> {item.data.location}</p>
 									) : (
-										<p class="ticker__text">{item.data.summary}</p>
+										item.data.summary && <p class="ticker__text">{item.data.summary}</p>
 									)}
 								</div>
 							</li>

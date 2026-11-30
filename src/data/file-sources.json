@@ -71,5 +71,41 @@
   "Resources-files/naac/criterion-4/infrastructure-facilities.pdf": {
     "url": "https://www.tezu.ernet.in/dphy/home/naac-data/Criterian-4/Infrastructure_Facilities.pdf",
     "fetched": "2026-11-30"
+  },
+  "Notices-files/2020/2020-10-29-orientation-programme-schedule.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/OP_schedule.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2022/2022-03-01-national-science-day-symposium.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/activities/ScienceDay-Physics-poster.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2023/2023-01-19-physics-in-everyday-life-competition.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Celeb/SilverYear.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2023/2023-01-21-25th-year-celebration.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Celeb/Celebration25.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2023/2023-02-14-silver-jubilee-talk-umesh-garg.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Celeb/Talk_17Feb2023.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2023/2023-03-10-national-symposium.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Celeb/Symposium_Physics_poster.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2024/2024-01-22-cmdays-2023-brochure.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Conferences/CMDAYS2023_Brochure.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2024/2024-09-24-mid-semester-examination-schedule-autumn-2024.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/exam_schedule/MidTerm_2024.pdf",
+    "fetched": "2026-11-30"
+  },
+  "Notices-files/2024/2024-10-23-nema-x.pdf": {
+    "url": "https://www.tezu.ernet.in/dphy/home/files/Conferences/NEMA_compressed.pdf",
+    "fetched": "2026-11-30"
   }
 }

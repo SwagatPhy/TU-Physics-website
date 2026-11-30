@@ -1,0 +1,438 @@
+{
+  "term": "Autumn: August-December, 2026",
+  "source": "Department notice board, Time Table, Department of Physics, Tezpur University (photos in data/course/)",
+  "slots": ["9:15-10:15", "10:30-11:30", "11:30-12:30", "12:30-13:30", "14:30-15:30", "15:30-16:30", "16:30-17:30"],
+  "lunch": "13:30-14:30",
+  "programmes": [
+    "M.Sc. Phy. III",
+    "M.Sc. Phy. I",
+    "Int. M.Sc. Phy. IX",
+    "Int. M.Sc. Phy. VII",
+    "Int. M.Sc. Phy. V",
+    "Int. B.Sc.-B.Ed. V",
+    "Int. M.Sc. Phy. III",
+    "Int. B.Sc.-B.Ed. III",
+    "Int. M.Sc. Phy. I",
+    "Int. B.Sc.-B.Ed. I",
+    "Int. B.Sc.-B.Ed. VII"
+  ],
+  "days": {
+    "Monday": {
+      "M.Sc. Phy. III": [
+        ["9:15-10:15", "PH 519 (MKD/JKS) (RFLH)", "PH 524 (NSB) (E.LAB)"],
+        ["10:30-11:30", "PH 519 (MKD/JKS) (RFLH)", "PH 524 (NSB) (E.LAB)", "PH 539 (DM) (WHLH)"],
+        ["11:30-12:30", "PH 545 (ND) (AELH)", "PH 557 (PN) (WHLH)", "PH 562 (PD) (RFLH)"],
+        ["12:30-13:30", "PH 557 (PN) (WHLH)", "PH 562 (PD) (RFLH)"],
+        ["14:30-17:30", "PH 500 Project work"]
+      ],
+      "M.Sc. Phy. I": [
+        ["9:15-10:15", "PH 417 (RG) (CRLH)"],
+        ["10:30-11:30", "PH 418 (JL) (CRLH)"],
+        ["11:30-12:30", "PH 405 (RB) (CRLH)"],
+        ["12:30-13:30", "PH 551 (PKK) (CRLH)"],
+        ["14:30-17:30", "PH 498 PHYSICS LAB I (SKD/NSB)"]
+      ],
+      "Int. M.Sc. Phy. IX": [
+        ["9:15-10:15", "PI 501 (MKD/JKS) (RFLH)", "PI 507 (NSB) (E.LAB)"],
+        ["10:30-11:30", "PI 501 (MKD/JKS) (RFLH)", "PI 507 (NSB) (E.LAB)", "PI 539 (DM) (WHLH)"],
+        ["11:30-12:30", "PI 521 (ND) (AELH)", "PI 557 (PN) (WHLH)", "PI 562 (PD) (RFLH)"],
+        ["12:30-13:30", "PI 557 (PN) (WHLH)", "PI 562 (PD) (RFLH)"],
+        ["14:30-17:30", "PI 599 Project work"]
+      ],
+      "Int. M.Sc. Phy. VII": [
+        ["9:15-10:15", "PI 402 (RG) (CRLH)"],
+        ["10:30-11:30", "PHIN 413 (DT/PD) (WHLH)"],
+        ["11:30-12:30", "PHIN 408 (RB) (CRLH)"],
+        ["12:30-13:30", "PHIN 404 (PKK) (CRLH)"],
+        ["14:30-17:30", "PI 400 PHYSICS LAB VII (SKD/NSB)"]
+      ],
+      "Int. M.Sc. Phy. V": [
+        ["9:15-10:15", "PHIN 302 (PKK) (SHLH)"],
+        ["10:30-11:30", "PHIN 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "LIBRARY"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-17:30", "PHIN 305 Physics Lab (MKD/JKS)"]
+      ],
+      "Int. B.Sc.-B.Ed. V": [
+        ["9:15-10:15", "PHED 302 (PKK) (SHLH)"],
+        ["10:30-11:30", "PHED 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "LIBRARY"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-16:30", "PHED 305 Physics Lab (MKD/JKS)"],
+        ["16:30-17:30", "ED 301 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. III": [
+        ["9:15-10:15", "AEC III"],
+        ["10:30-11:30", "PHIN 209 (PN) (AELH)"],
+        ["11:30-12:30", "PHIN 201 (RG) (PDLH)"],
+        ["12:30-13:30", "PHIN 202 (RS) (AELH)"],
+        ["14:30-17:30", "PHIN 204 PHYSICS LAB (PD/GAA)"]
+      ],
+      "Int. B.Sc.-B.Ed. III": [
+        ["9:15-10:15", "AEC III"],
+        ["10:30-11:30", "PHED 209 (PN) (AELH)"],
+        ["11:30-12:30", "PHED 201 (RG) (PDLH)"],
+        ["12:30-13:30", "PHED 202 (RS) (AELH)"],
+        ["14:30-17:30", "PHED 204 PHYSICS LAB (PD/GAA)"]
+      ],
+      "Int. M.Sc. Phy. I": [
+        ["9:15-10:15", "AEC-I", "Room 21"],
+        ["10:30-11:30", "MATH-1", "Room 21"],
+        ["11:30-12:30", "PHIN 101 (DT)", "Room 21"],
+        ["12:30-13:30", "BI-1", "Room 21"],
+        ["14:30-16:30", "CH (P): Group A", "PHIN 101 (P): Group B (DT/SB)", "ED (P): Group C"],
+        ["16:30-17:30", "VAC-I"]
+      ],
+      "Int. B.Sc.-B.Ed. I": [
+        ["9:15-10:15", "AEC-I", "Room 21"],
+        ["10:30-11:30", "MATH-1", "Room 21"],
+        ["11:30-12:30", "PHED 101 (DT)", "Room 21"],
+        ["12:30-13:30", "ED-1"],
+        ["14:30-17:30", "Same as above"]
+      ]
+    },
+    "Tuesday": {
+      "M.Sc. Phy. III": [
+        ["9:15-10:15", "CBCT"],
+        ["10:30-11:30", "PH 545 (ND) (AELH)", "PH 539 (DM) (WHLH)"],
+        ["11:30-12:30", "PH 553 (ND/JL) (AELH)"],
+        ["12:30-13:30", "PH 564 (MMD) (AELH)", "PH 557 (PN) (WHLH)"],
+        ["14:30-17:30", "PH 500 Project work"]
+      ],
+      "M.Sc. Phy. I": [
+        ["9:15-10:15", "PH 417 (RG) (CRLH)"],
+        ["10:30-11:30", "PH 418 (JL) (CRLH)"],
+        ["11:30-12:30", "PH 405 (RB) (CRLH)"],
+        ["12:30-13:30", "PH 411 (RS) (CRLH)"],
+        ["14:30-17:30", "PH 498 PHYSICS LAB I (SKD/NSB)"]
+      ],
+      "Int. M.Sc. Phy. IX": [
+        ["9:15-10:15", "CBCT"],
+        ["10:30-11:30", "PI 521 (ND) (AELH)", "PI 539 (DM) (WHLH)"],
+        ["11:30-12:30", "PI 553 (JL/ND) (AELH)"],
+        ["12:30-13:30", "PI 557 (PN) (WHLH)", "PI 564 (MMD) (AELH)"],
+        ["14:30-17:30", "PI 599 Project work"]
+      ],
+      "Int. M.Sc. Phy. VII": [
+        ["9:15-10:15", "PHIN 402 (RG) (CRLH)"],
+        ["10:30-11:30", "PHIN 413 (DT/PD) (WHLH)"],
+        ["11:30-12:30", "PHIN 408 (RB) (CRLH)"],
+        ["12:30-13:30", "PHIN 403 (RS) (CRLH)"],
+        ["14:30-17:30", "PI 400 Physics Lab VII (NSB/SKD)"]
+      ],
+      "Int. M.Sc. Phy. V": [
+        ["9:15-10:15", "PHIN 304 (NSB/CF) (SHLH)"],
+        ["10:30-11:30", "PHIN 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHIN 302 (PKK) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-17:30", "PHIN 305 Physics Lab (MKD/JKS)"]
+      ],
+      "Int. B.Sc.-B.Ed. V": [
+        ["9:15-10:15", "PHED 304 (NSB/CF) (SHLH)"],
+        ["10:30-11:30", "PHED 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHED 302 (PKK) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-16:30", "PHED 305 Physics Lab (MKD/JKS)"]
+      ],
+      "Int. M.Sc. Phy. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "PHIN 209 (PN) (RFLH)"],
+        ["11:30-12:30", "PHIN 201 (RG) (RFLH)"],
+        ["12:30-13:30", "PHIN 203 (GAA) (RFLH)"],
+        ["14:30-17:30", "PHIN 204 Physics Lab (PD/GAA)"]
+      ],
+      "Int. B.Sc.-B.Ed. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "PHED 209 (PN) (RFLH)"],
+        ["11:30-12:30", "PHED 201 (RG) (RFLH)"],
+        ["12:30-13:30", "PHED 203 (GAA) (RFLH)"],
+        ["14:30-17:30", "PHED 204 Physics Lab (PD/GAA)"]
+      ],
+      "Int. M.Sc. Phy. I": [
+        ["9:15-10:15", "PHMD 101 (AELH)"],
+        ["10:30-11:30", "CH-1", "Room 21"],
+        ["11:30-12:30", "PHIN 101 (DT)", "Room 21"],
+        ["12:30-13:30", "BI-1", "Room 21"],
+        ["14:30-16:30", "CH (P): Group B", "PHIN 101 (P): Group C (DT/SB)", "BI (P): Group A"],
+        ["16:30-17:30", "R 3"]
+      ],
+      "Int. B.Sc.-B.Ed. I": [
+        ["9:15-10:15", "EDMD 101 (AELH)"],
+        ["10:30-11:30", "CH-1", "Room 21"],
+        ["11:30-12:30", "PHED 101 (DT)", "Room 21"],
+        ["12:30-13:30", "ED-I"],
+        ["14:30-17:30", "Same as above"]
+      ]
+    },
+    "Wednesday": {
+      "M.Sc. Phy. III": [
+        ["9:15-10:15", "CBCT (CRLH)"],
+        ["10:30-11:30", "PH 415 (JKS) (AELH)"],
+        ["11:30-12:30", "PH 564 (MMD) (AELH)"],
+        ["12:30-13:30", "PH 564 (MMD) (AELH)"],
+        ["14:30-17:30", "PH 500 Project work"]
+      ],
+      "M.Sc. Phy. I": [
+        ["9:15-10:15", "PH 417 (RG) (CRLH)"],
+        ["10:30-11:30", "PH 418 (JL) (CRLH)"],
+        ["11:30-12:30", "PH 405 (RB) (CRLH)"],
+        ["12:30-13:30", "PH 551 (PKK) (CRLH)"],
+        ["14:30-17:30", "PH 400 (GAA) (LAB)"]
+      ],
+      "Int. M.Sc. Phy. IX": [
+        ["9:15-10:15", "CBCT"],
+        ["10:30-11:30", "PI 402 (JKS) (AELH)"],
+        ["11:30-12:30", "PI 564 (MMD) (AELH)"],
+        ["12:30-13:30", "PI 564 (MMD) (AELH)"],
+        ["14:30-17:30", "PI 500 Project work"]
+      ],
+      "Int. M.Sc. Phy. VII": [
+        ["9:15-10:15", "PHIN 402 (RG) (CRLH)"],
+        ["10:30-11:30", "PHIN 413 (DT/PD) (WHLH)"],
+        ["11:30-12:30", "PHIN 408 (RB) (CRLH)"],
+        ["12:30-13:30", "PHIN 504 (PKK) (CRLH)"],
+        ["14:30-17:30", "PH 400 (GAA) (LAB)"]
+      ],
+      "Int. M.Sc. Phy. V": [
+        ["9:15-10:15", "PHIN 302 (PKK) (SHLH)"],
+        ["10:30-11:30", "PHIN 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHIN 304 (NSB/CF) (SHLH)"],
+        ["12:30-13:30", "PHIN 304 (NSB/CF) (SHLH)"],
+        ["14:30-17:30", "PHIN 305 Physics Lab (MKD/JKS)"]
+      ],
+      "Int. B.Sc.-B.Ed. V": [
+        ["9:15-10:15", "PHED 304 (NSB/CF) (SHLH)"],
+        ["10:30-11:30", "PHED 312 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHED 304 (NSB/CF) (SHLH)"],
+        ["12:30-13:30", "PHED 304 (NSB/CF) (SHLH)"],
+        ["14:30-16:30", "PHED 305 Physics Lab (MKD/JKS)"],
+        ["16:30-17:30", "EDED 301 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "PHIN 209 (PN) (RFLH)"],
+        ["11:30-12:30", "PHIN 202 (RS) (RFLH)"],
+        ["12:30-13:30", "PHIN 202 (RS) (RFLH)"],
+        ["14:30-17:30", "PHIN 204 Physics lab (PD/GAA)"]
+      ],
+      "Int. B.Sc.-B.Ed. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "PHED 209 (PN) (RFLH)"],
+        ["11:30-12:30", "PHED 202 (RS) (RFLH)"],
+        ["12:30-13:30", "PHED 202 (RS) (RFLH)"],
+        ["14:30-16:30", "PHED 204 Physics lab (PD/GAA)"],
+        ["16:30-17:30", "EDED 201 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. I": [
+        ["9:15-10:15", "MDC-I (AELH) (RB)"],
+        ["10:30-11:30", "MATH-1", "Room 21"],
+        ["11:30-12:30", "PHIN 101 (DT)", "Room 21"],
+        ["12:30-13:30", "CH-I", "Room 21"],
+        ["14:30-16:30", "CH (P): Group C", "PHIN 101 (P): Group A (DT/SB)", "BI (P): Group B"],
+        ["16:30-17:30", "VAC-I"]
+      ],
+      "Int. B.Sc.-B.Ed. I": [
+        ["9:15-10:15", "MDC-I (AELH) (RB)"],
+        ["10:30-11:30", "MATH-1", "Room 21"],
+        ["11:30-12:30", "PHIN 101 (DT)", "Room 21"],
+        ["12:30-13:30", "CH-I", "Room 21"],
+        ["14:30-17:30", "Same as above"]
+      ]
+    },
+    "Thursday": {
+      "M.Sc. Phy. III": [
+        ["9:15-10:15", "PH 545 (ND) (AELH)", "PH 524 (NSB) (E.LAB)"],
+        ["10:30-11:30", "PH 524 (NSB) (E.LAB)", "PH 539 (DM) (PDLH)"],
+        ["11:30-12:30", "PH 553 (JL/ND) (AELH)"],
+        ["12:30-13:30", "PH 553 (JL/ND) (CRLH)"],
+        ["14:30-17:30", "PH 500 Project work"]
+      ],
+      "M.Sc. Phy. I": [
+        ["9:15-10:15", "PH 551 (PKK) (CRLH)"],
+        ["10:30-11:30", "PH 419 (MKD) (CRLH)"],
+        ["11:30-12:30", "PH 419 (MKD) (CRLH)"],
+        ["12:30-13:30", "PH 400 (GAA) (AELH)"],
+        ["14:30-17:30", "PH 498 PHYSICS LAB I (NSB/SKD)"]
+      ],
+      "Int. M.Sc. Phy. IX": [
+        ["9:15-10:15", "PI 521 (ND) (AELH)", "PI 507 (NSB/RB) (E.LAB)"],
+        ["10:30-11:30", "PI 539 (DM) (PDLH)", "PI 507 (NSB) (E.LAB)"],
+        ["11:30-12:30", "PI 553 (JL) (AELH)"],
+        ["12:30-13:30", "PI 553 (JL/ND) (CRLH)"],
+        ["14:30-17:30", "PI 500 Project work"]
+      ],
+      "Int. M.Sc. Phy. VII": [
+        ["9:15-10:15", "PHIN 404 (PKK) (CRLH)"],
+        ["10:30-11:30", "PHIN 403 (MKD) (CRLH)"],
+        ["11:30-12:30", "PHIN 403 (MKD) (CRLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-17:30", "PI 400 PHYSICS LAB (NSB/SKD)"]
+      ],
+      "Int. M.Sc. Phy. V": [
+        ["9:15-10:15", "PHIN 303 (SKD) (SHLH)"],
+        ["10:30-11:30", "PHIN 301 (MMD) (SHLH)"],
+        ["11:30-12:30", "PHIN 301 (MMD) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-17:30", "Interaction with Mentors"]
+      ],
+      "Int. B.Sc.-B.Ed. V": [
+        ["9:15-10:15", "PHED 303 (SKD) (SHLH)"],
+        ["10:30-11:30", "PHED 301 (MMD) (SHLH)"],
+        ["11:30-12:30", "PHED 301 (MMD) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-16:30", "Interaction with Mentors"],
+        ["16:30-17:30", "EDED 301 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. III": [
+        ["9:15-10:15", "AEC III"],
+        ["10:30-11:30", "VAC III"],
+        ["11:30-12:30", "PHIN 203 (GAA) (WHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-17:30", "LIBRARY"]
+      ],
+      "Int. B.Sc.-B.Ed. III": [
+        ["9:15-10:15", "AEC III"],
+        ["10:30-11:30", "VAC III"],
+        ["11:30-12:30", "PHED 203 (GAA) (WHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-16:30", "LIBRARY"],
+        ["16:30-17:30", "EDED 201 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. I": [
+        ["9:15-10:15", "AEC-I", "Room 21"],
+        ["10:30-11:30", "MATH-I(T)", "Room 21"],
+        ["11:30-12:30", "BI-I", "Room 21"],
+        ["12:30-13:30", "R 1"],
+        ["14:30-15:30", "SEC-I"],
+        ["15:30-16:30", "SEC (P)-I"],
+        ["16:30-17:30", "SEC (P)-I"]
+      ],
+      "Int. B.Sc.-B.Ed. I": [
+        ["9:15-10:15", "AEC-I", "Room 21"],
+        ["10:30-11:30", "MATH-I(T)", "Room 21"],
+        ["11:30-12:30", "ED-I"],
+        ["12:30-13:30", "R 1"],
+        ["14:30-17:30", "Same as above"]
+      ]
+    },
+    "Friday": {
+      "M.Sc. Phy. III": [
+        ["9:15-10:15", "CBCT"],
+        ["10:30-11:30", "PH 562 (PD) (RFLH)"],
+        ["11:30-12:30", "PH 415 (JKS) (AELH)"],
+        ["12:30-13:30", "PH 415 (JKS/JL) (AELH)"],
+        ["14:30-15:30", "Coaching Class For NET/GATE/JEST"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "M.Sc. Phy. I": [
+        ["9:15-10:15", "PH 419 (MKD) (CRLH)"],
+        ["10:30-11:30", "PH 411 (RS) (CRLH)"],
+        ["11:30-12:30", "PH 411 (RS) (CRLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-15:30", "PH 400 (GAA) (CRLH)"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. IX": [
+        ["9:15-10:15", "PI 402 (JKS/JL) (AELH)"],
+        ["10:30-11:30", "PI 562 (PD) (RFLH)"],
+        ["11:30-12:30", "PI 402 (JKS) (AELH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-15:30", "Coaching Class For NET/GATE/JEST"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. VII": [
+        ["9:15-10:15", "LIBRARY"],
+        ["10:30-11:30", "PHIN 401 (RS) (CRLH)"],
+        ["11:30-12:30", "PHIN 401 (RS) (CRLH)"],
+        ["12:30-13:30", "PHIN 403 (MKD) (CRLH)"],
+        ["14:30-15:30", "REMEDIAL CLASS"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. V": [
+        ["9:15-10:15", "PHIN 303 (SKD) (SHLH)"],
+        ["10:30-11:30", "PHIN 303 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHIN 301 (MMD) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-15:30", "REMEDIAL CLASS"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "Int. B.Sc.-B.Ed. V": [
+        ["9:15-10:15", "PHED 303 (SKD) (SHLH)"],
+        ["10:30-11:30", "PHED 303 (SKD) (SHLH)"],
+        ["11:30-12:30", "PHED 301 (MMD) (SHLH)"],
+        ["12:30-13:30", "LIBRARY"],
+        ["14:30-15:30", "REMEDIAL CLASS"],
+        ["15:30-17:30", "EDED 301 (P) (15.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "VAC III"],
+        ["11:30-12:30", "PHIN 201 (RG) (WHLH)"],
+        ["12:30-13:30", "PHIN 203 (GAA) (WHLH)"],
+        ["14:30-15:30", "LIBRARY"],
+        ["15:30-17:30", "PHYSICS ACTIVITY (15.30-17.30)"]
+      ],
+      "Int. B.Sc.-B.Ed. III": [
+        ["9:15-10:15", "MDC III"],
+        ["10:30-11:30", "VAC III"],
+        ["11:30-12:30", "PHED 201 (RG) (WHLH)"],
+        ["12:30-13:30", "PHED 203 (GAA) (WHLH)"],
+        ["15:30-16:30", "EDED 201 (15.30-16.30)"],
+        ["16:30-17:30", "EDED 201 (16.30-17.30)"]
+      ],
+      "Int. M.Sc. Phy. I": [
+        ["9:15-10:15", "PHMD 101 (AELH)"],
+        ["10:30-11:30", "MATH-I", "Room 21"],
+        ["11:30-12:30", "CH-I", "Room 21"],
+        ["12:30-13:30", "R-2"],
+        ["14:30-15:30", "SEC-I"],
+        ["15:30-16:30", "SEC (P)-I"],
+        ["16:30-17:30", "SEC (P)-I"]
+      ],
+      "Int. B.Sc.-B.Ed. I": [
+        ["9:15-10:15", "EDMD 101 (AELH)"],
+        ["10:30-11:30", "MATH-I", "Room 21"],
+        ["11:30-12:30", "CH-I", "Room 21"],
+        ["12:30-13:30", "R-2"],
+        ["14:30-17:30", "Same as above"]
+      ],
+      "Int. B.Sc.-B.Ed. VII": [
+        ["9:15-13:30", "ED 404 (9.10-13.30)"]
+      ]
+    }
+  },
+  "legend": [
+    {
+      "heading": "School of Sciences",
+      "items": ["MATH: Mathematics (3-1-0)", "PH: Physics (3-0-1)", "CH: Chemistry (3-0-1)", "BI: Biology (3-0-1)"]
+    },
+    {
+      "heading": "School of HSS",
+      "items": ["ED: Education (3-0-1)", "R: Reserved for exigencies"]
+    },
+    {
+      "heading": "University Common Basket",
+      "items": [
+        "MDC: Multidisciplinary course (3-0-0)",
+        "AEC: MIL/English (2-0-0) (Students to take one & continue the same in the next semester, both are mandatory)",
+        "VAC: Value added course (2-0-0)",
+        "SEC: Skill Enhancement Course (2-0-1) or (1-0-2)",
+        "Minor: Minor Courses",
+        "Note: 4 credits each in (i) English Communication (ii) one MIL (both under AEC) and an (iii) Environmental Education course (VAC) is mandatory for 3-yr UG degree & above"
+      ]
+    },
+    {
+      "heading": "Practical groups",
+      "items": [
+        "Group A: Physics & Mathematics (50)",
+        "Group B: Chemistry & MBBT (50)",
+        "Group C: B.Sc. B.Ed. (39)",
+        "Note: Bracketed figure indicates the total intake. Groups may be modified based on number of students enrolled."
+      ]
+    },
+    {
+      "heading": "Other",
+      "items": ["DS: Department specific courses", "EDED 201: Learner and Learning (2-0-1)", "EDED 301: Classroom Organization and Management"]
+    }
+  ]
+}

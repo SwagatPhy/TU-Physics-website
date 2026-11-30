@@ -1,0 +1,239 @@
+---
+// Semester timetable: one section per programme, each with its week (as on
+// the printed timetable) and the courses it contains with their teachers.
+// Data: src/data/timetable-autumn-2026.json (see src/lib/timetable.ts).
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { withBase } from '../../lib/url';
+import { term, slots, legend, programmes, weekFor, coursesFor, LUNCH_AFTER } from '../../lib/timetable';
+
+// "M.Sc. Phy. III" -> "msc-phy-iii", used for the jump links.
+const anchor = (programme: string) => programme.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const sections = programmes.map((programme) => ({
+	programme,
+	id: anchor(programme),
+	week: weekFor(programme),
+	courses: coursesFor(programme),
+}));
+---
+
+<Layout title="Timetable" description={`Class timetable of the Department of Physics, Tezpur University. ${term}.`}>
+	<PageHeader
+		title="Timetable"
+		lead={term}
+		crumbs={[{ label: 'Academics', href: '/academics' }]}
+	/>
+
+	<section class="section">
+		<div class="container">
+			<nav aria-label="Programmes" class="programme-nav">
+				<ul>
+					{sections.map(({ programme, id }) => (
+						<li><a href={`#${id}`}>{programme}</a></li>
+					))}
+				</ul>
+			</nav>
+
+			{sections.map(({ programme, id, week, courses }) => (
+				<section class="programme" id={id}>
+					<h2>{programme}</h2>
+
+					<div class="table-scroll">
+						<table class="timetable">
+							<caption class="visually-hidden">{programme}: weekly timetable, {term}</caption>
+							<thead>
+								<tr>
+									<th scope="col">Day</th>
+									{slots.map((slot, i) => (
+										<>
+											<th scope="col">{slot}</th>
+											{i === LUNCH_AFTER && <th scope="col" class="lunch">Lunch</th>}
+										</>
+									))}
+								</tr>
+							</thead>
+							<tbody>
+								{week.map(({ day, cells }) => {
+									let column = 0;
+									return (
+										<tr>
+											<th scope="row">{day}</th>
+											{cells.map((cell) => {
+												const startsAt = column;
+												column += cell ? cell.colspan : 1;
+												const lunchAfterThis = startsAt <= LUNCH_AFTER && column > LUNCH_AFTER;
+												return (
+													<>
+														<td colspan={cell && cell.colspan > 1 ? cell.colspan : undefined}>
+															{cell?.lines.map((line) => <span class="line">{line}</span>)}
+														</td>
+														{lunchAfterThis && <td class="lunch" aria-hidden="true"></td>}
+													</>
+												);
+											})}
+										</tr>
+									);
+								})}
+							</tbody>
+						</table>
+					</div>
+
+					{courses.length > 0 && (
+						<>
+							<h3>Courses and teachers</h3>
+							<table class="course-table">
+								<thead>
+									<tr>
+										<th scope="col">Code</th>
+										<th scope="col">Course</th>
+										<th scope="col">Taught by</th>
+									</tr>
+								</thead>
+								<tbody>
+									{courses.map((course) => (
+										<tr>
+											<th scope="row">{course.code}</th>
+											<td>{course.title}</td>
+											<td>
+												{course.teachers.map((teacher, i) => (
+													<>
+														{i > 0 && ', '}
+														{teacher.id
+															? <a href={withBase(`/people/${teacher.id}`)}>{teacher.name}</a>
+															: <span>{teacher.initials}</span>}
+													</>
+												))}
+											</td>
+										</tr>
+									))}
+								</tbody>
+							</table>
+						</>
+					)}
+				</section>
+			))}
+		</div>
+	</section>
+
+	<section class="section section--soft">
+		<div class="container">
+			<h2>Abbreviations</h2>
+			<div class="legend">
+				{legend.map((group) => (
+					<div>
+						<h3>{group.heading}</h3>
+						<ul>
+							{group.items.map((item) => <li>{item}</li>)}
+						</ul>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.programme-nav ul {
+		list-style: none;
+		margin: 0 0 var(--space-lg);
+		padding: 0;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.25rem;
+	}
+
+	.programme + .programme {
+		margin-top: var(--space-lg);
+		padding-top: var(--space-lg);
+		border-top: 1px solid var(--color-border-strong);
+	}
+
+	.programme h3 {
+		margin-top: var(--space-md);
+	}
+
+	/* Wide tables scroll sideways on small screens instead of squashing. */
+	.table-scroll {
+		overflow-x: auto;
+	}
+
+	.timetable,
+	.course-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.9rem;
+	}
+
+	.timetable {
+		min-width: 56rem;
+	}
+
+	.timetable th,
+	.timetable td,
+	.course-table th,
+	.course-table td {
+		border: 1px solid var(--color-border-strong);
+		padding: 0.45rem 0.55rem;
+		text-align: left;
+		vertical-align: top;
+	}
+
+	.timetable thead th,
+	.course-table thead th {
+		background: var(--color-bg-soft);
+		color: var(--navy);
+		font-weight: 600;
+		white-space: nowrap;
+	}
+
+	.timetable tbody th {
+		background: var(--color-bg-soft);
+		color: var(--navy);
+		white-space: nowrap;
+	}
+
+	.timetable .line {
+		display: block;
+	}
+
+	.timetable .line + .line {
+		margin-top: 0.15rem;
+	}
+
+	.timetable .lunch {
+		width: 1.75rem;
+		background: var(--color-bg-soft);
+		writing-mode: vertical-rl;
+		text-align: center;
+		font-size: 0.75rem;
+		color: var(--color-text-muted);
+	}
+
+	.course-table {
+		max-width: 48rem;
+	}
+
+	.course-table tbody th {
+		white-space: nowrap;
+		font-weight: 600;
+		color: var(--navy);
+	}
+
+	.legend {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: var(--space-md) var(--space-lg);
+	}
+
+	.legend h3 {
+		margin: 0 0 0.4rem;
+		font-size: 1rem;
+	}
+
+	.legend ul {
+		margin: 0;
+		padding-left: 1.1rem;
+		font-size: 0.93rem;
+	}
+</style>

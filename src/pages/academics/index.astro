@@ -4,6 +4,7 @@ import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Icon from '../../components/Icon.astro';
 import { withBase } from '../../lib/url';
+import { term as timetableTerm } from '../../lib/timetable';
 
 const programs = (await getCollection('admissions')).sort((a, b) => a.data.order - b.data.order);
 const courses = (await getCollection('courses')).sort((a, b) => a.data.code.localeCompare(b.data.code));
@@ -74,6 +75,14 @@ const courses = (await getCollection('courses')).sort((a, b) => a.data.code.loca
 
 	<section class="section">
 		<div class="container grid grid--2">
+			<a class="card" href={withBase('/academics/timetable')}>
+				<div class="card__body">
+					<span class="card__eyebrow">This semester</span>
+					<h3 class="card__title">Timetable</h3>
+					<p class="card__text">{timetableTerm}</p>
+					<span class="card__footer link-arrow">View the timetable <Icon name="arrow-right" /></span>
+				</div>
+			</a>
 			<a class="card" href={withBase('/academics/rules')}>
 				<div class="card__body">
 					<span class="card__eyebrow">Policies</span>

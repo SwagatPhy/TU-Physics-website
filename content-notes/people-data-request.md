@@ -44,3 +44,15 @@ The 7 alumni come from a form (`DOP_responds.xlsx`). Please confirm each alumnus
 
 - `src/content/research/astrophysics.md` contains a contributor test line: "its very hard to study. Definitely I don't recommend." Script-manager TU left it "by decision". It should be removed or replaced with department-approved text before the page is published.
 - Debug `console.log` calls from the contributor code remain in the build (Script-manager TU's note). Not a content matter, listed here for completeness.
+
+---
+
+## Publications question on the faculty form: example format
+
+The publications question on the faculty form should show an example that matches what the parser reads. Suggested example wording for the form:
+
+> Authors, “Title,” Journal, Volume, Page (Year). DOI
+
+Put the paper title in curly or straight quotes, as in the example. Papers that do not follow this pattern are skipped by the import script. Titles are not invented, so a paper with an unclear title will not be added until the faculty member fixes the entry.
+
+Status (2026-11-30): the script is being changed to accept titles in curly or straight quotes (Script-manager TU, approved by Planning-manager TU). The form example is for the department to update.

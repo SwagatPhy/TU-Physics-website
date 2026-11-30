@@ -19,7 +19,7 @@ Each description is taken from the site's research-areas page, which lists these
 |---|---|---|---|
 | 1 | Astronomy and Astrophysics | One of the department's broad research areas. | "Astronomy and Astrophysics" |
 | 2 | Neutrino and Astroparticle Physics | No description yet. The site has no matching area. | none |
-| 3 | Soft Matter and Interfacial Physics | One of the department's broad research areas. | "Soft Matter Physics" (the site does not list "Interfacial") |
+| 3 | Nanoscience, Soft Matter and Interfacial Physics | One of the department's broad research areas. | "Soft Matter Physics" (the site does not list "Nanoscience" or "Interfacial") |
 | 4 | Cosmology | No description yet. The site has no matching area. | none |
 | 5 | Condensed Matter Physics and Material Science | One of the department's broad research areas. | "Condensed Matter Physics" and "Materials Science" |
 | 6 | Nonlinear Dynamics | One of the department's broad research areas. | "Nonlinear Dynamics" |
@@ -138,11 +138,11 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
     "email_extra": ["mkd.dlj@gmail.com"],
     "phone": "03712-275563",
     "intercom": "5563",
-    "research_interests": ["High Energy Physics(Theory & Phenomenology),", "Physics beyond Standard Model", "Origin of Neutrino masses and mixing", "Matter-animatter asymmetry of the universe", "Dark Matter"],
+    "research_interests": ["High Energy Physics (Theory & Phenomenology)", "Physics beyond Standard Model", "Origin of Neutrino masses and mixing", "Matter-antimatter asymmetry of the universe", "Dark Matter"],
     "profile_url": "https://www.tezu.ernet.in/dphy/home/profiles/mkd_profile.php",
     "photo": "Mrinal_Kumar_Das.jpg",
     "in_src_data": false,
-    "note": "Site spells \"Matter-animatter\" (should be antimatter). Kept verbatim here; flagged in section 5."
+    "note": "Site spelled \"Matter-animatter\" and \"High Energy Physics(Theory & Phenomenology),\". Corrected per the user's decision (Script-manager commit 062b5d4)."
   },
   {
     "name": "Rajib Biswas",
@@ -176,11 +176,11 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
     "email_extra": ["rupjyotigogoi@gmail.com"],
     "phone": "03712-275577",
     "intercom": "5577",
-    "research_interests": ["Infrared Astronomy", "Intersteller Dust"],
+    "research_interests": ["Infrared Astronomy", "Interstellar Dust"],
     "profile_url": "https://www.tezu.ernet.in/dphy/home/profiles/rup_profile.php",
     "photo": "Rupjyoti_Gogoi.jpg",
     "in_src_data": false,
-    "note": "Site spells \"Intersteller\" (should be interstellar). Kept verbatim here; flagged in section 5. Site photo file is Rupjyoti_new.jpg."
+    "note": "Site spelled \"Intersteller\". Corrected to \"Interstellar\" per the user's decision (Script-manager commit 062b5d4). Site photo file is Rupjyoti_new.jpg."
   },
   {
     "name": "Shyamal Kumar Das",
@@ -210,11 +210,11 @@ Field key: `designation`, `email` (site), `email_extra` (other addresses on site
     "email": "devimm@tezu.ernet.in",
     "phone": "03712-275565",
     "intercom": "5565",
-    "research_interests": ["Experimental High Energy & Astro-particle Physics", "Neutrino Physics", "UHE Consmic Rays & Extensive Air Showers", "Detector Instrumentation & Data Acquisition"],
+    "research_interests": ["Experimental High Energy & Astro-particle Physics", "Neutrino Physics", "UHE Cosmic Rays & Extensive Air Showers", "Detector Instrumentation & Data Acquisition"],
     "profile_url": "https://www.tezu.ernet.in/dphy/home/profiles/moonmoon_profile.php",
     "photo": "Moon_Moon_Devi.jpg",
     "in_src_data": false,
-    "note": "Site spells \"Consmic\" (should be Cosmic). Kept verbatim here; flagged in section 5."
+    "note": "Site spelled \"Consmic\". Corrected to \"Cosmic\" per the user's decision (Script-manager commit 062b5d4)."
   },
   {
     "name": "Jugal Lahkar",
@@ -247,24 +247,12 @@ Not shown on the site for any faculty: office/room, education, bio. The site lis
 
 ---
 
-## 3. Non-teaching staff records
+## 3. Non-teaching staff records (current)
 
-Seven people on the site. Photos for five are in `public/People-photos/faculty-photos/`. Kishore Boruah and Umesh Patir have no photo in the repo.
+Five current staff on the site. Photos for all five are in `public/People-photos/faculty-photos/`. Former staff are in section 4.
 
 ```json
 [
-  {
-    "name": "Kishore Boruah",
-    "designation": "Technical Officer",
-    "email": "kiba@tezu.ernet.in",
-    "phone": "03712-275550",
-    "intercom": "5550",
-    "in_charge": null,
-    "photo": null,
-    "site_photo": "img/DSC_0173.jpg",
-    "in_repo": false,
-    "note": "Not in src/data or the repo's non-teaching.json. Site title is \"Dr.\"."
-  },
   {
     "name": "Palash Dutta",
     "designation": "Technical Assistant",
@@ -312,16 +300,6 @@ Seven people on the site. Photos for five are in `public/People-photos/faculty-p
     "differs_from_src_data": "src/data name is \"Dhruba Deka\" and it matches the site spelling. Repo non-teaching.json spells it \"Dhurba Deka\". src/data has no phone; src/data in_charge is \"Intgrated M.Sc. 1st and 2nd Semester Physics Lab\" (site: \"General Laboratory\")."
   },
   {
-    "name": "Umesh Patir",
-    "designation": "Office Staff",
-    "email": "patir@tezu.ernet.in",
-    "phone": "03712-275550",
-    "in_charge": null,
-    "photo": null,
-    "in_repo": false,
-    "note": "Not in src/data or the repo's non-teaching.json. No photo in the repo."
-  },
-  {
     "name": "Narayan Sarma",
     "designation": "Office Staff",
     "email": "narayan2@tezu.ernet.in",
@@ -343,6 +321,8 @@ Project staff page: "Page Under Construction / Please Visit Later". No data.
 ## 4. Ex-faculty
 
 Source: https://www.tezu.ernet.in/dphy/home/ex-faculty.php. Fields the site does not show are omitted.
+
+### 4a. Former faculty
 
 ```json
 [
@@ -367,7 +347,62 @@ Source: https://www.tezu.ernet.in/dphy/home/ex-faculty.php. Fields the site does
 ]
 ```
 
-The six name-only entries have no designation, period, affiliation or profile link on the site. Publish them only if the department confirms. See section 5.
+The six name-only entries have no designation, period, affiliation or profile link on the site. Publish them only if the department confirms. See section 6.
+
+### 4b. Former non-teaching staff
+
+These two are former staff, per the user's correction. The site lists them under the non-teaching pages, with no period shown.
+
+```json
+[
+  {
+    "name": "Kishore Boruah",
+    "designation": "Technical Officer",
+    "title_site": "Dr.",
+    "email": "kiba@tezu.ernet.in",
+    "phone": "03712-275550",
+    "intercom": "5550",
+    "site_photo": "img/DSC_0173.jpg",
+    "photo": null,
+    "in_repo": false,
+    "note": "Not in src/data or the repo's non-teaching.json. No photo in the repo."
+  },
+  {
+    "name": "Umesh Patir",
+    "designation": "Office Staff",
+    "email": "patir@tezu.ernet.in",
+    "phone": "03712-275550",
+    "photo": null,
+    "in_repo": false,
+    "note": "Not in src/data or the repo's non-teaching.json. No photo in the repo."
+  }
+]
+```
+
+---
+
+## 4c. Final faculty-to-category assignment (from the user)
+
+Relayed by Planning-manager TU, 2026-11-30. Recorded as given. A faculty member can be in more than one category.
+
+| # | Category | Faculty |
+|---|---|---|
+| 1 | Astronomy and Astrophysics | Rupjyoti Gogoi; Gazi Ameen Ahmed; Pralay Kumar Karmakar |
+| 2 | Neutrino and Astroparticle Physics | Moon Moon Devi; Mrinal Kumar Das |
+| 3 | Nanoscience, Soft Matter and Interfacial Physics | Dambarudhar Mohanta |
+| 4 | Cosmology | Mrinal Kumar Das |
+| 5 | Condensed Matter Physics and Material Science | Nidhi Bhattacharya; Pritam Deb; Rajib Biswas; Shyamal Kumar Das; Ritupan Sarmah |
+| 6 | Nonlinear Dynamics | Ritupan Sarmah |
+| 7 | High Energy Physics | Jayanta Kumar Sarma; Mrinal Kumar Das; Moon Moon Devi; Jugal Lahkar |
+| 8 | Plasma Physics | Nilakshi Das; Pralay Kumar Karmakar |
+| 9 | Statistical Physics | Diana Thongjaomayum |
+| 10 | Laser Physics and Photonics | Gazi Ameen Ahmed; Rajib Biswas; Pabitra Nath |
+
+Notes on the assignment:
+- Category 3 is "Nanoscience, Soft Matter and Interfacial Physics" (user's decision, Script-manager commit 062b5d4). Section 1 and this table use that name.
+- Ritupan Sarmah is in categories 5 and 6. Mrinal Kumar Das is in 2, 4 and 7. Moon Moon Devi is in 2 and 7. Rajib Biswas is in 5 and 10. Gazi Ameen Ahmed is in 1 and 10. Pralay Kumar Karmakar is in 1 and 8.
+- Ex-faculty are not assigned.
+- Assignments are not checked against each person's research interests here. The user gave them.
 
 ---
 
@@ -378,16 +413,16 @@ The six name-only entries have no designation, period, affiliation or profile li
 3. **Jugal Lahkar's email.** The site and `src/data` both give `shriyan@tezu.ernet.in`, which does not match his name. His phone and intercom are masked on the site.
 4. **Nidhi Bhattacharya's email.** The repo `teaching.json` has a placeholder. The site gives `nidhi@tezu.ernet.in`.
 5. **Dambarudhar Mohanta's designation.** The site says "Professor & Head of the Department"; `src/data` says "Professor".
-6. **Site typos kept verbatim:** "Consmic" (Moon Moon Devi), "Intersteller" (Rupjyoti Gogoi), "Matter-animatter" (Mrinal Kumar Das), "Laser Physics," and "High Energy Physics(Theory & Phenomenology)," (missing spaces and trailing commas), and "widen" in the research-areas lead line. Confirm whether to correct them on the page.
+6. **Site typos:** "Consmic" (Moon Moon Devi), "Intersteller" (Rupjyoti Gogoi), "Matter-animatter" and "High Energy Physics(Theory & Phenomenology)," (Mrinal Kumar Das) are corrected per the user's decision (Script-manager commit 062b5d4). "Laser Physics," (trailing comma) and "widen" in the research-areas lead line are still the site's wording. Confirm whether to correct those.
 7. **Two faculty photo names differ** between the site and the repo: Pralay Kumar Karmakar (site `PKK_new.jpg`) and Rupjyoti Gogoi (site `Rupjyoti_new.jpg`). The repo filenames are used above.
 8. **Non-teaching staff in the repo but not on the site:** Suman Sharma and Sweety Biswas.
-9. **Non-teaching staff on the site but not in the repo:** Kishore Boruah and Umesh Patir. No photos for either.
+9. **Former non-teaching staff:** Kishore Boruah and Umesh Patir are former staff, not current (user's correction via Planning-manager TU). They are recorded in section 4b. Neither is in the repo, and neither has a photo. Planning-manager TU to confirm their designations.
 10. **Name spellings:** "Dhruba" (site) vs "Dhurba" (repo); "Narayan Sarma" (site) vs "Narayan Sharma" (repo).
 11. **Published mobile numbers:** Mrinmoy Gohain and Biju Boro have mobiles on the site (office hours). Publish or leave out.
 12. **Ex-faculty:** Ashok Kumar's date format and period are unclear. Six entries are names only. Decide whether to publish them.
 13. **Category gaps:** The site lists "Electronics", which is not one of the 10 categories. "Neutrino and Astroparticle", "Cosmology" and "Statistical Physics" have no site area, so they have no description yet.
 14. **src/data vs site:** Rajib Biswas's and Jugal Lahkar's research-area lists in `src/data` differ from the site. The `researchGroups` values in `src/data` are the form export's own groupings and were not used in this copy.
-15. **Missing from src/data:** 12 of the 16 faculty (every faculty member except Rajib Biswas, Jugal Lahkar, Dambarudhar Mohanta and Gazi Ameen Ahmed). Of the 7 non-teaching staff, src/data has only Dhruba Deka, so 6 are missing. Five of the seven are in the repo's non-teaching.json; Kishore Boruah and Umesh Patir are in neither.
+15. **Missing from src/data:** 12 of the 16 faculty (every faculty member except Rajib Biswas, Jugal Lahkar, Dambarudhar Mohanta and Gazi Ameen Ahmed). Of the 5 current non-teaching staff, src/data has only Dhruba Deka, so 4 are missing. All 5 are in the repo's non-teaching.json.
 
 ---
 
@@ -398,5 +433,5 @@ The six name-only entries have no designation, period, affiliation or profile li
 3. Jugal Lahkar's correct email and contact number.
 4. Confirm `best@tezu.ernet.in` for Mohanta and that `jks@tezu.ernet.in` belongs only to Jayanta Kumar Sarma.
 5. Whether to correct the site typos listed in section 5.
-6. Whether Suman Sharma and Sweety Biswas stay, and whether Kishore Boruah and Umesh Patir are added.
+6. Whether Suman Sharma and Sweety Biswas stay on the current non-teaching list. Kishore Boruah and Umesh Patir are now recorded as former staff (section 4b).
 7. Whether to publish the six name-only ex-faculty entries.

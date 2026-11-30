@@ -1,31 +1,32 @@
 ---
 title: "Master of Science (MSc) Physics"
 program: "msc"
-tagline: "A two-year taught master's program emphasizing computational and experimental methods."
-duration: "[PLACEHOLDER — 2 years / 4 semesters]"
+tagline: "Msc in Physics"
+duration: "2 years / 4 semesters"
 eligibility:
-  - "[PLACEHOLDER — B.Sc. in Physics (major/honours) from a recognized university]"
-  - "[PLACEHOLDER — minimum XX% marks / cumulative GPA]"
-  - "[PLACEHOLDER — entrance exam or merit-based selection]"
+  - "B.Sc. in Physics (major/honours)"
+  - "A minimum of 50% marks (Chemistry and Mathematics as subsidiary subjects)"
+  - "Candidates from universities/institutes which do not offer major/honours must have at least 55% marks in physics as well as in aggregate with Physics, Chemistry and Mathematics as subject combination."
 howToApply:
-  - "Visit [PLACEHOLDER Tezpur University Admissions Portal](link)"
-  - "Select 'M.Sc. Physics'"
+  - "Visit (link)"
+  - "Select 'M.Sc. Physics' [PLACEHOLDER]"
   - "Fill in academic and professional details"
   - "Upload required documents"
-  - "Pay application fee: [PLACEHOLDER amount in INR]"
+  - "Pay application fee: [PLACEHOLDER]"
   - "Submit and retain receipt"
-applicationDeadline: "[PLACEHOLDER]"
-contactEmail: "admissions@tezu.ac.in"
+applicationDeadline: "TBD"
 order: 2
 ---
 
+The Department offers a prestigious MSc in Physics, tailored to very able BSc graduates who wish to deepen their knowledge of physics and who are looking to pursue a research career within a university, industrial or national research laboratory.
+
 **Degree Awarded:** M.Sc. Physics
 
-**Intake:** [PLACEHOLDER — XX seats]
+**Intake:** 30
 
-**Selection Method:** [PLACEHOLDER — Entrance exam (date: XX/XX/YYYY) followed by merit list]
+**Selection Method:** Entrance exam - Tezpur University Entrance Examination (TUEE)
+- Notification for Admission is usually issued in February
 
 **Program Focus:**
 - Computational and experimental methods
 - Preparation for doctoral study or industry research roles
-- [PLACEHOLDER — additional program highlights]

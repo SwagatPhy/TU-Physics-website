@@ -24,7 +24,6 @@ const admissions = defineCollection({
 		eligibility: z.array(z.string()),
 		howToApply: z.array(z.string()),
 		applicationDeadline: z.string(),
-		contactEmail: z.email(),
 		order: z.number(),
 	}),
 });
@@ -37,6 +36,18 @@ const newsEvents = defineCollection({
 		date: z.date(),
 		summary: z.string(),
 		location: z.string().optional(),
+		// Optional PDFs (or other files) kept in public/News-files/. List as many as you like:
+		//   attachments:
+		//     - file: "/News-files/seminar-poster.pdf"
+		//       label: "Seminar poster"   # optional; the file name is shown if left out
+		attachments: z
+			.array(
+				z.object({
+					file: z.string().startsWith('/', 'file must start with "/", e.g. "/News-files/poster.pdf"'),
+					label: z.string().optional(),
+				}),
+			)
+			.default([]),
 		draft: z.boolean().default(false),
 	}),
 });

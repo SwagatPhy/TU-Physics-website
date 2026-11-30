@@ -7,4 +7,3 @@ location: "[PLACEHOLDER: room and building]"
 draft: true
 ---
 
-[PLACEHOLDER: abstract of the talk, two or three sentences.]

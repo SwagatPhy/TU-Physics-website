@@ -77,6 +77,17 @@ def parse_orcid(value):
 
     # Store the complete ORCID link
     return f"https://orcid.org/{value}"
+
+
+# The form has used both wordings for the category question.
+CATEGORY_COLUMNS = ["Please choose your category", "Please select your category"]
+
+
+def find_category_column(df):
+    for column in CATEGORY_COLUMNS:
+        if column in df.columns:
+            return column
+    raise SystemExit(f"No category column found in {EXCEL_FILE.name}; expected one of {CATEGORY_COLUMNS}")
 # --------------------------------------------------
 # Paths
 # --------------------------------------------------
@@ -95,14 +106,16 @@ JSON_OUTPUT = SCRIPT_DIR.parent / "src" / "data"
 
 df = pd.read_excel(EXCEL_FILE)
 
-catagories = df["Please choose your category"].unique()
+category_column = find_category_column(df)
+catagories = df[category_column].unique()
 #print(df["Courses you are currently teaching (Course Code: Course Name)"])
 
 # --------------------------------------------------
 # Select Teaching
 # --------------------------------------------------
 for catagory in catagories:
-    people = df[df["Please choose your category"] == catagory].copy()
+    people = df[df[category_column] == catagory].copy()
+    people = people.rename(columns={category_column: "category"})
 
 
 # --------------------------------------------------
@@ -130,7 +143,6 @@ for catagory in catagories:
     if catagory == 'Faculty':
         people =  people.rename(columns={
             "Name": "name",
-            "Please choose your category": "category",
             "Email ID": "email",
             "Research Area (Please use keywords only)": "researchArea",
             "Broad Research Group(s) you belong to:":"researchGroups",
@@ -153,7 +165,6 @@ for catagory in catagories:
         people =  people.rename(columns={
             "Name 2": "name",
             "Designation 2":"designation",
-            "Please choose your category": "category",
             "Photo (Please upload a recent front facing photo with a solid background) 2":"photolink",
             "Email ID": "email",
             "Official Telephone Number 2":"teleno",

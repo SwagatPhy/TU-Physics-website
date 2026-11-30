@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+import sys
 import pandas as pd
 
 
@@ -54,6 +55,22 @@ def clean_lab_name(lab_name):
     return lab_name
 
 
+# The form has used both wordings for the category question.
+CATEGORY_COLUMNS = ["Please choose your category", "Please select your category"]
+
+
+def find_category_column(df):
+    for column in CATEGORY_COLUMNS:
+        if column in df.columns:
+            return column
+    raise SystemExit(f"No category column found in {EXCEL_FILE.name}; expected one of {CATEGORY_COLUMNS}")
+
+
+# Categories this script turns into JSON ("<category>.json").
+# Faculty and staff rows are handled by get_json_teaching_nonteaching.py.
+SCHOLAR_CATEGORIES = ["PhD Student", "Alumni"]
+
+
 # --------------------------------------------------
 # Paths
 # --------------------------------------------------
@@ -73,13 +90,25 @@ JSON_OUTPUT = SCRIPT_DIR.parent / "src" / "data"
 df = pd.read_excel(EXCEL_FILE)
 #print(df)
 
-catagories = df["Please select your category"].unique()
+category_column = find_category_column(df)
+found = df[category_column].dropna().unique()
+catagories = [c for c in SCHOLAR_CATEGORIES if c in found]
+
+skipped = [c for c in found if c not in SCHOLAR_CATEGORIES]
+if skipped:
+    print(f"Skipping rows not handled by this script: {', '.join(map(str, skipped))}")
+
+# Don't overwrite the existing JSON with empty output.
+if not catagories:
+    print(f"No PhD Student or Alumni rows found in {EXCEL_FILE.name}; existing JSON left unchanged")
+    sys.exit(0)
 
 # --------------------------------------------------
 # Select PhD people
 # --------------------------------------------------
 for catagory in catagories:
-    people = df[df["Please select your category"] == catagory].copy()
+    people = df[df[category_column] == catagory].copy()
+    people = people.rename(columns={category_column: "category"})
 
 
 # --------------------------------------------------
@@ -109,7 +138,6 @@ for catagory in catagories:
     if catagory == 'PhD Student':
         people = people.rename(columns={
             "Name 2": "name",
-            "Please select your category": "category",
             "Email ID2": "email",
             "Name of the Supervisor2": "supervisor",
             "Research Area (Please use keywords only)": "researchArea",
@@ -127,7 +155,6 @@ for catagory in catagories:
     elif catagory == 'Alumni':
         people = people.rename(columns={
             "Name": "name",
-            "Please select your category": "category",
             "Email ID": "email",
             "Current Affiliation": "curr_affiliation",
             "Current Designation": "curr_designation",

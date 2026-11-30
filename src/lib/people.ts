@@ -21,6 +21,7 @@ import facultyExtra from '../data/faculty-extra.json';
 import nonTeachingExtra from '../data/nonteaching-extra.json';
 import formerMembers from '../data/ex-faculty.json';
 import formScholars from '../data/PhD Student.json';
+import labNames from '../data/lab-names.json';
 import formAlumni from '../data/Alumni.json';
 
 // Field names follow the form export (name, designation, email, teleno,
@@ -92,5 +93,25 @@ export function splitInterests(text: string | null | undefined): string[] {
 		.filter(Boolean);
 }
 
-export const scholars = withFacultyIds(formScholars);
+// Scholars type their lab's name freely, so one lab can arrive spelt several
+// ways ("APN Laboratory", "Applied Photonics and Nanophotonics Laboratory").
+// src/data/lab-names.json (hand-edited) lists, for each lab, the name to show
+// and the other spellings that mean the same lab:
+//   { "<name to show>": ["<other spelling>", ...], ... }
+// Spellings are compared ignoring capitals, spaces and punctuation.
+const labKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+const LAB_NAME_FOR: Record<string, string> = {};
+for (const [shown, spellings] of Object.entries(labNames)) {
+	for (const spelling of [shown, ...spellings]) LAB_NAME_FOR[labKey(spelling)] = shown;
+}
+
+function withLabNames<T extends { lab_name?: string | null }>(people: T[]): T[] {
+	return people.map((person) => {
+		const shown = person.lab_name ? LAB_NAME_FOR[labKey(person.lab_name)] : undefined;
+		return shown ? { ...person, lab_name: shown } : person;
+	});
+}
+
+export const scholars = withLabNames(withFacultyIds(formScholars));
 export const alumni = withFacultyIds(formAlumni);

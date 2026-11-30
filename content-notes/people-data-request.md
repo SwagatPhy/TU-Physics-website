@@ -70,3 +70,11 @@ Source: the user's six photos of the printed timetable (`data/course/`). Built i
   - "ED 301" or "EDED 301"?
   - Wednesday, BSc-BEd I: "PHIN 101" or "PHED 101"?
 - **Course titles and syllabi:** the page shows course titles only where a source gives them (the Int. MSc syllabus PDF for 11 PI codes, and the timetable for EDED 201/301 and the labs and projects). All PH, PHIN and PHED titles, and PI 539, are missing. The department needs to supply the course list with titles and syllabi.
+
+## Course catalogue and NEP 2020 structure: questions for the department
+
+Added 2026-11-30, after the real course catalogue went live on `/academics/courses` (main `851527a`).
+
+- **(a) NEP course codes.** The NEP 2020 course structure (`Course_Structure_Under_NEP2020`, four-year UG programme) lists its courses with codes written as "XX" (for example "XX101: Physics-I", "XX203: Optics & Laser Physics"). Please confirm that the "XX" codes are the "PHIN" codes on the timetable. The course titles are printed in that document, but the codes are not. Please supply the NEP course codes and confirm the titles.
+- **(b) PI 539 or PH 539.** The timetable shows PI 539. The course catalogue shows PH 539. Which code is correct?
+- **Programme status.** The NEP documents describe a four-year UG programme. They do not say whether the Integrated M.Sc. Physics programme runs under NEP 2020. Please confirm, so the catalogue note can say so.

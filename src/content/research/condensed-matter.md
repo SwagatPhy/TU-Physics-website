@@ -1,14 +1,6 @@
 ---
 specialization: "Condensed Matter Physics and Material Science"
 order: 5
-# faculties:
-# - id: "RupjyotiGogoi"
-#   group: "Rupjyoti Gogoi group"
-# - id: "PralayKumarKarmakar"
-#   group: "Pralay Kr. Karmakar group"
-# - id: "GaziAmeenAhmed"
-#   group: "Gazi Ameen Ahmed group"
-
 description: "Studies the physical properties of materials using theoretical modeling and experimental techniques"
 image: "condense-matter-physics.jpg"
 ---

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "jayantakumarsarma",
+    "name": "Jayanta Kumar Sarma",
+    "designation": "Professor",
+    "email": "jks@tezu.ernet.in",
+    "teleno": "03712-275554",
+    "researchArea": "Theoretical High Energy Physics, Particle Physics",
+    "photo_jpg": "Jayanta_Kumar_Sarma.jpg"
+  },
+  {
+    "id": "nidhibhattacharya",
+    "name": "Nidhi Bhattacharya",
+    "designation": "Professor",
+    "email": "nidhi@tezu.ernet.in",
+    "teleno": "03712-275555",
+    "researchArea": "Microwave Materials & Technology, Instrumentation",
+    "photo_jpg": "Nidhi_Bhattacharya.jpg"
+  },
+  {
+    "id": "gaziameenahmed",
+    "name": "Gazi Ameen Ahmed",
+    "designation": "Professor",
+    "email": "gazi@tezu.ernet.in",
+    "teleno": "03712-275556",
+    "researchArea": "Laser Physics, Computer Simulation, Photonics, Nanoscience",
+    "photo_jpg": "Gazi_Ameen_Ahmed.jpg"
+  },
+  {
+    "id": "nilakshidas",
+    "name": "Nilakshi Das",
+    "designation": "Professor",
+    "email": "ndas@tezu.ernet.in",
+    "teleno": "03712-275557",
+    "researchArea": "Strongly coupled complex plasma, Laser - Plasma interaction",
+    "photo_jpg": "Nilakshi_Das.jpg"
+  },
+  {
+    "id": "dambarudharmohanta",
+    "name": "Dambarudhar Mohanta",
+    "designation": "Professor & Head of the Department",
+    "email": "best@tezu.ernet.in",
+    "teleno": "03712-275558",
+    "researchArea": "Condensed Matter Physics, Nanoscale and Soft Matter Physics, Radiation Induced Effects",
+    "photo_jpg": "Dambarudhar_Mohanta.jpg"
+  },
+  {
+    "id": "pritamdeb",
+    "name": "Pritam Deb",
+    "designation": "Professor",
+    "email": "pdeb@tezu.ernet.in",
+    "teleno": "03712-275560",
+    "researchArea": "Surface and Interface, Mesoscopic Physics, Topological Quantum materials, Quantum energy materials, Low dimension magnetism, Molecular Imaging",
+    "photo_jpg": "Pritam_Deb.jpg"
+  },
+  {
+    "id": "pralaykumarkarmakar",
+    "name": "Pralay Kumar Karmakar",
+    "designation": "Professor",
+    "email": "pkk@tezu.ernet.in",
+    "teleno": "03712-275562",
+    "researchArea": "Plasma Physics, Theoretical Physics, Astrophysics",
+    "photo_jpg": "Pralay_Kumar_Karmakar.jpg"
+  },
+  {
+    "id": "mrinalkumardas",
+    "name": "Mrinal Kumar Das",
+    "designation": "Professor",
+    "email": "mkdas@tezu.ernet.in",
+    "teleno": "03712-275563",
+    "researchArea": "Physics beyond Standard Model, Origin of Neutrino masses and mixing, Dark Matter",
+    "photo_jpg": "Mrinal_Kumar_Das.jpg"
+  },
+  {
+    "id": "rajibbiswas",
+    "name": "Rajib Biswas",
+    "designation": "Associate Professor",
+    "email": "rajib@tezu.ernet.in",
+    "teleno": "03712-275564",
+    "researchArea": "Geophysics, Seismic Microzonation, Optoelectronics, Fiber Optics and Instrumentation, Nano materials",
+    "photo_jpg": "Rajib_Biswas.jpg"
+  },
+  {
+    "id": "pabitranath",
+    "name": "Pabitra Nath",
+    "designation": "Professor",
+    "email": "pnath@tezu.ernet.in",
+    "teleno": "03712-275575",
+    "researchArea": "Fiber optic sensors and instrumentation, Photonic crystal modelling, SERS, Bio-medical imaging and instrumentation",
+    "photo_jpg": "Pabitra_Nath.jpg"
+  },
+  {
+    "id": "rupjyotigogoi",
+    "name": "Rupjyoti Gogoi",
+    "designation": "Assistant Professor",
+    "email": "rgogoi@tezu.ernet.in",
+    "teleno": "03712-275577",
+    "researchArea": "Infrared Astronomy",
+    "photo_jpg": "Rupjyoti_Gogoi.jpg"
+  },
+  {
+    "id": "shyamalkdas",
+    "name": "Shyamal Kumar Das",
+    "designation": "Assistant Professor",
+    "email": "skdas@tezu.ernet.in",
+    "teleno": "03712-275586",
+    "researchArea": "Materials Science and Engineering",
+    "photo_jpg": "Shyamal_Kumar_Das.jpg"
+  },
+  {
+    "id": "ritupansarmah",
+    "name": "Ritupan Sarmah",
+    "designation": "Assistant Professor",
+    "email": "ritupan@tezu.ernet.in",
+    "teleno": "03712-275591",
+    "researchArea": "Theoretical Condensed Matter Physics, Plasticity Theory, Time Series Analysis, Nonlinear Dynamics, Theoretical Material Science",
+    "photo_jpg": "Ritupan_Sarmah.jpg"
+  },
+  {
+    "id": "moonmoondevi",
+    "name": "Moon Moon Devi",
+    "designation": "Assistant Professor",
+    "email": "devimm@tezu.ernet.in",
+    "teleno": "03712-275565",
+    "researchArea": "Experimental High Energy & Astro-particle Physics, Neutrino Physics, Detector Instrumentation & Data Acquisition",
+    "photo_jpg": "Moon_Moon_Devi.jpg"
+  },
+  {
+    "id": "jugallahkar",
+    "name": "Jugal Lahkar",
+    "designation": "Assistant Professor",
+    "researchArea": "Extra-dimensions, Non Perturbative QCD, Heavy Flavour mesons",
+    "photo_jpg": "Jugal_Lahkar.jpg"
+  },
+  {
+    "id": "dianathongjaomayum",
+    "name": "Diana Thongjaomayum",
+    "designation": "Assistant Professor",
+    "email": "dianat@tezu.ernet.in",
+    "researchArea": "Nonequilibrium Statistical Mechanics, Disordered System, Interacting quantum particles",
+    "photo_jpg": "Diana_Thongjaomayum.jpg"
+  }
+]

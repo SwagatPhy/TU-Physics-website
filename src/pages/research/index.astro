@@ -1,28 +1,18 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { researchImage } from '../../lib/images';
+import { getResearchAreas } from '../../lib/research';
 import { withBase } from '../../lib/url';
 
-//Importing all the *.md files under ../../content/research => The mardownfiles
-const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
-
-//importing researchGroups from '../../data/researchGroups.json' => The JSON file
-import groups from '../../data/researchGroups.json';
-
-console.log(Object.keys(groups))
-
-const areas = research.map((item) => ({
-	...item,
-	faculty: groups[item.data.specialization] ?? [],
-}));
+// Categories from src/content/research/*.md, faculty from src/data/research-faculty.json.
+const areas = (await getResearchAreas()).map(({ area, faculty }) => ({ ...area, faculty }));
 ---
 
 <Layout title="Research" description="Research areas of the Department of Physics, Tezpur University.">
 	<PageHeader
 		title="Research"
-		eyebrow={`${research.length} areas`}
+		eyebrow={`${areas.length} areas`}
 		lead="Research in the Department of Physics spans several areas of theoretical and experimental physics. Faculty and research scholars actively publish in peer-reviewed journals and undertake sponsored research projects."
 	/>
 

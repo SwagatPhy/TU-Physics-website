@@ -67,11 +67,9 @@ const research = defineCollection({
     schema: z.object({
         specialization: z.string(),
         order: z.number(), // position on the Research page (1 = first)
-        faculties: z.array(z.object({
-            id: z.string(),
-            group: z.string().optional(),
-        })).default([]),
-        description: z.string(),
+        // Which faculty belong to each category lives in src/data/research-faculty.json.
+        description: z.string().optional(), // leave out until there is approved copy
+
         image: z.string().optional(), // filename in public/Research-areas/ (needs a web/ copy too)
     })
 });

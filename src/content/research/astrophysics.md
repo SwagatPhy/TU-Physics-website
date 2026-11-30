@@ -1,14 +1,6 @@
 ---
 specialization: "Astronomy and Astrophysics"
-order: 3
-# faculties:
-# - id: "RupjyotiGogoi"
-#   group: "Rupjyoti Gogoi group"
-# - id: "PralayKumarKarmakar"
-#   group: "Pralay Kr. Karmakar # group"
-# - id: "GaziAmeenAhmed"
-#   group: "Gazi Ameen Ahmed group"
-
+order: 1
 description: "Studies stellar evolution, galactic dynamics, and space weather through observational data and computational simulations"
 image: "astronomy_and_space_physics.jpeg"
 ---
@@ -16,7 +8,6 @@ image: "astronomy_and_space_physics.jpeg"
 ## Overview
 
 The Astrophysics & Space Physics group conducts observational and computational research on stars, galaxies, black holes, and solar phenomena, combining data from ground and space-based telescopes.
-its very hard to study. Definitely I don't recommend.
 
 ## Research Focus
 

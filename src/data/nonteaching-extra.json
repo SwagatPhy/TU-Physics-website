@@ -1,0 +1,59 @@
+[
+  {
+    "id": "kishoreboruah",
+    "name": "Kishore Boruah",
+    "designation": "Technical Officer",
+    "email": "kiba@tezu.ernet.in",
+    "teleno": "03712-275550"
+  },
+  {
+    "id": "palashdutta",
+    "name": "Palash Dutta",
+    "designation": "Technical Assistant",
+    "email": "duttapk@tezu.ernet.in",
+    "teleno": "03712-275550",
+    "photo_jpg": "Palash_Dutta.jpg"
+  },
+  {
+    "id": "mrinmoygohain",
+    "name": "Mrinmoy Gohain",
+    "designation": "Laboratory Assistant",
+    "email": "mgohain@tezu.ernet.in",
+    "teleno": "03712-275582",
+    "lab_name": "UV-VIS Spectrophotometer",
+    "photo_jpg": "Mrinmoy_Gohain.jpg"
+  },
+  {
+    "id": "bijuboro",
+    "name": "Biju Boro",
+    "designation": "Laboratory Assistant",
+    "email": "bbiju@tezu.ernet.in",
+    "teleno": "03712-275550",
+    "lab_name": "Scanning Electron Microscope (SEM)",
+    "photo_jpg": "Biju_Boro.jpg"
+  },
+  {
+    "id": "dhrubadeka",
+    "name": "Dhruba Deka",
+    "designation": "Laboratory Assistant",
+    "email": "ddeka@tezu.ernet.in",
+    "teleno": "03712-275550",
+    "lab_name": "General Laboratory",
+    "photo_jpg": "Dhruba_Deka.jpg"
+  },
+  {
+    "id": "umeshpatir",
+    "name": "Umesh Patir",
+    "designation": "Office Staff",
+    "email": "patir@tezu.ernet.in",
+    "teleno": "03712-275550"
+  },
+  {
+    "id": "narayansarma",
+    "name": "Narayan Sarma",
+    "designation": "Office Staff",
+    "email": "narayan2@tezu.ernet.in",
+    "teleno": "03712-275550",
+    "photo_jpg": "Narayan_Sarma.jpg"
+  }
+]

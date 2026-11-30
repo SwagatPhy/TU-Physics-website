@@ -4,11 +4,11 @@ import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
 import { formatDate } from '../lib/date';
 import { researchImage } from '../lib/images';
+import { faculty as teaching } from '../lib/people';
 import { withBase } from '../lib/url';
 
-// Headline numbers are counted from the content collections, so they stay
+// Headline numbers are counted from the data, so they stay
 // correct as people and research areas are added.
-const teaching = await getCollection('teaching');
 const scholars = await getCollection('researchScholars');
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const programs = (await getCollection('admissions')).sort((a, b) => a.data.order - b.data.order);

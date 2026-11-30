@@ -7,10 +7,10 @@ import Icon from '../../components/Icon.astro';
 import { withBase } from '../../lib/url';
 
 
-//IMporting the data for faculty, scholars, non teaching from each ../../data/*.json files
-import faculty from '../../data/Faculty-demo.json';
+// Faculty, staff and former faculty: form JSON merged with the hand-edited
+// files (see src/lib/people.ts). Scholars come straight from the form JSON.
+import { faculty, nonTeaching, formerFaculty } from '../../lib/people';
 import scholars from '../../data/PhD Student.json';
-import nonTeaching from '../../data/Non Teaching Staff-demo.json';
 
 
 //Defining functions for both json and md typr files
@@ -120,7 +120,7 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 								role={p.designation}
 								topics={splitResearchArea(p.researchArea)}
 								email={p.email}
-								photo={`../faculty-photos/${p.photo_jpg}`}
+								photo={p.photo_jpg ? `../faculty-photos/${p.photo_jpg}` : undefined}
 								href={withBase(`/people/${p.id}`)}
 							/>
 						</li>
@@ -138,7 +138,7 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 								role={p.designation}
 								topics={p.office ? [p.office] : []}
 								email={p.email}
-								photo={`../faculty-photos/${p.photo_jpg}`}
+								photo={p.photo_jpg ? `../faculty-photos/${p.photo_jpg}` : undefined}
 							/>
 						</li>
 					))}
@@ -180,6 +180,26 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 			<p class="empty-state" id="people-empty" hidden>No one in this group matches your search.</p>
 		</div>
 	</section>
+
+	{formerFaculty.length > 0 && (
+		<section class="section section--soft">
+			<div class="container">
+				<div class="section-head">
+					<div>
+						<h2>Former faculty</h2>
+					</div>
+				</div>
+				<ul class="former-faculty">
+					{formerFaculty.map((person) => (
+						<li>
+							<span class="former-faculty__name">{person.name}</span>
+							{person.designation && <span class="text-muted">{person.designation}</span>}
+						</li>
+					))}
+				</ul>
+			</div>
+		</section>
+	)}
 </Layout>
 
 <script>
@@ -244,5 +264,25 @@ const splitResearchArea = (researchArea: string | null | undefined) =>
 
 	.people-toolbar .tabs {
 		margin: 0;
+	}
+
+	.former-faculty {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+		gap: var(--space-sm) var(--space-lg);
+	}
+
+	.former-faculty li {
+		display: flex;
+		flex-direction: column;
+		line-height: 1.35;
+	}
+
+	.former-faculty__name {
+		font-weight: 600;
+		color: var(--navy);
 	}
 </style>

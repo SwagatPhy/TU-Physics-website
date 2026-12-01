@@ -1,0 +1,19 @@
+[
+  { "id": "advanced-functional-materials", "name": "Advanced Functional Materials Laboratory", "head": "pritamdeb", "website": null, "confirmed": true },
+  { "id": "applied-optics-photonics", "name": "Applied Optics and Photonics Research Laboratory", "head": "rajibbiswas", "website": null, "confirmed": true },
+  { "id": "applied-photonics-nanophotonics", "name": "Applied Photonics and Nanophotonics Laboratory", "head": "pabitranath", "website": null, "confirmed": true },
+  { "id": "apndrl", "name": "Astrophysical Plasma and Nonlinear Dynamics Research Laboratory (APNDRL)", "head": "pralaykumarkarmakar", "website": null, "confirmed": true },
+  { "id": "astronomy-astrophysics", "name": "Astronomy and Astrophysics Research Laboratory", "head": "rupjyotigogoi", "website": null, "confirmed": true },
+  { "id": "emergent-dynamics-complex-systems", "name": "Emergent Dynamics and Complex Systems Laboratory", "head": "ritupansarmah", "website": null, "confirmed": false, "note": "Name guessed: scholars wrote both 'Emergent Dynamics and Complex Systems' and 'Emergent Dynamics of Complex Systems'; one scholar left it blank." },
+  { "id": "high-energy-physics", "name": "High Energy Physics Laboratory", "head": "jayantakumarsarma", "website": null, "confirmed": true },
+  { "id": "astronomy-material-science", "name": "Laboratory of Astronomy & Material Science", "head": "gaziameenahmed", "website": null, "confirmed": true },
+  { "id": "plasma-processing-materials", "name": "Laboratory for Plasma Processing of Materials", "head": "gaziameenahmed", "website": null, "confirmed": true },
+  { "id": "microwave-engineering", "name": "Microwave Engineering Laboratory", "head": "nidhibhattacharya", "website": null, "confirmed": true },
+  { "id": "nanoscience-soft-matter", "name": "Nanoscience and Soft Matter Laboratory", "head": "dambarudharmohanta", "website": null, "confirmed": true },
+  { "id": "neutrino-astroparticle", "name": "Neutrino and Astro-Particle Physics Laboratory", "head": "moonmoondevi", "website": null, "confirmed": true },
+  { "id": "neutrino-physics", "name": "Neutrino Physics Research Laboratory", "head": "mrinalkumardas", "website": null, "confirmed": true },
+  { "id": "plasma-research", "name": "Plasma Research Laboratory", "head": "nilakshidas", "website": null, "confirmed": true },
+  { "id": "shyamal-das-lab", "name": "[PLACEHOLDER: lab name]", "head": "shyamalkdas", "website": null, "confirmed": false, "note": "Name missing: neither of his 2 scholars gave a lab name. The id should change once the name is known." },
+  { "id": "statistical-physics", "name": "Statistical Physics Laboratory", "head": "dianathongjaomayum", "website": null, "confirmed": true },
+  { "id": "theoretical-particle-physics", "name": "Theoretical Research in Particle Physics Laboratory", "head": "jugallahkar", "website": null, "confirmed": true }
+]
